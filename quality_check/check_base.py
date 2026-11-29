@@ -71,7 +71,9 @@ class BaseCheck(object):
                                              self.log)
                     sd.exec_()
             if no_match_msg:
-                msg = _('Checked %d books, found %d matches%s') %(d.total_count, len(d.result_ids), cancelled_msg)
+                msg = _('Checked %d books, found %d matches') %(d.total_count, len(d.result_ids))
+                if cancelled_msg:
+                    msg += cancelled_msg
                 self.gui.status_bar.showMessage(msg)
                 if len(d.result_ids) == 0:
                     sd = ResultsSummaryDialog(self.gui, _('No Matches'), no_match_msg, self.log)

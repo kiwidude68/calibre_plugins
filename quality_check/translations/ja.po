@@ -3,7 +3,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Pk11 <epicpkmn11@outlook.com>, 2024
+# Pk11 <epicpkmn11@outlook.com>, 2022
 # akihiko tanae (tanaeakihiko), 2026
 # 
 msgid ""
@@ -22,7 +22,7 @@ msgstr ""
 
 #: ..\common\common_dialogs.py:84 config.py:352
 msgid "Keyboard shortcuts"
-msgstr "キーボードショートカット"
+msgstr "キーボード ショートカット"
 
 #: ..\common\common_dialogs.py:112
 msgid "Restart calibre now"
@@ -34,7 +34,7 @@ msgstr "環境設定:"
 
 #: ..\common\common_dialogs.py:160
 msgid "Clear"
-msgstr "クリア"
+msgstr "消去"
 
 #: ..\common\common_dialogs.py:162
 msgid "Clear all settings for this plugin"
@@ -92,7 +92,7 @@ msgstr "未定義"
 
 #: ..\common\common_widgets.py:160
 msgid "Restart required"
-msgstr "再起動が必要です。"
+msgstr "再起動が必要です"
 
 #: ..\common\common_widgets.py:161
 msgid ""
@@ -166,7 +166,7 @@ msgstr "各品質チェックに追加した除外項目を表示"
 
 #: action.py:154
 msgid "&Customize plugin"
-msgstr "プラグインをカスタマイズ (&C)"
+msgstr "プラグインをカスタマイズ(&C)"
 
 #: action.py:156 config.py:362
 msgid "&Help"
@@ -221,7 +221,7 @@ msgstr "%d 冊チェック、表紙の一致 %d 件%s"
 
 #: check_covers.py:95
 msgid "No matches found"
-msgstr "一致なし"
+msgstr "一致しませんでした"
 
 #: check_covers.py:95 check_metadata.py:171 check_metadata.py:204
 #: check_metadata.py:266 check_metadata.py:329
@@ -254,11 +254,11 @@ msgstr "OSアーティファクト"
 
 #: check_epub.py:211
 msgid "Finding ePubs that do not contain the expression in selected scopes"
-msgstr ""
+msgstr "選択したスコープに指定表現が含まれていないePubを検索"
 
 #: check_epub.py:213
 msgid "Searching for expression"
-msgstr ""
+msgstr "表現で検索中"
 
 #: check_epub.py:285
 msgid "Matches in book: <b>%s</b>"
@@ -270,7 +270,7 @@ msgstr "本の中で最初に一致: <b>%s</b>"
 
 #: check_epub.py:292
 msgid "Expression not found in selected scopes for book: <b>%s</b>"
-msgstr ""
+msgstr "選択したスコープ内で表現が見つかりませんでした: <b>%s</b>"
 
 #: check_epub.py:297 check_epub.py:329 check_epub.py:369
 msgid "Invalid epub:"
@@ -291,7 +291,7 @@ msgstr "検索テキストのePub本"
 #: check_epub.py:315 check_epub.py:355 check_epub.py:403 check_epub.py:680
 #: check_epub.py:754
 msgid "ERROR: EPUB format is missing: "
-msgstr "エラー: EPUBフォーマットがありません: "
+msgstr "エラー: EPUB 形式がありません: "
 
 #: check_epub.py:337
 msgid "No searched ePub books have legacy jackets"
@@ -771,11 +771,11 @@ msgstr "ファイルサイズが不正な本"
 
 #: check_fix.py:240
 msgid "Checked %d books, updated %d format sizes in %d books%s"
-msgstr "%d 冊チェック、%d 件のフォーマットサイズを %d 冊の本で更新%s"
+msgstr "%d 冊チェック、%d 件の形式のサイズを %d 冊の本で更新%s"
 
 #: check_fix.py:244
 msgid "All book format sizes are correct"
-msgstr "本のフォーマットサイズはすべて正当"
+msgstr "本の形式のサイズはすべて正当"
 
 #: check_fix.py:264
 msgid "books with paths missing commas"
@@ -1085,7 +1085,7 @@ msgstr "チェック: ジャケットあり"
 
 #: config.py:75
 msgid "Check for ePub formats which have any calibre jacket"
-msgstr "チェック: calibreジャケットのあるEPUBフォーマット"
+msgstr "チェック: calibreジャケットのあるEPUB 形式"
 
 #: config.py:75 config.py:76 config.py:77 config.py:78 config.py:79
 #: config.py:80 config.py:81 config.py:82 config.py:83 config.py:84
@@ -1104,7 +1104,7 @@ msgstr "チェック: 旧形式ジャケットあり"
 msgid ""
 "Check for ePub formats which have a calibre jacket from versions prior to "
 "0.6.51"
-msgstr "チェック: 0.6.51より前のバージョンのcalibreジャケットがあるEPUBフォーマット"
+msgstr "チェック: 0.6.51より前のバージョンのcalibreジャケットがあるEPUB 形式"
 
 #: config.py:77
 msgid "Check having multiple jackets"
@@ -1112,7 +1112,7 @@ msgstr "チェック: 複数ジャケットあり"
 
 #: config.py:77
 msgid "Check for ePub formats which have multiple jackets"
-msgstr "チェック: 複数のジャケットがあるEPUBフォーマット"
+msgstr "チェック: 複数のジャケットがあるEPUB 形式"
 
 #: config.py:78
 msgid "Check missing jacket"
@@ -1120,7 +1120,7 @@ msgstr "チェック: ジャケットなし"
 
 #: config.py:78
 msgid "Check for ePub formats which do not have a jacket"
-msgstr "チェック: ジャケットのないEPUBフォーマット"
+msgstr "チェック: ジャケットのないEPUB 形式"
 
 #: config.py:79
 msgid "Check missing container.xml"
@@ -1130,7 +1130,7 @@ msgstr "チェック: container.xmlなし"
 msgid ""
 "Check for ePub formats with a missing container.xml indicating an invalid "
 "ePub"
-msgstr "チェック: container.xmlがなく不正なePubであることを示すEPUBフォーマット"
+msgstr "チェック: container.xmlがなく不正なePubであることを示すEPUB 形式"
 
 #: config.py:80
 msgid "Check invalid namespaces"
@@ -1140,7 +1140,7 @@ msgstr "チェック: 不正な名前空間"
 msgid ""
 "Check for ePub formats with invalid namespaces in the container xml or opf "
 "manifest"
-msgstr "チェック: container xmlまたはopfマニフェストの名前空間が不正なEPUBフォーマット"
+msgstr "チェック: container xmlまたはopfマニフェストの名前空間が不正なEPUB 形式"
 
 #: config.py:81
 msgid "Check non-dc: metadata"
@@ -1160,7 +1160,7 @@ msgstr "チェック: マニフェスト記載ファイルなし"
 msgid ""
 "Check for ePub formats with files missing that are listed in their opf "
 "manifest"
-msgstr "チェック: opfマニフェストに記載されたファイルがないEPUBフォーマット"
+msgstr "チェック: opfマニフェストに記載されたファイルがないEPUB 形式"
 
 #: config.py:83
 msgid "Check unmanifested files"
@@ -1170,7 +1170,7 @@ msgstr "チェック: マニフェスト未記載ファイル"
 msgid ""
 "Check for ePub formats with files that are not listed in their opf manifest "
 "excluding iTunes/bookmarks"
-msgstr "チェック: iTunes/ブックマークを除き、opfマニフェストに記載のないファイルがあるEPUBフォーマット"
+msgstr "チェック: iTunes/ブックマークを除き、opfマニフェストに記載のないファイルがあるEPUB 形式"
 
 #: config.py:84
 msgid "Check unused CSS files"
@@ -1180,7 +1180,7 @@ msgstr "チェック: 未使用CSSファイル"
 msgid ""
 "Check for ePub formats with CSS files that are not referenced from any html "
 "pages"
-msgstr "チェック: どのhtmlページからも参照されていないCSSファイルがあるEPUBフォーマット"
+msgstr "チェック: どのhtmlページからも参照されていないCSSファイルがあるEPUB 形式"
 
 #: config.py:85
 msgid "Check unused image files"
@@ -1190,7 +1190,7 @@ msgstr "チェック: 未使用画像ファイル"
 msgid ""
 "Check for ePub formats with image files that are not referenced from the "
 "xhtml pages"
-msgstr "チェック: xhtmlページから参照されていない画像ファイルがあるEPUBフォーマット"
+msgstr "チェック: xhtmlページから参照されていない画像ファイルがあるEPUB 形式"
 
 #: config.py:86
 msgid "Check broken image links"
@@ -1199,7 +1199,7 @@ msgstr "チェック: 壊れた画像リンク"
 #: config.py:86
 msgid ""
 "Check for ePub formats with html pages that contain broken links to images"
-msgstr "チェック: 画像への壊れたリンクを含むhtmlページがあるEPUBフォーマット"
+msgstr "チェック: 画像への壊れたリンクを含むhtmlページがあるEPUB 形式"
 
 #: config.py:87
 msgid "Check iTunes files"
@@ -1208,7 +1208,7 @@ msgstr "チェック: iTunesファイル"
 #: config.py:87
 msgid ""
 "Check for ePub formats with an iTunesMetadata.plist or iTunesArtwork file"
-msgstr "チェック: iTunesMetadata.plistまたはiTunesArtworkファイルがあるEPUBフォーマット"
+msgstr "チェック: iTunesMetadata.plistまたはiTunesArtworkファイルがあるEPUB 形式"
 
 #: config.py:88
 msgid "Check calibre bookmark files"
@@ -1216,7 +1216,7 @@ msgstr "チェック: calibreブックマークファイル"
 
 #: config.py:88
 msgid "Check for ePub formats with a calibre bookmarks file"
-msgstr "チェック: calibreブックマークファイルがあるEPUBフォーマット"
+msgstr "チェック: calibreブックマークファイルがあるEPUB 形式"
 
 #: config.py:89
 msgid "Check OS artifacts"
@@ -1224,7 +1224,7 @@ msgstr "チェック: OSアーティファクト"
 
 #: config.py:89
 msgid "Check for ePub formats with OS artifacts of .DS_Store or Thumbs.db"
-msgstr "チェック: .DS_StoreやThumbs.dbなどのOSアーティファクトがあるEPUBフォーマット"
+msgstr "チェック: .DS_StoreやThumbs.dbなどのOSアーティファクトがあるEPUB 形式"
 
 #: config.py:90
 msgid "Check ePub inside ePub"
@@ -1232,7 +1232,7 @@ msgstr "チェック: ePub中のePub"
 
 #: config.py:90
 msgid "Check for ePub formats containing a ePub inside"
-msgstr "チェック: ePub中にEPUBフォーマット"
+msgstr "チェック: ePub中にEPUB 形式"
 
 #: config.py:91
 msgid "Check NCX TOC hierarchical"
@@ -1242,7 +1242,7 @@ msgstr "チェック: NXC TOC階層"
 msgid ""
 "Check for ePub formats with a NCX file TOC which is not flat (i.e. "
 "hierarchical)"
-msgstr "チェック: NCXファイルのTOCがフラットでない (階層的な) EPUBフォーマット"
+msgstr "チェック: NCXファイルのTOCがフラットでない (階層的な) EPUB 形式"
 
 #: config.py:92
 msgid "Check NCX TOC with < 3 entries"
@@ -1250,7 +1250,7 @@ msgstr "チェック: NCX TOC エントリ3件未満"
 
 #: config.py:92
 msgid "Check for ePub formats with a NCX file TOC with less than 3 entries"
-msgstr "チェック: NCXファイルのTOCのエントリが3件未満のEPUBフォーマット"
+msgstr "チェック: NCXファイルのTOCのエントリが3件未満のEPUB 形式"
 
 #: config.py:93
 msgid "Check NCX TOC with broken links"
@@ -1259,7 +1259,7 @@ msgstr "チェック: NCX TOCのリンク切れ"
 #: config.py:93
 msgid ""
 "Check for ePub formats with a NCX file TOC that contains broken html links"
-msgstr "チェック: NCXファイルのTOCに壊れたhtmlリンクを含むEPUBフォーマット"
+msgstr "チェック: NCXファイルのTOCに壊れたhtmlリンクを含むEPUB 形式"
 
 #: config.py:94
 msgid "Check <guide> broken links"
@@ -1269,7 +1269,7 @@ msgstr "チェック: <guide> のリンク切れ"
 msgid ""
 "Check for ePub formats with broken links in the <guide> section of the "
 "manifest"
-msgstr "チェック: マニフェストの <guide> セクションに壊れたリンクがあるEPUBフォーマット"
+msgstr "チェック: マニフェストの <guide> セクションに壊れたリンクがあるEPUB 形式"
 
 #: config.py:95
 msgid "Check oversize html files"
@@ -1279,7 +1279,7 @@ msgstr "チェック: サイズ超過のhtmlファイル"
 msgid ""
 "Check for ePub formats with an individual html file size that requires "
 "splitting on some devices"
-msgstr "チェック: 一部のデバイスで分割が必要なサイズのhtmlファイルがあるEPUBフォーマット"
+msgstr "チェック: 一部のデバイスで分割が必要なサイズのhtmlファイルがあるEPUB 形式"
 
 #: config.py:96
 msgid "Check DRM"
@@ -1287,7 +1287,7 @@ msgstr "チェック: DRM"
 
 #: config.py:96
 msgid "Check for ePub formats with DRM encryption xml files"
-msgstr "チェック: DRM暗号化のxmlファイルがあるEPUBフォーマット"
+msgstr "チェック: DRM暗号化のxmlファイルがあるEPUB 形式"
 
 #: config.py:97
 msgid "Check Adobe DRM meta tag"
@@ -1297,7 +1297,7 @@ msgstr "チェック: Adobe DRMメタタグ"
 msgid ""
 "Check for ePub formats that contain html pages with an Adobe DRM meta "
 "identifier tag"
-msgstr "チェック: Adobe DRMのmeta識別子タグを含むhtmlページがあるEPUBフォーマット"
+msgstr "チェック: Adobe DRMのmeta識別子タグを含むhtmlページがあるEPUB 形式"
 
 #: config.py:98
 msgid "Check replaceable cover"
@@ -1307,7 +1307,7 @@ msgstr "チェック: 置換可能な表紙"
 msgid ""
 "Check for ePub formats with a cover that can be replaced when exporting or "
 "updating metadata with Modify ePub"
-msgstr "チェック: Modify ePubでのエクスポートやメタデータ更新時に表紙を置換できるEPUBフォーマット"
+msgstr "チェック: Modify ePubでのエクスポートや書誌の更新時に表紙を置換できるEPUB 形式"
 
 #: config.py:99
 msgid "Check non-replaceable cover"
@@ -1317,7 +1317,7 @@ msgstr "チェック: 置換不可の表紙"
 msgid ""
 "Check for ePub formats with no cover or a cover that cannot be replaced "
 "without a calibre conversion"
-msgstr "チェック: 表紙がない、またはcalibre変換なしでは表紙を置換できないEPUBフォーマット"
+msgstr "チェック: 表紙がない、またはcalibre変換なしでは表紙を置換できないEPUB 形式"
 
 #: config.py:100
 msgid "Check calibre SVG cover"
@@ -1327,7 +1327,7 @@ msgstr "チェック: calibre SVG表紙"
 msgid ""
 "Check for ePub formats with a cover that has been inserted by a calibre "
 "conversion or Modify ePub and that is SVG"
-msgstr "チェック: calibre変換またはModify ePubで挿入されたSVG表紙があるEPUBフォーマット"
+msgstr "チェック: calibre変換またはModify ePubで挿入されたSVG表紙があるEPUB 形式"
 
 #: config.py:101
 msgid "Check no calibre SVG cover"
@@ -1337,7 +1337,7 @@ msgstr "チェック: calibre SVG表紙なし"
 msgid ""
 "Check for ePub formats that have no calibre cover inserted by a calibre "
 "conversion or Modify ePub that is SVG"
-msgstr "チェック: calibre変換またはModify ePubで挿入されたSVG表紙がないEPUBフォーマット"
+msgstr "チェック: calibre変換またはModify ePubで挿入されたSVG表紙がないEPUB 形式"
 
 #: config.py:102
 msgid "Check calibre conversion"
@@ -1345,7 +1345,7 @@ msgstr "チェック: calibre変換"
 
 #: config.py:102
 msgid "Check for ePub formats that have been converted by calibre"
-msgstr "チェック: calibreで変換されたEPUBフォーマット"
+msgstr "チェック: calibreで変換されたEPUB 形式"
 
 #: config.py:103
 msgid "Check not calibre conversion"
@@ -1353,7 +1353,7 @@ msgstr "チェック: calibre変換でない"
 
 #: config.py:103
 msgid "Check for ePub formats that have not been converted by calibre"
-msgstr "チェック: calibreで変換されていないEPUBフォーマット"
+msgstr "チェック: calibreで変換されていないEPUB 形式"
 
 #: config.py:104
 msgid "Check corrupt zip"
@@ -1371,7 +1371,7 @@ msgstr "チェック: <address> SMARTタグ"
 msgid ""
 "Check for ePub formats that have <address> elements from a poor conversion "
 "with Word smart tags"
-msgstr "チェック: Wordのスマートタグによる不十分な変換で <address> 要素があるEPUBフォーマット"
+msgstr "チェック: Wordのスマートタグによる不十分な変換で <address> 要素があるEPUB 形式"
 
 #: config.py:106 config.py:107 config.py:108 config.py:109 config.py:110
 #: config.py:111 config.py:112 config.py:113 config.py:114 config.py:115
@@ -1385,7 +1385,7 @@ msgstr "チェック: 埋め込みフォント"
 
 #: config.py:107
 msgid "Check for ePub formats with embedded fonts"
-msgstr "チェック: 埋め込みフォントがあるEPUBフォーマット"
+msgstr "チェック: 埋め込みフォントがあるEPUB 形式"
 
 #: config.py:108
 msgid "Check @font-face"
@@ -1395,7 +1395,7 @@ msgstr "チェック: @font-face"
 msgid ""
 "Check for ePub formats with CSS or html files that contain @font-face "
 "declarations"
-msgstr "チェック: @font-face宣言を含むCSSまたはhtmlファイルがあるEPUBフォーマット"
+msgstr "チェック: @font-face宣言を含むCSSまたはhtmlファイルがあるEPUB 形式"
 
 #: config.py:109
 msgid "Check Adobe .xpgt margins"
@@ -1403,7 +1403,7 @@ msgstr "チェック: Adobe .xpgtマージン"
 
 #: config.py:109
 msgid "Check for ePub formats with an xpgt file with non-zero margins"
-msgstr "チェック: マージンが非ゼロのxpgtファイルがあるEPUBフォーマット"
+msgstr "チェック: マージンが非ゼロのxpgtファイルがあるEPUB 形式"
 
 #: config.py:110
 msgid "Check Adobe inline .xpgt links"
@@ -1412,7 +1412,7 @@ msgstr "チェック: Adobeインライン.xpgtリンク"
 #: config.py:110
 msgid ""
 "Check for ePub formats that contain html pages with links to an xpgt file"
-msgstr "チェック: xpgtファイルへのリンクを含むhtmlページがあるEPUBフォーマット"
+msgstr "チェック: xpgtファイルへのリンクを含むhtmlページがあるEPUB 形式"
 
 #: config.py:111
 msgid "Check CSS non-justified"
@@ -1422,7 +1422,7 @@ msgstr "チェック: CSS両端揃えなし"
 msgid ""
 "Check for ePub formats with CSS files that do not contain a text-align: "
 "justify style"
-msgstr "チェック: text-align: justifyスタイルを含まないCSSファイルがあるEPUBフォーマット"
+msgstr "チェック: text-align: justifyスタイルを含まないCSSファイルがあるEPUB 形式"
 
 #: config.py:112
 msgid "Check CSS book margins"
@@ -1432,7 +1432,7 @@ msgstr "チェック: CSSのbookマージン"
 msgid ""
 "Check for ePub formats with book level CSS margins conflicting with calibre "
 "Preferences"
-msgstr "チェック: bookレベルのCSSマージンがcalibreの設定と競合するEPUBフォーマット"
+msgstr "チェック: bookレベルのCSSマージンがcalibreの設定と競合するEPUB 形式"
 
 #: config.py:113
 msgid "Check CSS no book margins"
@@ -1440,7 +1440,7 @@ msgstr "チェック: CSSのbookマージンなし"
 
 #: config.py:113
 msgid "Check for ePub formats that do not contain CSS book level margins"
-msgstr "チェック: bookレベルのCSSマージンを含まないEPUBフォーマット"
+msgstr "チェック: bookレベルのCSSマージンを含まないEPUB 形式"
 
 #: config.py:114
 msgid "Check inline @page margins"
@@ -1448,7 +1448,7 @@ msgstr "チェック: インライン@pageマージン"
 
 #: config.py:114
 msgid "Check for ePub formats that contain @page CSS margins in each flow"
-msgstr "チェック: 各フローに@page CSSマージンを含むEPUBフォーマット"
+msgstr "チェック: 各フローに@page CSSマージンを含むEPUB 形式"
 
 #: config.py:115
 msgid "Check javascript <script>"
@@ -1456,7 +1456,7 @@ msgstr "チェック: JavaScript <script>"
 
 #: config.py:115
 msgid "Check for ePub formats that contain inline javascript <script> blocks"
-msgstr "チェック: インラインJavaScriptの <script> ブロックを含むEPUBフォーマット"
+msgstr "チェック: インラインJavaScriptの <script> ブロックを含むEPUB 形式"
 
 #: config.py:116
 msgid "Check smarten punctuation"
@@ -1464,7 +1464,7 @@ msgstr "チェック: 約物の整形"
 
 #: config.py:116
 msgid "Check for ePub formats that contain unsmartened punctuation"
-msgstr "チェック: 未整形の約物を含むEPUBフォーマット"
+msgstr "チェック: 未整形の約物を含むEPUB 形式"
 
 #: config.py:118
 msgid "Check missing EBOK cdetype"
@@ -1474,7 +1474,7 @@ msgstr "チェック: EBOK cdetypeなし"
 msgid ""
 "Check for MOBI/AZW/AZW3 formats missing the cdetype of EBOK required for a "
 "Kindle Fire"
-msgstr "チェック: Kindle Fireに必要なcdetype EBOKがないMOBI/AZW/AZW3フォーマット"
+msgstr "チェック: Kindle Fireに必要なcdetype EBOKがないMOBI/AZW/AZW3 形式"
 
 #: config.py:118 config.py:119 config.py:120 config.py:121
 msgid "Check Mobi"
@@ -1488,7 +1488,7 @@ msgstr "チェック: ASIN識別子なし"
 msgid ""
 "Check for MOBI/AZW/AZW3 formats missing an ASIN in EXTH 113 required for "
 "reading on a Kindle Fire"
-msgstr "チェック: Kindle Fireでの読書に必要なEXTH 113のASINがないMOBI/AZW/AZW3フォーマット"
+msgstr "チェック: Kindle Fireでの読書に必要なEXTH 113のASINがないMOBI/AZW/AZW3 形式"
 
 #: config.py:120
 msgid "Check Twitter/Facebook disabled"
@@ -1500,7 +1500,7 @@ msgid ""
 "504 to enable \"share\" features on Facebook or Twitter"
 msgstr ""
 "チェック: FacebookやTwitterの \"共有\" 機能を有効にするASINが、EXTH 113とEXTH "
-"504のどちらにもないMOBI/AZW/AZW3フォーマット"
+"504のどちらにもないMOBI/AZW/AZW3 形式"
 
 #: config.py:121
 msgid "Check clipping limit"
@@ -1510,7 +1510,7 @@ msgstr "チェック: クリッピング制限"
 msgid ""
 "Check for MOBI/AZW/AZW3 formats that have a clipping limit specified by the "
 "publisher in EXTH header 401"
-msgstr "チェック: EXTHヘッダー401で出版社がクリッピング制限を指定しているMOBI/AZW/AZW3フォーマット"
+msgstr "チェック: EXTHヘッダー401で出版社がクリッピング制限を指定しているMOBI/AZW/AZW3 形式"
 
 #: config.py:123
 msgid "Check title sort"
@@ -1759,11 +1759,11 @@ msgstr "検索: 表紙がない本"
 
 #: config.py:153
 msgid "Check missing formats"
-msgstr "チェック: フォーマットなし"
+msgstr "チェック: 形式なし"
 
 #: config.py:153
 msgid "Find books missing formats"
-msgstr "検索: フォーマットがない本"
+msgstr "検索: 形式がない本"
 
 #: config.py:155
 msgid "Find ePub books with text matching your own regular expression"
@@ -1855,7 +1855,7 @@ msgid ""
 "For MOBI/AZW/AZW3 formats, assign the current amazon identifier (uuid if not"
 " present) as an ASIN to EXTH 113 and 504 fields"
 msgstr ""
-"MOBI/AZW/AZW3フォーマットについて、現在のamazon識別子 (なければuuid) をASINとしてEXTH "
+"MOBI/AZW/AZW3 形式について、現在のamazon識別子 (なければuuid) をASINとしてEXTH "
 "113と504のフィールドに設定します"
 
 #: config.py:169
@@ -1902,7 +1902,7 @@ msgstr "各本のタグ数を数えるときに、これらのタグを除外し
 
 #: config.py:315
 msgid "Other options"
-msgstr "他の設定"
+msgstr "その他のオプション"
 
 #: config.py:320
 msgid "Author initials format:"
@@ -2046,7 +2046,7 @@ msgstr "検索式"
 
 #: dialogs.py:575
 msgid "Clear search history"
-msgstr "検索履歴をクリアします"
+msgstr "検索履歴を消去"
 
 #: dialogs.py:580
 msgid "&Ignore case"
@@ -2066,13 +2066,13 @@ msgstr ""
 
 #: dialogs.py:586
 msgid "Does not contain"
-msgstr ""
+msgstr "含めない"
 
 #: dialogs.py:587
 msgid ""
 "Include an ePub only when the expression is not found in any file within the"
 " selected scopes."
-msgstr ""
+msgstr "選択したスコープのどのファイルにもその表現が見つからない場合にのみ、ePubを含めてください。"
 
 #: dialogs.py:592
 msgid "Scope"

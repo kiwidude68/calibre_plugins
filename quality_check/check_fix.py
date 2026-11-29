@@ -172,8 +172,10 @@ class FixCheck(BaseCheck):
 
         total_count, result_ids, cancelled_msg = self.check_all_files(adjust_book_author_sort, show_matches=False,
                                                                   status_msg_type=_('books with incorrect author sort'))
-        msg = _('Checked %d books, updated %d author sorts%s') % \
-                    (total_count, len(result_ids), cancelled_msg)
+        msg = _('Checked %d books, updated %d author sorts') % \
+                    (total_count, len(result_ids))
+        if cancelled_msg:
+            msg += cancelled_msg
         self.gui.status_bar.showMessage(msg)
         if len(result_ids) == 0:
             self.gui.status_bar.showMessage(_('All author sorts are correct'))
@@ -197,8 +199,10 @@ class FixCheck(BaseCheck):
 
         total_count, result_ids, cancelled_msg = self.check_all_files(adjust_book_title_sort, show_matches=False,
                                                                   status_msg_type=_('books with incorrect title sort'))
-        msg = _('Checked %d books, updated %d title sorts%s') % \
-                    (total_count, len(result_ids), cancelled_msg)
+        msg = _('Checked %d books, updated %d title sorts') % \
+                    (total_count, len(result_ids))
+        if cancelled_msg:
+            msg += cancelled_msg
         self.gui.status_bar.showMessage(msg)
         if len(result_ids) == 0:
             self.gui.status_bar.showMessage(_('All title sorts are correct'))
@@ -215,6 +219,8 @@ class FixCheck(BaseCheck):
                 return False
             mark_book = False
             for fmt in formats.split(','):
+                if not fmt:
+                    continue
                 db_size = db.new_api.format_db_size(book_id, fmt)
                 book_path = db.format_abspath(book_id, fmt, index_is_id=True)
                 if not book_path:
@@ -237,8 +243,10 @@ class FixCheck(BaseCheck):
         total_count, result_ids, cancelled_msg = self.check_all_files(evaluate_book,
                                                                   marked_text='file_size_updated',
                                                                   status_msg_type=_('books for invalid file sizes'))
-        msg = _('Checked %d books, updated %d format sizes in %d books%s') % \
-                    (total_count, self.updated_format_count, len(result_ids), cancelled_msg)
+        msg = _('Checked %d books, updated %d format sizes in %d books') % \
+                    (total_count, self.updated_format_count, len(result_ids))
+        if cancelled_msg:
+            msg += cancelled_msg
         self.gui.status_bar.showMessage(msg)
         if len(result_ids) == 0:
             self.gui.status_bar.showMessage(_('All book format sizes are correct'))
@@ -262,8 +270,10 @@ class FixCheck(BaseCheck):
         total_count, result_ids, cancelled_msg = self.check_all_files(evaluate_book,
                                                                   marked_text='book_path_updated',
                                                                   status_msg_type=_('books with paths missing commas'))
-        msg = _('Checked %d books, updated %d paths%s') % \
-                    (total_count, len(result_ids), cancelled_msg)
+        msg = _('Checked %d books, updated %d paths') % \
+                    (total_count, len(result_ids))
+        if cancelled_msg:
+            msg += cancelled_msg
         self.gui.status_bar.showMessage(msg)
         if len(result_ids) == 0:
             self.gui.status_bar.showMessage(_('All books have up to date paths'))
@@ -494,8 +504,10 @@ class FixCheck(BaseCheck):
         if sort_map:
             db.set_sort_for_authors(sort_map, update_books=False)
 
-        msg = _('Checked %d books, normalize fields %d in %d books, and %d author sort key%s') % \
-                    (total_count, total_field_count, len(result_ids), len(sort_map), cancelled_msg)
+        msg = _('Checked %d books, normalize fields %d in %d books, and %d author sort keys') % \
+                    (total_count, total_field_count, len(result_ids), len(sort_map))
+        if cancelled_msg:
+            msg += cancelled_msg
         self.gui.status_bar.showMessage(msg)
         if len(result_ids) == 0 and len(sort_map) == 0:
             self.gui.status_bar.showMessage(_('All text fields are normalize'))

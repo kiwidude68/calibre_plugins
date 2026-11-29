@@ -89,17 +89,22 @@ class CoverCheck(BaseCheck):
                                                                   marked_text='cover_check',
                                                                   status_msg_type=_('books for covers'))
 
-        msg = _('Checked %d books, found %d cover matches%s') % (total_count, len(result_ids), cancelled_msg)
+        msg = _('Checked %d books, found %d cover matches') % (total_count, len(result_ids))
+        if cancelled_msg:
+            msg += cancelled_msg
         self.gui.status_bar.showMessage(msg)
         if len(result_ids) == 0:
-            d = ResultsSummaryDialog(self.gui, _('No Matches%s')%cancelled_msg, _('No matches found'), self.log)
+            dialog_title = _('No Matches')
+            if cancelled_msg:
+                dialog_title += cancelled_msg
+            d = ResultsSummaryDialog(self.gui, dialog_title, _('No matches found'), self.log)
             d.exec_()
         elif self.log.plain_text:
-            d = ResultsSummaryDialog(self.gui, _('Quality Check'),
-                                     _('%d matches found, see log for errors%s')%(total_count,cancelled_msg),
-                                     self.log)
+            dialog_message = _('Found %d matches, see log for errors') % len(result_ids)
+            if cancelled_msg:
+                dialog_message += cancelled_msg
+            d = ResultsSummaryDialog(self.gui, _('Quality Check'), dialog_message, self.log)
             d.exec_()
-
 
     def _evaluate_dimensions(self, check_operator, cover_width, cover_height, min_image_width, min_image_height):
         if check_operator == _('less than'):

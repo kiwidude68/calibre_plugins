@@ -168,8 +168,10 @@ class MetadataCheck(BaseCheck):
         msg = 'Checked %d books, found %d matches' %(total_count, len(result_ids))
         self.gui.status_bar.showMessage(msg)
         if len(result_ids) == 0:
-            info_dialog(self.gui, _('No Matches%s')%cancelled_msg,
-                               _('All searched books have unique ISBNs'), show=True)
+            dialog_title = _('No Matches')
+            if cancelled_msg:
+                dialog_title += cancelled_msg
+            info_dialog(self.gui, dialog_title, _('All searched books have unique ISBNs'), show=True)
 
 
     def check_duplicate_series(self):
@@ -201,8 +203,10 @@ class MetadataCheck(BaseCheck):
         msg = 'Checked %d books, found %d matches' %(total_count, len(result_ids))
         self.gui.status_bar.showMessage(msg)
         if len(result_ids) == 0:
-            info_dialog(self.gui, _('No Matches%s')%cancelled_msg,
-                               _('All searched books have unique series indexes'), show=True)
+            dialog_title = _('No Matches')
+            if cancelled_msg:
+                dialog_title += cancelled_msg
+            info_dialog(self.gui, dialog_title, _('All searched books have unique series indexes'), show=True)
 
 
     def check_series_gaps(self):
@@ -263,10 +267,15 @@ class MetadataCheck(BaseCheck):
         msg = _('Checked %d books, found %d gaps in %d series') %(total_count, book_gap_count, series_gap_count)
         self.gui.status_bar.showMessage(msg)
         if len(result_ids) == 0:
-            info_dialog(self.gui, _('No Matches%s')%cancelled_msg,
-                               _('No series gaps exist in the books searched'), show=True)
+            dialog_title = _('No Matches')
+            if cancelled_msg:
+                dialog_title += cancelled_msg
+            info_dialog(self.gui, dialog_title, _('No series gaps exist in the books searched'), show=True)
         else:
-            ResultsSummaryDialog(self.gui, _('Series Gaps Found%s')%cancelled_msg, msg, self.log).exec_()
+            dialog_title = _('Series Gaps Found')
+            if cancelled_msg:
+                dialog_title += cancelled_msg
+            ResultsSummaryDialog(self.gui, dialog_title, msg, self.log).exec_()
 
 
     def check_series_pubdate(self):
@@ -326,10 +335,15 @@ class MetadataCheck(BaseCheck):
         msg = _('Checked %d books, found %d disordered in %d series') %(total_count, book_disorder_count, series_disorder_count)
         self.gui.status_bar.showMessage(msg)
         if len(result_ids) == 0:
-            info_dialog(self.gui, _('No Matches%s')%cancelled_msg,
-                               _('No series pubdate disorders exist in the books searched'), show=True)
+            dialog_title = _('No Matches')
+            if cancelled_msg:
+                dialog_title += cancelled_msg
+            info_dialog(self.gui, dialog_title, _('No series pubdate disorders exist in the books searched'), show=True)
         else:
-            ResultsSummaryDialog(self.gui, _('Series Pubdate Issues Found'), msg, self.log).exec_()
+            dialog_title = _('Series Pubdate Issues Found')
+            if cancelled_msg:
+                dialog_title += cancelled_msg
+            ResultsSummaryDialog(self.gui, dialog_title, msg, self.log).exec_()
 
 
     def check_tags_count(self):

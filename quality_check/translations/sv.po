@@ -3,8 +3,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Merarom <merarom@yahoo.es>, 2022
 # efef6ec5b435a041fce803c7f8af77d2_2341d43, 2022
+# Merarom <merarom@yahoo.es>, 2022
 # Henrik Mattsson-Mårn <h@reglage.net>, 2025
 # Jonatan Nyberg, 2026
 # 
@@ -28,7 +28,7 @@ msgstr "Kortkommandon"
 
 #: ..\common\common_dialogs.py:112
 msgid "Restart calibre now"
-msgstr "Starta om calibre nu."
+msgstr "Starta om calibre nu"
 
 #: ..\common\common_dialogs.py:128
 msgid "Preferences for:"
@@ -40,7 +40,7 @@ msgstr "Rensa"
 
 #: ..\common\common_dialogs.py:162
 msgid "Clear all settings for this plugin"
-msgstr "Rensa alla inställningar för detta tillägg"
+msgstr "Rensa alla inställningar för denna insticksmodul"
 
 #: ..\common\common_dialogs.py:189
 msgid ""
@@ -55,8 +55,8 @@ msgid ""
 "Any settings in other libraries or stored in a JSON file in your calibre "
 "plugins folder will not be touched."
 msgstr ""
-"Alla inställningar i andra bibliotek eller sparade i en JSON-fil i din "
-"calibre-tilläggsmapp kommer inte att röras."
+"Inställningar i andra bibliotek eller i en JSON-fil i calibres mapp för "
+"insticksmoduler påverkas inte."
 
 #: ..\common\common_dialogs.py:192 ..\common\common_dialogs.py:212
 msgid "You must restart calibre afterwards."
@@ -80,8 +80,8 @@ msgid ""
 "Are you sure you want to clear your settings in this library for this "
 "plugin?"
 msgstr ""
-"Är du säker på att du vill rensa dina inställningar i detta bibliotek för "
-"detta tillägg?"
+"Är du säker på att du vill rensa dina inställningar i det här biblioteket "
+"för denna insticksmodul?"
 
 #: ..\common\common_dialogs.py:221
 msgid "Settings deleted"
@@ -89,7 +89,9 @@ msgstr "Inställningar borttagna"
 
 #: ..\common\common_dialogs.py:222
 msgid "All settings for this plugin in this library have been cleared."
-msgstr "Alla inställningar för detta tillägg i detta bibliotek har rensats."
+msgstr ""
+"Alla inställningar för denna insticksmodul i det här biblioteket har "
+"rensats."
 
 #: ..\common\common_dialogs.py:296
 msgid "Copy to clipboard"
@@ -97,7 +99,7 @@ msgstr "Kopiera till urklipp"
 
 #: ..\common\common_widgets.py:105
 msgid "Undefined"
-msgstr "Odefinerad"
+msgstr "Odefinierad"
 
 #: ..\common\common_widgets.py:160
 msgid "Restart required"
@@ -107,7 +109,7 @@ msgstr "Kräver omstart"
 msgid ""
 "Title image not found - you must restart Calibre before using this plugin!"
 msgstr ""
-"Titelbilden hittades inte - du måste starta om calibre innan du använder "
+"Titelbilden hittades inte – du måste starta om calibre innan du använder "
 "denna insticksmodul!"
 
 #: ..\common\common_widgets.py:234
@@ -266,10 +268,11 @@ msgstr "OS-restfiler"
 #: check_epub.py:211
 msgid "Finding ePubs that do not contain the expression in selected scopes"
 msgstr ""
+"Söker efter ePub-böcker som inte innehåller uttrycket i de valda sökområdena"
 
 #: check_epub.py:213
 msgid "Searching for expression"
-msgstr ""
+msgstr "Söker efter uttrycket"
 
 #: check_epub.py:285
 msgid "Matches in book: <b>%s</b>"
@@ -281,7 +284,7 @@ msgstr "Första träffen i boken: <b>%s</b>"
 
 #: check_epub.py:292
 msgid "Expression not found in selected scopes for book: <b>%s</b>"
-msgstr ""
+msgstr "Uttrycket hittades inte i de valda sökområdena för boken: <b>%s</b>"
 
 #: check_epub.py:297 check_epub.py:329 check_epub.py:369
 msgid "Invalid epub:"
@@ -427,7 +430,7 @@ msgstr "Ingen OPF-fil i:"
 
 #: check_epub.py:897
 msgid "No supported meta tag or non-xml cover in:"
-msgstr "Ingen meta-tagg som stöds eller omslag som inte är XML i:"
+msgstr "Ingen metatagg som stöds eller något omslag i annat format än XML i:"
 
 #: check_epub.py:902
 msgid "DRM Encrypted cover in:"
@@ -533,7 +536,7 @@ msgstr "ePub-böcker för kontroll av metadata som inte är dc:"
 
 #: check_epub.py:1212
 msgid "Manifest file missing from: <b>%s</b>"
-msgstr "Manifestfil saknas i: <b>%s</b>"
+msgstr "En fil som anges i manifestet saknas i: <b>%s</b>"
 
 #: check_epub.py:1226
 msgid "All searched ePub books have a valid opf manifest"
@@ -541,7 +544,7 @@ msgstr "Alla genomsökta ePub-böcker har ett giltigt OPF-manifest"
 
 #: check_epub.py:1228
 msgid "ePub books for missing files in opf"
-msgstr "ePub-böcker med filer som saknas i OPF"
+msgstr "ePub-böcker där filer som anges i OPF-manifestet saknas"
 
 #: check_epub.py:1253 check_epub.py:1292
 msgid "Ignoring DRM protected ePub: "
@@ -601,11 +604,11 @@ msgstr "ePub-böcker för DRM"
 
 #: check_epub.py:1511
 msgid "No searched ePub books have Adobe DRM meta tags"
-msgstr "Ingen av de genomsökta ePub-böckerna har Adobe DRM-meta-taggar"
+msgstr "Ingen av de genomsökta ePub-böckerna har Adobe DRM-metataggar"
 
 #: check_epub.py:1513
 msgid "ePub books for Adobe DRM meta tags"
-msgstr "ePub-böcker för Adobe DRM-meta-taggar"
+msgstr "ePub-böcker för Adobe DRM-metataggar"
 
 #: check_epub.py:1545
 msgid "No searched ePub books have \\<address\\> smart tags"
@@ -712,7 +715,7 @@ msgstr "\tInnehåller .js-fil: %s"
 
 #: check_epub.py:1874
 msgid "\tContains inline javascript: %s"
-msgstr "\tInnehåller infogad JavaScript: %s"
+msgstr "\tInnehåller infogad JavaScript-kod: %s"
 
 #: check_epub.py:1876
 msgid "ePub with Javascript: %s"
@@ -757,11 +760,11 @@ msgstr "Formaterade om initialerna för %d av %d bokförfattare"
 
 #: check_fix.py:154
 msgid "Renaming authors to ascii for"
-msgstr "Byter namn på författare till ASCII för"
+msgstr "Omvandlar författarnamn till ASCII för"
 
 #: check_fix.py:159
 msgid "Renamed to ascii %d of %d book authors"
-msgstr "Bytte namn till ASCII för %d av %d bokförfattare"
+msgstr "Omvandlade %d av %d författarnamn till ASCII"
 
 #: check_fix.py:174
 msgid "books with incorrect author sort"
@@ -844,7 +847,7 @@ msgstr "Rensningen slutfördes"
 #: check_fix.py:306
 msgid "Deleted %d files/folders with %d errors. See details for more info."
 msgstr ""
-"Tog bort %d filer/mappar med %d fel. Se informationen för mer upplysningar."
+"Tog bort %d filer/mappar med %d fel. Se detaljerna för mer information."
 
 #: check_fix.py:334
 msgid "Removed folder: %s"
@@ -947,11 +950,11 @@ msgstr "Alla genomsökta böcker har unika ISBN"
 
 #: check_metadata.py:191
 msgid "books for duplicate series"
-msgstr "böcker med dubblerade serievärden"
+msgstr "böcker med dubblerade nummer inom samma serie"
 
 #: check_metadata.py:205
 msgid "All searched books have unique series indexes"
-msgstr "Alla genomsökta böcker har unika serienummer"
+msgstr "Alla genomsökta böcker har unika nummer inom respektive serie"
 
 #: check_metadata.py:263
 msgid "Checked %d books, found %d gaps in %d series"
@@ -967,7 +970,7 @@ msgstr "Serieluckor hittades%s"
 
 #: check_metadata.py:293
 msgid "books for series pubdate order"
-msgstr "böcker för seriers publiceringsdatumordning"
+msgstr "böcker för kontroll av seriernas utgivningsordning"
 
 #: check_metadata.py:326
 msgid "Checked %d books, found %d disordered in %d series"
@@ -976,8 +979,7 @@ msgstr "Kontrollerade %d böcker, hittade %d i fel ordning i %d serier"
 #: check_metadata.py:330
 msgid "No series pubdate disorders exist in the books searched"
 msgstr ""
-"Inga fel i seriernas publiceringsdatumordning finns bland de genomsökta "
-"böckerna"
+"Serieordningen stämmer med utgivningsordningen för alla genomsökta böcker"
 
 #: check_metadata.py:332
 msgid "Series Pubdate Issues Found"
@@ -1033,11 +1035,11 @@ msgstr "böcker med ogiltigt skiftläge i författarnamn"
 
 #: check_metadata.py:493
 msgid "All searched book authors have alphabetic names"
-msgstr "Alla författare i de genomsökta böckerna har alfabetiska namn"
+msgstr "Alla författarnamn i de genomsökta böckerna har giltiga tecken"
 
 #: check_metadata.py:495
 msgid "books with authors having non-alphabetic names"
-msgstr "böcker med författarnamn som innehåller icke-alfabetiska tecken"
+msgstr "böcker med författarnamn som innehåller otillåtna tecken"
 
 #: check_metadata.py:512
 msgid "All searched book authors have ascii names"
@@ -1195,7 +1197,7 @@ msgstr ""
 
 #: config.py:82
 msgid "Check manifest files missing"
-msgstr "Kontrollera saknade manifestfiler"
+msgstr "Kontrollera saknade filer som anges i manifestet"
 
 #: config.py:82
 msgid ""
@@ -1348,15 +1350,15 @@ msgstr "Kontrollera ePub-format med XML-filer för DRM-kryptering"
 
 #: config.py:97
 msgid "Check Adobe DRM meta tag"
-msgstr "Kontrollera Adobe DRM-meta-tagg"
+msgstr "Kontrollera metatagg för Adobe DRM"
 
 #: config.py:97
 msgid ""
 "Check for ePub formats that contain html pages with an Adobe DRM meta "
 "identifier tag"
 msgstr ""
-"Kontrollera ePub-format som innehåller HTML-sidor med en Adobe DRM-"
-"metaidentifierartagg"
+"Kontrollera ePub-format vars HTML-sidor innehåller en metatagg med en Adobe "
+"DRM-identifierare"
 
 #: config.py:98
 msgid "Check replaceable cover"
@@ -1532,7 +1534,7 @@ msgstr ""
 
 #: config.py:115
 msgid "Check javascript <script>"
-msgstr "Kontrollera javascript <script>"
+msgstr "Kontrollera JavaScript <script>"
 
 #: config.py:115
 msgid "Check for ePub formats that contain inline javascript <script> blocks"
@@ -1652,11 +1654,11 @@ msgstr "Hitta böcker som har dubblerade ISBN-värden"
 
 #: config.py:128
 msgid "Check duplicate series"
-msgstr "Kontrollera dubblerade serier"
+msgstr "Kontrollera dubblerade serienummer"
 
 #: config.py:128
 msgid "Find books that have duplicate series values"
-msgstr "Hitta böcker som har dubblerade serievärden"
+msgstr "Hitta böcker med samma serienummer inom en serie"
 
 #: config.py:129
 msgid "Check series gaps"
@@ -1680,11 +1682,11 @@ msgstr "Hitta böcker med för många taggar"
 
 #: config.py:132
 msgid "Check html comments"
-msgstr "Kontrollera html-kommentarer"
+msgstr "Kontrollera HTML-kommentarer"
 
 #: config.py:132
 msgid "Find books which have comments html with style formatting embedded"
-msgstr "Hitta böcker vars kommentarer innehåller HTML med inbäddad formatmall"
+msgstr "Hitta böcker vars kommentarer innehåller HTML-formatering"
 
 #: config.py:133
 msgid "Check no html comments"
@@ -1720,19 +1722,19 @@ msgstr "Hitta författarnamn som enbart består av versaler eller gemener"
 
 #: config.py:137
 msgid "Check authors non alphabetic"
-msgstr "Kontrollera icke-alfabetiska författarnamn"
+msgstr "Kontrollera författarnamn med otillåtna tecken"
 
 #: config.py:137
 msgid ""
 "Find authors with non-alphabetic characters such as semi-colons indicating "
 "cruft or incorrect separators"
 msgstr ""
-"Hitta författarnamn med icke-alfabetiska tecken, till exempel semikolon, som"
-" tyder på restdata eller felaktiga avgränsare"
+"Hitta författarnamn med otillåtna tecken, till exempel semikolon, som tyder "
+"på restdata eller felaktiga avgränsare"
 
 #: config.py:138
 msgid "Check authors non ascii"
-msgstr "Kontrollera författarnamn som inte är ASCII"
+msgstr "Kontrollera författarnamn med icke-ASCII-tecken"
 
 #: config.py:138
 msgid "Find authors with non-ascii names (e.g. with diacritics)"
@@ -1760,11 +1762,11 @@ msgstr "Hitta titlar som möjligen innehåller serieinformation i namnet"
 
 #: config.py:141
 msgid "Check titles for title case"
-msgstr "Kontrollera skiftläge i titlar"
+msgstr "Kontrollera inledande versaler i titlar"
 
 #: config.py:141
 msgid "Find titles which are candidates to apply the titlecase function to"
-msgstr "Hitta titlar som är kandidater för funktionen för skiftläge i titlar"
+msgstr "Hitta titlar som kan behöva formateras med inledande versaler"
 
 #: config.py:143
 msgid "Check missing title"
@@ -1892,15 +1894,15 @@ msgstr ""
 
 #: config.py:162
 msgid "Rename author to ascii"
-msgstr "Byt författarnamn till ASCII"
+msgstr "Omvandla författarnamn till ASCII"
 
 #: config.py:162
 msgid ""
 "For the selected book(s) rename the author to remove any accents and "
 "diacritics characters"
 msgstr ""
-"Byt författarnamn för de valda böckerna så att accenter och diakritiska "
-"tecken tas bort"
+"Omvandla författarnamnen för de valda böckerna till ASCII genom att ta bort "
+"accenter och diakritiska tecken"
 
 #: config.py:163
 msgid "Set author sort"
@@ -1924,7 +1926,7 @@ msgid ""
 "tweak preference"
 msgstr ""
 "Ersätt titelsorteringen för de valda böckerna med ett värde baserat på din "
-"finjusteringsinställning"
+"inställning under Justeringar"
 
 #: config.py:165
 msgid "Check and repair book sizes"
@@ -2002,7 +2004,7 @@ msgstr "Böcker med fler taggar än detta värde visas"
 
 #: config.py:305
 msgid "Exclude tags:"
-msgstr "Exkludera taggar:"
+msgstr "Undanta taggar:"
 
 #: config.py:306
 msgid "Exclude these tags from when counting the tags for each book"
@@ -2032,7 +2034,7 @@ msgid ""
 "Uncheck this option if you do not want interactive dialogs to appear "
 "summarising the operation"
 msgstr ""
-"Avmarkera alternativet om du inte vill att interaktiva dialogrutor som "
+"Markera alternativet om du inte vill att interaktiva dialogrutor som "
 "sammanfattar åtgärden ska visas"
 
 #: config.py:334
@@ -2052,9 +2054,7 @@ msgstr "Synliga menyer"
 
 #: config.py:353
 msgid "Edit the keyboard shortcuts associated with this plugin"
-msgstr ""
-"Redigera tangentbordets kortkommandon som hör samman med detta "
-"tilläggsprogram"
+msgstr "Redigera kortkommandona för denna insticksmodul"
 
 #: config.py:357
 msgid "&View library preferences"
@@ -2062,7 +2062,7 @@ msgstr "&Visa biblioteksinställningar"
 
 #: config.py:358
 msgid "View data stored in the library database for this plugin"
-msgstr "Visa data lagrat i biblioteksdatabasen för detta tilläggsprogram"
+msgstr "Visa data som lagras i biblioteksdatabasen för denna insticksmodul"
 
 #: dialogs.py:40
 msgid "Checking"
@@ -2131,7 +2131,7 @@ msgstr "Kvalitetskontroll – lägg till undantag"
 
 #: dialogs.py:335
 msgid "Exclude Books"
-msgstr "Exkludera böcker"
+msgstr "Undanta böcker"
 
 #: dialogs.py:339
 msgid "Exclude selected books(s) from the following Quality Check:"
@@ -2183,17 +2183,19 @@ msgstr ""
 
 #: dialogs.py:586
 msgid "Does not contain"
-msgstr ""
+msgstr "Innehåller inte"
 
 #: dialogs.py:587
 msgid ""
 "Include an ePub only when the expression is not found in any file within the"
 " selected scopes."
 msgstr ""
+"Ta endast med en ePub-fil om uttrycket inte hittas i någon fil inom de valda"
+" sökområdena."
 
 #: dialogs.py:592
 msgid "Scope"
-msgstr "Område"
+msgstr "Sökområde"
 
 #: dialogs.py:597
 msgid "&HTML content"
@@ -2265,11 +2267,11 @@ msgstr "Inget sökområde"
 
 #: dialogs.py:641
 msgid "You must specify a scope for the ePub search."
-msgstr "Du måste ange ett område för ePub-sökningen."
+msgstr "Du måste ange ett sökområde för ePub-sökningen."
 
 #: dialogs.py:701
 msgid "Fixing"
-msgstr "Fixar"
+msgstr "Åtgärdar"
 
 #: dialogs.py:714
 msgid "Fix completed"
