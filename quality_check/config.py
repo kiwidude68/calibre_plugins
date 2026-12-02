@@ -326,7 +326,7 @@ class ConfigWidget(QWidget):
         other_layout.addWidget(self.initials_combo, 0, 1, 1, 1)
  
         self.suppress_dialog_checkbox = QCheckBox(_('Suppress Fix summary dialogs'), self)
-        self.suppress_dialog_checkbox.setToolTip(_('Uncheck this option if you do not want interactive dialogs to appear summarising the operation'))
+        self.suppress_dialog_checkbox.setToolTip(_('Check this option if you do not want interactive dialogs to appear summarising the operation'))
         if c.get(KEY_SUPPRESS_FIX_DIALOG, False):
             self.suppress_dialog_checkbox.setCheckState(Qt.Checked)
         other_layout.addWidget(self.suppress_dialog_checkbox, 1, 0, 1, 2)

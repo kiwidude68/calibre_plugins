@@ -1,5 +1,9 @@
 # Quality Check Change Log
 
+## [1.15.2] - 2026-12-02
+### Fixed
+- Incorrect tooltip on Suppress Fix summary dialogs said to uncheck to suppress instead of check.
+
 ## [1.15.1] - 2026-11-30
 ### Fixed
 - Invalid translation strings for format specifiers involving cancel messages could lead to errors
