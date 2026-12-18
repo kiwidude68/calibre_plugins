@@ -9,7 +9,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-22 20:04+1000\n"
+"POT-Creation-Date: 2026-12-02 17:33+1000\n"
 "PO-Revision-Date: 2022-09-19 14:57+0000\n"
 "Last-Translator: Martin Sowa, 2026\n"
 "Language-Team: Slovak (https://app.transifex.com/calibre/teams/19337/sk/)\n"
@@ -110,7 +110,7 @@ msgstr ""
 msgid "Create new column"
 msgstr "Vytvoriť nový stĺpec"
 
-#: action.py:38 check_base.py:69 check_covers.py:98 check_fix.py:436
+#: action.py:38 check_base.py:69 check_covers.py:106 check_fix.py:446
 msgid "Quality Check"
 msgstr "Kontrola kvality"
 
@@ -189,15 +189,16 @@ msgid "%d matches found%s, see log for details"
 msgstr "Nájdených %d zhôd%s, podrobnosti nájdete v protokole"
 
 #: check_base.py:74
-msgid "Checked %d books, found %d matches%s"
-msgstr "Skontrolovaných %d kníh, nájdených %d zhôd%s"
+msgid "Checked %d books, found %d matches"
+msgstr ""
 
-#: check_base.py:77
+#: check_base.py:79 check_covers.py:97 check_metadata.py:171
+#: check_metadata.py:206 check_metadata.py:270 check_metadata.py:338
 msgid "No Matches"
 msgstr "Žiadne zhody"
 
-#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:233
-#: check_fix.py:508 check_metadata.py:67 check_mobi.py:38
+#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:239
+#: check_fix.py:520 check_metadata.py:67 check_mobi.py:38
 msgid "Quality Check failed"
 msgstr "Kontrola kvality zlyhala"
 
@@ -206,12 +207,12 @@ msgstr "Kontrola kvality zlyhala"
 msgid "Unknown menu key for %s of '%s'"
 msgstr "Neznámy kľúč ponuky pre %s z „%s“"
 
-#: check_covers.py:70 check_covers.py:105 check_covers.py:135 dialogs.py:79
+#: check_covers.py:70 check_covers.py:110 check_covers.py:140 dialogs.py:79
 #: dialogs.py:109 dialogs.py:114
 msgid "less than"
 msgstr "menší ako"
 
-#: check_covers.py:72 check_covers.py:110 check_covers.py:138 dialogs.py:79
+#: check_covers.py:72 check_covers.py:115 check_covers.py:143 dialogs.py:79
 msgid "greater than"
 msgstr "väčší ako"
 
@@ -224,27 +225,22 @@ msgid "books for covers"
 msgstr "knihy podľa obálok"
 
 #: check_covers.py:92
-msgid "Checked %d books, found %d cover matches%s"
-msgstr "Skontrolovaných %d kníh, nájdených %d zhôd obálok%s"
+msgid "Checked %d books, found %d cover matches"
+msgstr ""
 
-#: check_covers.py:95
+#: check_covers.py:100
 msgid "No matches found"
 msgstr "Nenašli sa žiadne zhody"
 
-#: check_covers.py:95 check_metadata.py:171 check_metadata.py:204
-#: check_metadata.py:266 check_metadata.py:329
-msgid "No Matches%s"
-msgstr "Žiadne zhody%s"
+#: check_covers.py:103
+msgid "Found %d matches, see log for errors"
+msgstr ""
 
-#: check_covers.py:99
-msgid "%d matches found, see log for errors%s"
-msgstr "Nájdených %d zhôd, chyby nájdete v protokole%s"
-
-#: check_covers.py:115 check_covers.py:141 dialogs.py:81
+#: check_covers.py:120 check_covers.py:146 dialogs.py:81
 msgid "equal to"
 msgstr "rovný"
 
-#: check_covers.py:124 check_covers.py:144 dialogs.py:81 dialogs.py:121
+#: check_covers.py:129 check_covers.py:149 dialogs.py:81 dialogs.py:121
 msgid "not equal to"
 msgstr "nerovný"
 
@@ -753,144 +749,141 @@ msgid "books with incorrect author sort"
 msgstr "knihy s nesprávnym triedením autora"
 
 #: check_fix.py:175
-msgid "Checked %d books, updated %d author sorts%s"
-msgstr "Skontrolovaných %d kníh, aktualizovaných %d triedení autora%s"
+msgid "Checked %d books, updated %d author sorts"
+msgstr ""
 
-#: check_fix.py:179
+#: check_fix.py:181
 msgid "All author sorts are correct"
 msgstr "Všetky triedenia autora sú správne"
 
-#: check_fix.py:199
+#: check_fix.py:201
 msgid "books with incorrect title sort"
 msgstr "knihy s nesprávnym triedením názvu"
 
-#: check_fix.py:200
-msgid "Checked %d books, updated %d title sorts%s"
-msgstr "Skontrolovaných %d kníh, aktualizovaných %d triedení názvu%s"
+#: check_fix.py:202
+msgid "Checked %d books, updated %d title sorts"
+msgstr ""
 
-#: check_fix.py:204
+#: check_fix.py:208
 msgid "All title sorts are correct"
 msgstr "Všetky triedenia názvu sú správne"
 
-#: check_fix.py:234
+#: check_fix.py:240
 msgid "\"Check and repair book sizes\" requires calibre version 5.9 or higher."
 msgstr ""
 "„Skontrolovať a opraviť veľkosti kníh“ vyžaduje calibre verzie 5.9 alebo "
 "novšej."
 
-#: check_fix.py:239
+#: check_fix.py:245
 msgid "books for invalid file sizes"
 msgstr "knihy s neplatnými veľkosťami súborov"
 
-#: check_fix.py:240
-msgid "Checked %d books, updated %d format sizes in %d books%s"
+#: check_fix.py:246
+msgid "Checked %d books, updated %d format sizes in %d books"
 msgstr ""
-"Skontrolovaných %d kníh, aktualizovaných %d veľkostí formátov v %d knihách%s"
 
-#: check_fix.py:244
+#: check_fix.py:252
 msgid "All book format sizes are correct"
 msgstr "Všetky veľkosti formátov kníh sú správne"
 
-#: check_fix.py:264
+#: check_fix.py:272
 msgid "books with paths missing commas"
 msgstr "knihy s cestami bez čiarok"
 
-#: check_fix.py:265
-msgid "Checked %d books, updated %d paths%s"
-msgstr "Skontrolovaných %d kníh, aktualizovaných %d ciest%s"
+#: check_fix.py:273
+msgid "Checked %d books, updated %d paths"
+msgstr ""
 
-#: check_fix.py:269
+#: check_fix.py:279
 msgid "All books have up to date paths"
 msgstr "Všetky knihy majú aktuálne cesty"
 
-#: check_fix.py:281
+#: check_fix.py:291
 msgid "Choose directory to cleanup"
 msgstr "Vyberte priečinok na vyčistenie"
 
-#: check_fix.py:286
+#: check_fix.py:296
 msgid "Invalid Folder"
 msgstr "Neplatný priečinok"
 
-#: check_fix.py:287
+#: check_fix.py:297
 msgid "You should not run this feature against a Calibre library folder."
 msgstr "Túto funkciu by ste nemali spúšťať na priečinok knižnice calibre."
 
-#: check_fix.py:288
+#: check_fix.py:298
 msgid ""
 "If you do you will remove \"Empty book\" entries and corrupt your database."
 msgstr ""
 "Ak tak urobíte, odstránite položky „Prázdna kniha“ a poškodíte databázu."
 
-#: check_fix.py:297
+#: check_fix.py:307
 msgid "No files/folders were found to be deleted"
 msgstr "Nenašli sa žiadne súbory ani priečinky na odstránenie"
 
-#: check_fix.py:303 check_fix.py:310
+#: check_fix.py:313 check_fix.py:320
 msgid "Cleanup completed"
 msgstr "Čistenie dokončené"
 
-#: check_fix.py:306
+#: check_fix.py:316
 msgid "Deleted %d files/folders with %d errors. See details for more info."
 msgstr ""
 "Odstránených %d súborov/priečinkov s %d chybami. Viac informácií nájdete v "
 "podrobnostiach."
 
-#: check_fix.py:334
+#: check_fix.py:344
 msgid "Removed folder: %s"
 msgstr "Odstránený priečinok: %s"
 
-#: check_fix.py:338
+#: check_fix.py:348
 msgid "ERROR removing folder: %s"
 msgstr "CHYBA pri odstraňovaní priečinka: %s"
 
-#: check_fix.py:372
+#: check_fix.py:382
 msgid "Removed file: %s"
 msgstr "Odstránený súbor: %s"
 
-#: check_fix.py:376
+#: check_fix.py:386
 msgid "ERROR removing file: %s"
 msgstr "CHYBA pri odstraňovaní súboru: %s"
 
-#: check_fix.py:385 check_fix.py:388 check_fix.py:391
+#: check_fix.py:395 check_fix.py:398 check_fix.py:401
 msgid "identifier found"
 msgstr "identifikátor nájdený"
 
-#: check_fix.py:394
+#: check_fix.py:404
 msgid "No ASIN found, using uuid"
 msgstr "Nenašiel sa žiadny ASIN, používa sa uuid"
 
-#: check_fix.py:428
+#: check_fix.py:438
 msgid "Fixing ASIN for %d books"
 msgstr "Opravuje sa ASIN pre %d kníh"
 
-#: check_fix.py:434
+#: check_fix.py:444
 msgid "Fix ASIN completed"
 msgstr "Oprava ASIN dokončená"
 
-#: check_fix.py:437
+#: check_fix.py:447
 msgid "%d books updated, see log for details"
 msgstr "Aktualizovaných %d kníh, podrobnosti nájdete v protokole"
 
-#: check_fix.py:480
+#: check_fix.py:490
 msgid "books for normalize text fields"
 msgstr "knihy na normalizáciu textových polí"
 
-#: check_fix.py:497
+#: check_fix.py:507
 msgid ""
-"Checked %d books, normalize fields %d in %d books, and %d author sort key%s"
+"Checked %d books, normalize fields %d in %d books, and %d author sort keys"
 msgstr ""
-"Skontrolovaných %d kníh, normalizovaných %d polí v %d knihách a %d kľúčov "
-"triedenia autora%s"
 
-#: check_fix.py:501
+#: check_fix.py:513
 msgid "All text fields are normalize"
 msgstr "Všetky textové polia sú normalizované"
 
-#: check_fix.py:509
+#: check_fix.py:521
 msgid "\"Normalize the notes\" requires calibre version 7.0 or higher."
 msgstr "„Normalizovať poznámky“ vyžaduje calibre verzie 7.0 alebo novšej."
 
-#: check_fix.py:546
+#: check_fix.py:558
 msgid "All category notes are normalize"
 msgstr "Všetky poznámky kategórií sú normalizované"
 
@@ -930,134 +923,134 @@ msgstr "knihy s neplatným dátumom publikovania"
 msgid "books for duplicate ISBN"
 msgstr "knihy s duplicitným ISBN"
 
-#: check_metadata.py:172
+#: check_metadata.py:174
 msgid "All searched books have unique ISBNs"
 msgstr "Všetky hľadané knihy majú jedinečné ISBN"
 
-#: check_metadata.py:191
+#: check_metadata.py:193
 msgid "books for duplicate series"
 msgstr "knihy s duplicitnou sériou"
 
-#: check_metadata.py:205
+#: check_metadata.py:209
 msgid "All searched books have unique series indexes"
 msgstr "Všetky hľadané knihy majú jedinečné indexy sérií"
 
-#: check_metadata.py:263
+#: check_metadata.py:267
 msgid "Checked %d books, found %d gaps in %d series"
 msgstr "Skontrolovaných %d kníh, nájdených %d medzier v %d sériách"
 
-#: check_metadata.py:267
+#: check_metadata.py:273
 msgid "No series gaps exist in the books searched"
 msgstr "V hľadaných knihách neexistujú žiadne medzery v sériách"
 
-#: check_metadata.py:269
-msgid "Series Gaps Found%s"
-msgstr "Nájdené medzery v sériách%s"
+#: check_metadata.py:275
+msgid "Series Gaps Found"
+msgstr ""
 
-#: check_metadata.py:293
+#: check_metadata.py:302
 msgid "books for series pubdate order"
 msgstr "knihy podľa poradia dátumov publikovania v sérii"
 
-#: check_metadata.py:326
+#: check_metadata.py:335
 msgid "Checked %d books, found %d disordered in %d series"
 msgstr ""
 "Skontrolovaných %d kníh, nájdených %d nesprávne zoradených v %d sériách"
 
-#: check_metadata.py:330
+#: check_metadata.py:341
 msgid "No series pubdate disorders exist in the books searched"
 msgstr ""
 "V hľadaných knihách neexistujú žiadne nesprávne poradia dátumov publikovania"
 " v sériách"
 
-#: check_metadata.py:332
+#: check_metadata.py:343
 msgid "Series Pubdate Issues Found"
 msgstr "Nájdené problémy s dátumami publikovania v sériách"
 
-#: check_metadata.py:350
+#: check_metadata.py:364
 msgid "All searched books have a valid tag count"
 msgstr "Všetky hľadané knihy majú platný počet značiek"
 
-#: check_metadata.py:352
+#: check_metadata.py:366
 msgid "books for invalid tag count"
 msgstr "knihy s neplatným počtom značiek"
 
-#: check_metadata.py:385
+#: check_metadata.py:399
 msgid "All searched books have no HTML in comments"
 msgstr "Žiadna z hľadaných kníh nemá HTML v komentároch"
 
-#: check_metadata.py:387
+#: check_metadata.py:401
 msgid "books for no HTML in comments"
 msgstr "knihy bez HTML v komentároch"
 
-#: check_metadata.py:422
+#: check_metadata.py:436
 msgid "All searched books have HTML in comments"
 msgstr "Všetky hľadané knihy majú HTML v komentároch"
 
-#: check_metadata.py:424
+#: check_metadata.py:438
 msgid "books for HTML in comments"
 msgstr "knihy s HTML v komentároch"
 
-#: check_metadata.py:439
+#: check_metadata.py:453
 msgid "All searched book authors have no commas"
 msgstr "Žiadny z hľadaných autorov kníh nemá čiarky"
 
-#: check_metadata.py:441
+#: check_metadata.py:455
 msgid "books with authors having commas"
 msgstr "knihy s autormi, ktorí majú čiarky"
 
-#: check_metadata.py:456
+#: check_metadata.py:470
 msgid "All searched book authors have commas"
 msgstr "Všetci hľadaní autori kníh majú čiarky"
 
-#: check_metadata.py:458
+#: check_metadata.py:472
 msgid "books with authors not having commas"
 msgstr "knihy s autormi, ktorí nemajú čiarky"
 
-#: check_metadata.py:473
+#: check_metadata.py:487
 msgid "All searched authors have a valid casing"
 msgstr "Všetci hľadaní autori majú platnú veľkosť písmen"
 
-#: check_metadata.py:475
+#: check_metadata.py:489
 msgid "books for invalid author casing"
 msgstr "knihy s neplatnou veľkosťou písmen v mene autora"
 
-#: check_metadata.py:493
+#: check_metadata.py:507
 msgid "All searched book authors have alphabetic names"
 msgstr "Všetci hľadaní autori kníh majú abecedné názvy"
 
-#: check_metadata.py:495
+#: check_metadata.py:509
 msgid "books with authors having non-alphabetic names"
 msgstr "knihy s autormi, ktorí majú neabecedné názvy"
 
-#: check_metadata.py:512
+#: check_metadata.py:526
 msgid "All searched book authors have ascii names"
 msgstr "Všetci hľadaní autori kníh majú ascii názvy"
 
-#: check_metadata.py:514
+#: check_metadata.py:528
 msgid "books with authors having non-ascii names"
 msgstr "knihy s autormi, ktorí majú neascii názvy"
 
-#: check_metadata.py:532
+#: check_metadata.py:546
 msgid "All searched book authors have correct initials"
 msgstr "Všetci hľadaní autori kníh majú správne iniciály"
 
-#: check_metadata.py:534
+#: check_metadata.py:548
 msgid "books with authors having incorrect initials"
 msgstr "knihy s autormi, ktorí majú nesprávne iniciály"
 
-#: check_metadata.py:547
+#: check_metadata.py:561
 msgid "All searched books do not have titles with series names"
 msgstr "Žiadna z hľadaných kníh nemá názov s menom série"
 
-#: check_metadata.py:549
+#: check_metadata.py:563
 msgid "book titles with possible series names"
 msgstr "názvy kníh s možnými menami sérií"
 
-#: check_metadata.py:561
+#: check_metadata.py:575
 msgid "All searched titles have a valid title casing"
 msgstr "Všetky hľadané názvy majú platnú veľkosť písmen"
 
-#: check_metadata.py:563
+#: check_metadata.py:577
 msgid "books for invalid title casing"
 msgstr "knihy s neplatnou veľkosťou písmen v názve"
 
@@ -2018,11 +2011,9 @@ msgstr "Potlačiť dialógy so zhrnutím opráv"
 
 #: config.py:329
 msgid ""
-"Uncheck this option if you do not want interactive dialogs to appear "
+"Check this option if you do not want interactive dialogs to appear "
 "summarising the operation"
 msgstr ""
-"Odškrtnite túto možnosť, ak nechcete, aby sa zobrazovali interaktívne "
-"dialógy so zhrnutím operácie"
 
 #: config.py:334
 msgid "Search history count:"

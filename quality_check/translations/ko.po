@@ -8,7 +8,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-22 20:04+1000\n"
+"POT-Creation-Date: 2026-12-02 17:33+1000\n"
 "PO-Revision-Date: 2022-09-19 14:57+0000\n"
 "Last-Translator: Junghee Lee <daemul72@gmail.com>, 2026\n"
 "Language-Team: Korean (https://app.transifex.com/calibre/teams/19337/ko/)\n"
@@ -102,7 +102,7 @@ msgstr "제목 이미지를 찾을 수 없습니다. 이 플러그인을 사용�
 msgid "Create new column"
 msgstr "새 열 만들기"
 
-#: action.py:38 check_base.py:69 check_covers.py:98 check_fix.py:436
+#: action.py:38 check_base.py:69 check_covers.py:106 check_fix.py:446
 msgid "Quality Check"
 msgstr "품질 검사"
 
@@ -180,15 +180,16 @@ msgid "%d matches found%s, see log for details"
 msgstr "일치 항목 %d개 발견%s, 자세한 내용은 로그를 확인하세요"
 
 #: check_base.py:74
-msgid "Checked %d books, found %d matches%s"
-msgstr "%d권 검사, 일치 항목 %d개 발견%s"
+msgid "Checked %d books, found %d matches"
+msgstr ""
 
-#: check_base.py:77
+#: check_base.py:79 check_covers.py:97 check_metadata.py:171
+#: check_metadata.py:206 check_metadata.py:270 check_metadata.py:338
 msgid "No Matches"
 msgstr "일치 항목 없음"
 
-#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:233
-#: check_fix.py:508 check_metadata.py:67 check_mobi.py:38
+#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:239
+#: check_fix.py:520 check_metadata.py:67 check_mobi.py:38
 msgid "Quality Check failed"
 msgstr "품질 검사 실패"
 
@@ -197,12 +198,12 @@ msgstr "품질 검사 실패"
 msgid "Unknown menu key for %s of '%s'"
 msgstr "'%s'의 %s에 대한 알 수 없는 메뉴 키"
 
-#: check_covers.py:70 check_covers.py:105 check_covers.py:135 dialogs.py:79
+#: check_covers.py:70 check_covers.py:110 check_covers.py:140 dialogs.py:79
 #: dialogs.py:109 dialogs.py:114
 msgid "less than"
 msgstr "미만"
 
-#: check_covers.py:72 check_covers.py:110 check_covers.py:138 dialogs.py:79
+#: check_covers.py:72 check_covers.py:115 check_covers.py:143 dialogs.py:79
 msgid "greater than"
 msgstr "초과"
 
@@ -215,27 +216,22 @@ msgid "books for covers"
 msgstr "표지 검사 대상 책"
 
 #: check_covers.py:92
-msgid "Checked %d books, found %d cover matches%s"
-msgstr "%d권 검사, 표지 일치 %d개 발견%s"
+msgid "Checked %d books, found %d cover matches"
+msgstr ""
 
-#: check_covers.py:95
+#: check_covers.py:100
 msgid "No matches found"
 msgstr "일치하는 것이 없습니다"
 
-#: check_covers.py:95 check_metadata.py:171 check_metadata.py:204
-#: check_metadata.py:266 check_metadata.py:329
-msgid "No Matches%s"
-msgstr "일치 항목 없음%s"
+#: check_covers.py:103
+msgid "Found %d matches, see log for errors"
+msgstr ""
 
-#: check_covers.py:99
-msgid "%d matches found, see log for errors%s"
-msgstr "일치 항목 %d개 발견, 오류는 로그를 확인하세요%s"
-
-#: check_covers.py:115 check_covers.py:141 dialogs.py:81
+#: check_covers.py:120 check_covers.py:146 dialogs.py:81
 msgid "equal to"
 msgstr "일치"
 
-#: check_covers.py:124 check_covers.py:144 dialogs.py:81 dialogs.py:121
+#: check_covers.py:129 check_covers.py:149 dialogs.py:81 dialogs.py:121
 msgid "not equal to"
 msgstr "같지 않음"
 
@@ -741,136 +737,136 @@ msgid "books with incorrect author sort"
 msgstr "저자 정렬이 올바르지 않은 도서"
 
 #: check_fix.py:175
-msgid "Checked %d books, updated %d author sorts%s"
-msgstr "%d권의 책을 검사하여 %d개의 저자 정렬값을 업데이트했습니다%s"
+msgid "Checked %d books, updated %d author sorts"
+msgstr ""
 
-#: check_fix.py:179
+#: check_fix.py:181
 msgid "All author sorts are correct"
 msgstr "모든 저자 정렬값이 올바릅니다"
 
-#: check_fix.py:199
+#: check_fix.py:201
 msgid "books with incorrect title sort"
 msgstr "제목 정렬이 올바르지 않은 도서"
 
-#: check_fix.py:200
-msgid "Checked %d books, updated %d title sorts%s"
-msgstr "%d권의 책을 검사하여 %d개의 제목 정렬값을 업데이트했습니다%s"
+#: check_fix.py:202
+msgid "Checked %d books, updated %d title sorts"
+msgstr ""
 
-#: check_fix.py:204
+#: check_fix.py:208
 msgid "All title sorts are correct"
 msgstr "모든 제목 정렬값이 올바릅니다"
 
-#: check_fix.py:234
+#: check_fix.py:240
 msgid "\"Check and repair book sizes\" requires calibre version 5.9 or higher."
 msgstr "\"도서 크기 확인 및 복구\" 기능은 calibre 5.9 이상이 필요합니다."
 
-#: check_fix.py:239
+#: check_fix.py:245
 msgid "books for invalid file sizes"
 msgstr "파일 크기가 잘못된 도서"
 
-#: check_fix.py:240
-msgid "Checked %d books, updated %d format sizes in %d books%s"
-msgstr "%d권의 책을 검사하여 %d권에서 형식 크기 %d개를 업데이트했습니다%s"
+#: check_fix.py:246
+msgid "Checked %d books, updated %d format sizes in %d books"
+msgstr ""
 
-#: check_fix.py:244
+#: check_fix.py:252
 msgid "All book format sizes are correct"
 msgstr "모든 책 형식 크기가 올바릅니다"
 
-#: check_fix.py:264
+#: check_fix.py:272
 msgid "books with paths missing commas"
 msgstr "쉼표가 빠진 경로를 가진 책"
 
-#: check_fix.py:265
-msgid "Checked %d books, updated %d paths%s"
-msgstr "%d권의 책을 검사하여 %d개의 경로를 업데이트함%s"
+#: check_fix.py:273
+msgid "Checked %d books, updated %d paths"
+msgstr ""
 
-#: check_fix.py:269
+#: check_fix.py:279
 msgid "All books have up to date paths"
 msgstr "모든 책 경로가 최신 상태입니다"
 
-#: check_fix.py:281
+#: check_fix.py:291
 msgid "Choose directory to cleanup"
 msgstr "정리할 디렉터리 선택"
 
-#: check_fix.py:286
+#: check_fix.py:296
 msgid "Invalid Folder"
 msgstr "유효하지 않은 폴더"
 
-#: check_fix.py:287
+#: check_fix.py:297
 msgid "You should not run this feature against a Calibre library folder."
 msgstr "이 기능은 calibre 서재 폴더를 대상으로 실행하면 안 됩니다."
 
-#: check_fix.py:288
+#: check_fix.py:298
 msgid ""
 "If you do you will remove \"Empty book\" entries and corrupt your database."
 msgstr "그렇게 하면 \"빈 책\" 항목이 제거되고 데이터베이스가 손상됩니다."
 
-#: check_fix.py:297
+#: check_fix.py:307
 msgid "No files/folders were found to be deleted"
 msgstr "삭제 대상으로 발견된 파일/폴더가 없습니다"
 
-#: check_fix.py:303 check_fix.py:310
+#: check_fix.py:313 check_fix.py:320
 msgid "Cleanup completed"
 msgstr "정리 완료"
 
-#: check_fix.py:306
+#: check_fix.py:316
 msgid "Deleted %d files/folders with %d errors. See details for more info."
 msgstr "파일/폴더 %d개를 삭제했고 오류 %d개가 발생했습니다. 자세한 내용은 세부 정보를 확인하세요."
 
-#: check_fix.py:334
+#: check_fix.py:344
 msgid "Removed folder: %s"
 msgstr "폴더 제거됨: %s"
 
-#: check_fix.py:338
+#: check_fix.py:348
 msgid "ERROR removing folder: %s"
 msgstr "폴더 제거 오류: %s"
 
-#: check_fix.py:372
+#: check_fix.py:382
 msgid "Removed file: %s"
 msgstr "파일 제거됨: %s"
 
-#: check_fix.py:376
+#: check_fix.py:386
 msgid "ERROR removing file: %s"
 msgstr "파일 제거 오류: %s"
 
-#: check_fix.py:385 check_fix.py:388 check_fix.py:391
+#: check_fix.py:395 check_fix.py:398 check_fix.py:401
 msgid "identifier found"
 msgstr "식별자 찾음"
 
-#: check_fix.py:394
+#: check_fix.py:404
 msgid "No ASIN found, using uuid"
 msgstr "ASIN을 찾지 못해 UUID 사용"
 
-#: check_fix.py:428
+#: check_fix.py:438
 msgid "Fixing ASIN for %d books"
 msgstr "%d권의 책에 대해 ASIN 수정 중"
 
-#: check_fix.py:434
+#: check_fix.py:444
 msgid "Fix ASIN completed"
 msgstr "ASIN 수정 완료"
 
-#: check_fix.py:437
+#: check_fix.py:447
 msgid "%d books updated, see log for details"
 msgstr "%d권의 책을 업데이트했습니다. 자세한 내용은 로그를 확인하세요."
 
-#: check_fix.py:480
+#: check_fix.py:490
 msgid "books for normalize text fields"
 msgstr "텍스트 필드 정규화 대상 도서"
 
-#: check_fix.py:497
+#: check_fix.py:507
 msgid ""
-"Checked %d books, normalize fields %d in %d books, and %d author sort key%s"
-msgstr "도서 %d권을 검사하여 %d권의 필드를 정규화하고 %d권에서 저자 정렬 키 %d개를 처리했습니다%s"
+"Checked %d books, normalize fields %d in %d books, and %d author sort keys"
+msgstr ""
 
-#: check_fix.py:501
+#: check_fix.py:513
 msgid "All text fields are normalize"
 msgstr "모든 텍스트 필드가 정규화되어 있습니다"
 
-#: check_fix.py:509
+#: check_fix.py:521
 msgid "\"Normalize the notes\" requires calibre version 7.0 or higher."
 msgstr "\"메모 정규화\"는 calibre 7.0 이상이 필요합니다."
 
-#: check_fix.py:546
+#: check_fix.py:558
 msgid "All category notes are normalize"
 msgstr "모든 카테고리 메모가 정규화되어 있습니다"
 
@@ -910,131 +906,131 @@ msgstr "출간일이 잘못된 도서"
 msgid "books for duplicate ISBN"
 msgstr "중복 ISBN이 있는 도서"
 
-#: check_metadata.py:172
+#: check_metadata.py:174
 msgid "All searched books have unique ISBNs"
 msgstr "검색한 모든 도서의 ISBN이 고유합니다"
 
-#: check_metadata.py:191
+#: check_metadata.py:193
 msgid "books for duplicate series"
 msgstr "책 에 대한 중복 시리즈"
 
-#: check_metadata.py:205
+#: check_metadata.py:209
 msgid "All searched books have unique series indexes"
 msgstr "검색한 모든 도서의 시리즈 인덱스가 고유합니다"
 
-#: check_metadata.py:263
+#: check_metadata.py:267
 msgid "Checked %d books, found %d gaps in %d series"
 msgstr "%d권의 책을 검사하여 %d개 시리즈에서 누락 %d개를 찾음"
 
-#: check_metadata.py:267
+#: check_metadata.py:273
 msgid "No series gaps exist in the books searched"
 msgstr "검색한 책에는 시리즈 누락 구간이 없습니다"
 
-#: check_metadata.py:269
-msgid "Series Gaps Found%s"
-msgstr "시리즈 누락 발견%s"
+#: check_metadata.py:275
+msgid "Series Gaps Found"
+msgstr ""
 
-#: check_metadata.py:293
+#: check_metadata.py:302
 msgid "books for series pubdate order"
 msgstr "시리즈 출간일 순서 문제가 있는 도서"
 
-#: check_metadata.py:326
+#: check_metadata.py:335
 msgid "Checked %d books, found %d disordered in %d series"
 msgstr "%d권의 책을 검사하여 %d개 시리즈에서 순서 이상 %d개를 찾음"
 
-#: check_metadata.py:330
+#: check_metadata.py:341
 msgid "No series pubdate disorders exist in the books searched"
 msgstr "검색한 책에는 시리즈 출간일 순서 이상이 없습니다"
 
-#: check_metadata.py:332
+#: check_metadata.py:343
 msgid "Series Pubdate Issues Found"
 msgstr "시리즈 출간일 문제 발견"
 
-#: check_metadata.py:350
+#: check_metadata.py:364
 msgid "All searched books have a valid tag count"
 msgstr "검색한 모든 도서의 태그 수가 올바릅니다"
 
-#: check_metadata.py:352
+#: check_metadata.py:366
 msgid "books for invalid tag count"
 msgstr "태그 수가 잘못된 도서"
 
-#: check_metadata.py:385
+#: check_metadata.py:399
 msgid "All searched books have no HTML in comments"
 msgstr "모든 검색한 책에는 없음 HTML 에서 주석"
 
-#: check_metadata.py:387
+#: check_metadata.py:401
 msgid "books for no HTML in comments"
 msgstr "책 에 대한 없음 HTML 에서 주석"
 
-#: check_metadata.py:422
+#: check_metadata.py:436
 msgid "All searched books have HTML in comments"
 msgstr "모든 검색한 책에는 HTML 에서 주석"
 
-#: check_metadata.py:424
+#: check_metadata.py:438
 msgid "books for HTML in comments"
 msgstr "책 에 대한 HTML 에서 주석"
 
-#: check_metadata.py:439
+#: check_metadata.py:453
 msgid "All searched book authors have no commas"
 msgstr "검색한 모든 도서 저자명에 쉼표가 없습니다"
 
-#: check_metadata.py:441
+#: check_metadata.py:455
 msgid "books with authors having commas"
 msgstr "저자명에 쉼표가 있는 도서"
 
-#: check_metadata.py:456
+#: check_metadata.py:470
 msgid "All searched book authors have commas"
 msgstr "검색한 모든 도서 저자명에 쉼표가 있습니다"
 
-#: check_metadata.py:458
+#: check_metadata.py:472
 msgid "books with authors not having commas"
 msgstr "저자명에 쉼표가 없는 도서"
 
-#: check_metadata.py:473
+#: check_metadata.py:487
 msgid "All searched authors have a valid casing"
 msgstr "검색한 모든 저자명의 대소문자 형식이 올바릅니다"
 
-#: check_metadata.py:475
+#: check_metadata.py:489
 msgid "books for invalid author casing"
 msgstr "저자명 대소문자 형식이 잘못된 도서"
 
-#: check_metadata.py:493
+#: check_metadata.py:507
 msgid "All searched book authors have alphabetic names"
 msgstr "검색한 모든 도서 저자명이 알파벳 문자로만 이루어져 있습니다"
 
-#: check_metadata.py:495
+#: check_metadata.py:509
 msgid "books with authors having non-alphabetic names"
 msgstr "저자명에 알파벳 외 문자가 있는 도서"
 
-#: check_metadata.py:512
+#: check_metadata.py:526
 msgid "All searched book authors have ascii names"
 msgstr "검색한 모든 도서 저자명이 ASCII 문자로만 이루어져 있습니다"
 
-#: check_metadata.py:514
+#: check_metadata.py:528
 msgid "books with authors having non-ascii names"
 msgstr "저자명에 ASCII 외 문자가 있는 도서"
 
-#: check_metadata.py:532
+#: check_metadata.py:546
 msgid "All searched book authors have correct initials"
 msgstr "검색한 모든 책 저자에는 올바른 이니셜"
 
-#: check_metadata.py:534
+#: check_metadata.py:548
 msgid "books with authors having incorrect initials"
 msgstr "저자 머리글자가 올바르지 않은 도서"
 
-#: check_metadata.py:547
+#: check_metadata.py:561
 msgid "All searched books do not have titles with series names"
 msgstr "검색한 모든 책 제목에는 시리즈 이름이 포함되어 있지 않습니다"
 
-#: check_metadata.py:549
+#: check_metadata.py:563
 msgid "book titles with possible series names"
 msgstr "시리즈 이름이 포함된 것으로 보이는 책 제목"
 
-#: check_metadata.py:561
+#: check_metadata.py:575
 msgid "All searched titles have a valid title casing"
 msgstr "검색한 모든 제목의 대소문자 형식이 올바릅니다"
 
-#: check_metadata.py:563
+#: check_metadata.py:577
 msgid "books for invalid title casing"
 msgstr "제목 대소문자 형식이 잘못된 도서"
 
@@ -1918,9 +1914,9 @@ msgstr "수정 요약 대화상자 숨기기"
 
 #: config.py:329
 msgid ""
-"Uncheck this option if you do not want interactive dialogs to appear "
+"Check this option if you do not want interactive dialogs to appear "
 "summarising the operation"
-msgstr "작업 요약을 보여 주는 대화형 대화상자를 표시하지 않으려면 이 옵션을 선택 해제하세요."
+msgstr ""
 
 #: config.py:334
 msgid "Search history count:"

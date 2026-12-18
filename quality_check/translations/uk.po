@@ -9,7 +9,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-22 20:04+1000\n"
+"POT-Creation-Date: 2026-12-02 17:33+1000\n"
 "PO-Revision-Date: 2022-09-19 14:57+0000\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>, 2026\n"
 "Language-Team: Ukrainian (https://app.transifex.com/calibre/teams/19337/uk/)\n"
@@ -111,7 +111,7 @@ msgstr ""
 msgid "Create new column"
 msgstr "Створити стовпчик"
 
-#: action.py:38 check_base.py:69 check_covers.py:98 check_fix.py:436
+#: action.py:38 check_base.py:69 check_covers.py:106 check_fix.py:446
 msgid "Quality Check"
 msgstr "Перевірка якості"
 
@@ -191,15 +191,16 @@ msgid "%d matches found%s, see log for details"
 msgstr "Виявлено %d відповідників%s, див. журнал, щоб дізнатися більше"
 
 #: check_base.py:74
-msgid "Checked %d books, found %d matches%s"
-msgstr "Перевірено %d книг, знайдено %d відповідників%s"
+msgid "Checked %d books, found %d matches"
+msgstr "Перевірено %d книг, знайдено %d відповідників"
 
-#: check_base.py:77
+#: check_base.py:79 check_covers.py:97 check_metadata.py:171
+#: check_metadata.py:206 check_metadata.py:270 check_metadata.py:338
 msgid "No Matches"
 msgstr "Немає відповідників"
 
-#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:233
-#: check_fix.py:508 check_metadata.py:67 check_mobi.py:38
+#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:239
+#: check_fix.py:520 check_metadata.py:67 check_mobi.py:38
 msgid "Quality Check failed"
 msgstr "Не вдалося виконати перевірку якості"
 
@@ -208,12 +209,12 @@ msgstr "Не вдалося виконати перевірку якості"
 msgid "Unknown menu key for %s of '%s'"
 msgstr "Невідомий ключ меню для %s «%s»"
 
-#: check_covers.py:70 check_covers.py:105 check_covers.py:135 dialogs.py:79
+#: check_covers.py:70 check_covers.py:110 check_covers.py:140 dialogs.py:79
 #: dialogs.py:109 dialogs.py:114
 msgid "less than"
 msgstr "менше"
 
-#: check_covers.py:72 check_covers.py:110 check_covers.py:138 dialogs.py:79
+#: check_covers.py:72 check_covers.py:115 check_covers.py:143 dialogs.py:79
 msgid "greater than"
 msgstr "більше"
 
@@ -226,27 +227,22 @@ msgid "books for covers"
 msgstr "книг для обкладинок"
 
 #: check_covers.py:92
-msgid "Checked %d books, found %d cover matches%s"
-msgstr "Перевірено %d книг, знайдено %d відповідників обкладинок%s"
+msgid "Checked %d books, found %d cover matches"
+msgstr "Перевірено %d книг, знайдено %d відповіідників обкладинок"
 
-#: check_covers.py:95
+#: check_covers.py:100
 msgid "No matches found"
 msgstr "Відповідників не знайдено"
 
-#: check_covers.py:95 check_metadata.py:171 check_metadata.py:204
-#: check_metadata.py:266 check_metadata.py:329
-msgid "No Matches%s"
-msgstr "Немає відповідників%s"
+#: check_covers.py:103
+msgid "Found %d matches, see log for errors"
+msgstr "Знайдено %d відповідників, див. повідомлення про помилки у журналі"
 
-#: check_covers.py:99
-msgid "%d matches found, see log for errors%s"
-msgstr "Знайдено %d відповідників. Див. журнал, якщо сталися помилки%s"
-
-#: check_covers.py:115 check_covers.py:141 dialogs.py:81
+#: check_covers.py:120 check_covers.py:146 dialogs.py:81
 msgid "equal to"
 msgstr "дорівнює"
 
-#: check_covers.py:124 check_covers.py:144 dialogs.py:81 dialogs.py:121
+#: check_covers.py:129 check_covers.py:149 dialogs.py:81 dialogs.py:121
 msgid "not equal to"
 msgstr "не дорівнює"
 
@@ -754,145 +750,145 @@ msgid "books with incorrect author sort"
 msgstr "книги із неправильним порядком авторів"
 
 #: check_fix.py:175
-msgid "Checked %d books, updated %d author sorts%s"
-msgstr "Перевірено %d книг, оновлено %d упорядкувань авторів%s"
+msgid "Checked %d books, updated %d author sorts"
+msgstr "Перевірено %d книг, оновлено %d порядків авторів"
 
-#: check_fix.py:179
+#: check_fix.py:181
 msgid "All author sorts are correct"
 msgstr "Усі порядки авторів є правильними"
 
-#: check_fix.py:199
+#: check_fix.py:201
 msgid "books with incorrect title sort"
 msgstr "книги із неправильним упорядкуванням назв"
 
-#: check_fix.py:200
-msgid "Checked %d books, updated %d title sorts%s"
-msgstr "Перевірено %d книг, оновлено %d упорядкувань назв%s"
+#: check_fix.py:202
+msgid "Checked %d books, updated %d title sorts"
+msgstr "Перевірено %d книг, оновлено %d порядків заголовків"
 
-#: check_fix.py:204
+#: check_fix.py:208
 msgid "All title sorts are correct"
 msgstr "Усі упорядкування назв є правильними"
 
-#: check_fix.py:234
+#: check_fix.py:240
 msgid "\"Check and repair book sizes\" requires calibre version 5.9 or higher."
 msgstr ""
 "«Перевірити і виправити розміри книги» потребує calibre версії 5.9 або "
 "новішої."
 
-#: check_fix.py:239
+#: check_fix.py:245
 msgid "books for invalid file sizes"
 msgstr "книги на некоректні розміри файлів"
 
-#: check_fix.py:240
-msgid "Checked %d books, updated %d format sizes in %d books%s"
-msgstr "Перевірено %d книг, оновлено %d розмірів форматів у %d книгах%s"
+#: check_fix.py:246
+msgid "Checked %d books, updated %d format sizes in %d books"
+msgstr "Перевірено %d книг, оновлено %d розмірів форматів у %d книгах"
 
-#: check_fix.py:244
+#: check_fix.py:252
 msgid "All book format sizes are correct"
 msgstr "Усі розміри форматів книг є правильними"
 
-#: check_fix.py:264
+#: check_fix.py:272
 msgid "books with paths missing commas"
 msgstr "книги зі шляхами, де пропущено коми"
 
-#: check_fix.py:265
-msgid "Checked %d books, updated %d paths%s"
-msgstr "Перевірено %d книг, оновлено %d шляхів%s"
+#: check_fix.py:273
+msgid "Checked %d books, updated %d paths"
+msgstr "Перевірено %d книг, оновлено %d шляхів"
 
-#: check_fix.py:269
+#: check_fix.py:279
 msgid "All books have up to date paths"
 msgstr "У всіх книгах шляхи є актуальними"
 
-#: check_fix.py:281
+#: check_fix.py:291
 msgid "Choose directory to cleanup"
 msgstr "Виберіть каталог для чищення"
 
-#: check_fix.py:286
+#: check_fix.py:296
 msgid "Invalid Folder"
 msgstr "Некоректна тека"
 
-#: check_fix.py:287
+#: check_fix.py:297
 msgid "You should not run this feature against a Calibre library folder."
 msgstr ""
 "Вам не слід користуватися цією можливістю для теки бібліотеки Calibre."
 
-#: check_fix.py:288
+#: check_fix.py:298
 msgid ""
 "If you do you will remove \"Empty book\" entries and corrupt your database."
 msgstr ""
 "Якщо ви це зробите, буде вилучено записи «Порожня книга», а базу даних буде "
 "зіпсовано."
 
-#: check_fix.py:297
+#: check_fix.py:307
 msgid "No files/folders were found to be deleted"
 msgstr "Не знайдено файлів або тек, які має бути вилучено"
 
-#: check_fix.py:303 check_fix.py:310
+#: check_fix.py:313 check_fix.py:320
 msgid "Cleanup completed"
 msgstr "Чищення завершено"
 
-#: check_fix.py:306
+#: check_fix.py:316
 msgid "Deleted %d files/folders with %d errors. See details for more info."
 msgstr ""
 "Вилучено %d файлів або тек із %d помилками. Див. подробиці, щоб дізнатися "
 "більше."
 
-#: check_fix.py:334
+#: check_fix.py:344
 msgid "Removed folder: %s"
 msgstr "Вилучена тека: %s"
 
-#: check_fix.py:338
+#: check_fix.py:348
 msgid "ERROR removing folder: %s"
 msgstr "ПОМИЛКА під час спроби вилучити теку: %s"
 
-#: check_fix.py:372
+#: check_fix.py:382
 msgid "Removed file: %s"
 msgstr "Вилучено файл: %s"
 
-#: check_fix.py:376
+#: check_fix.py:386
 msgid "ERROR removing file: %s"
 msgstr "ПОМИЛКА під час спроби вилучити файл: %s"
 
-#: check_fix.py:385 check_fix.py:388 check_fix.py:391
+#: check_fix.py:395 check_fix.py:398 check_fix.py:401
 msgid "identifier found"
 msgstr "Знайдено ідентифікатор"
 
-#: check_fix.py:394
+#: check_fix.py:404
 msgid "No ASIN found, using uuid"
 msgstr "Не знайдено ASIN, використовуємо uuid"
 
-#: check_fix.py:428
+#: check_fix.py:438
 msgid "Fixing ASIN for %d books"
 msgstr "Виправляємо ASIN для %d книг"
 
-#: check_fix.py:434
+#: check_fix.py:444
 msgid "Fix ASIN completed"
 msgstr "Виправлення ASIN завершено"
 
-#: check_fix.py:437
+#: check_fix.py:447
 msgid "%d books updated, see log for details"
 msgstr "%d книг оновлено, див. журнал, щоб дізнатися більше"
 
-#: check_fix.py:480
+#: check_fix.py:490
 msgid "books for normalize text fields"
 msgstr "книги на нормалізацію текстових полів"
 
-#: check_fix.py:497
+#: check_fix.py:507
 msgid ""
-"Checked %d books, normalize fields %d in %d books, and %d author sort key%s"
+"Checked %d books, normalize fields %d in %d books, and %d author sort keys"
 msgstr ""
-"Перевірено %d книг, нормалізуємо поля %d у %d книгах і %d ключах "
-"упорядковування записів авторів%s"
+"Перевірено %d книг, нормалізовано поля %d у %d книгах і %d ключів "
+"упорядкування авторів"
 
-#: check_fix.py:501
+#: check_fix.py:513
 msgid "All text fields are normalize"
 msgstr "Усі текстові поля нормалізовано"
 
-#: check_fix.py:509
+#: check_fix.py:521
 msgid "\"Normalize the notes\" requires calibre version 7.0 or higher."
 msgstr "«Нормалізувати нотатки» потребує calibre версії 7.0 або новішої."
 
-#: check_fix.py:546
+#: check_fix.py:558
 msgid "All category notes are normalize"
 msgstr "Усі нотатки щодо категорій нормалізовано"
 
@@ -932,131 +928,131 @@ msgstr "книги на некоректну дату видання"
 msgid "books for duplicate ISBN"
 msgstr "книги на дублювання ISBN"
 
-#: check_metadata.py:172
+#: check_metadata.py:174
 msgid "All searched books have unique ISBNs"
 msgstr "У всіх книгах визначено унікальні ISBN"
 
-#: check_metadata.py:191
+#: check_metadata.py:193
 msgid "books for duplicate series"
 msgstr "книги на дублювання у циклі"
 
-#: check_metadata.py:205
+#: check_metadata.py:209
 msgid "All searched books have unique series indexes"
 msgstr "У всіх книгах індекс у циклі є неповторним"
 
-#: check_metadata.py:263
+#: check_metadata.py:267
 msgid "Checked %d books, found %d gaps in %d series"
 msgstr "Перевірено %d, значено %d пропусків у %d циклах"
 
-#: check_metadata.py:267
+#: check_metadata.py:273
 msgid "No series gaps exist in the books searched"
 msgstr "У книгах не знайдено пропусків у циклах"
 
-#: check_metadata.py:269
-msgid "Series Gaps Found%s"
-msgstr "Виявлено прогалини у циклах%s"
+#: check_metadata.py:275
+msgid "Series Gaps Found"
+msgstr "Виявлено пробіли у циклах"
 
-#: check_metadata.py:293
+#: check_metadata.py:302
 msgid "books for series pubdate order"
 msgstr "книги на порядок видання у циклі"
 
-#: check_metadata.py:326
+#: check_metadata.py:335
 msgid "Checked %d books, found %d disordered in %d series"
 msgstr "Перевірено %d книг, знайдено %d з порушенням порядку у %d циклах"
 
-#: check_metadata.py:330
+#: check_metadata.py:341
 msgid "No series pubdate disorders exist in the books searched"
 msgstr "У книгах не знайдено неупорядкованостей у датах видання у циклах"
 
-#: check_metadata.py:332
+#: check_metadata.py:343
 msgid "Series Pubdate Issues Found"
 msgstr "Виявлено проблеми у датах видання у циклах"
 
-#: check_metadata.py:350
+#: check_metadata.py:364
 msgid "All searched books have a valid tag count"
 msgstr "У всіх книгах є коректні кількості міток"
 
-#: check_metadata.py:352
+#: check_metadata.py:366
 msgid "books for invalid tag count"
 msgstr "книги на некоректну кількість міток"
 
-#: check_metadata.py:385
+#: check_metadata.py:399
 msgid "All searched books have no HTML in comments"
 msgstr "У всіх книгах немає коду HTML у коментарях"
 
-#: check_metadata.py:387
+#: check_metadata.py:401
 msgid "books for no HTML in comments"
 msgstr "книги на пропуск HTML у коментарях"
 
-#: check_metadata.py:422
+#: check_metadata.py:436
 msgid "All searched books have HTML in comments"
 msgstr "У всіх книгах є код HTML у коментарях"
 
-#: check_metadata.py:424
+#: check_metadata.py:438
 msgid "books for HTML in comments"
 msgstr "книги на HTML у коментарях"
 
-#: check_metadata.py:439
+#: check_metadata.py:453
 msgid "All searched book authors have no commas"
 msgstr "У всіх книгах записи авторів не містять ком"
 
-#: check_metadata.py:441
+#: check_metadata.py:455
 msgid "books with authors having commas"
 msgstr "книги на вміст ком в записах авторів"
 
-#: check_metadata.py:456
+#: check_metadata.py:470
 msgid "All searched book authors have commas"
 msgstr "У всіх книгах записи авторів містять коми"
 
-#: check_metadata.py:458
+#: check_metadata.py:472
 msgid "books with authors not having commas"
 msgstr "книги на пропуск ком в записах авторів"
 
-#: check_metadata.py:473
+#: check_metadata.py:487
 msgid "All searched authors have a valid casing"
 msgstr "Регістр символів в усіх записах авторів є коректним"
 
-#: check_metadata.py:475
+#: check_metadata.py:489
 msgid "books for invalid author casing"
 msgstr "книги на некоректний регістр символів у записах авторів"
 
-#: check_metadata.py:493
+#: check_metadata.py:507
 msgid "All searched book authors have alphabetic names"
 msgstr "У всіх книгах записи авторів складаються з літер абетки"
 
-#: check_metadata.py:495
+#: check_metadata.py:509
 msgid "books with authors having non-alphabetic names"
 msgstr "книги із записами авторів, які містять символи поза абеткою"
 
-#: check_metadata.py:512
+#: check_metadata.py:526
 msgid "All searched book authors have ascii names"
 msgstr "У всіх книгах записи авторів складаються з символів ASCII"
 
-#: check_metadata.py:514
+#: check_metadata.py:528
 msgid "books with authors having non-ascii names"
 msgstr "книги із записами авторів, які містять символи поза ASCII"
 
-#: check_metadata.py:532
+#: check_metadata.py:546
 msgid "All searched book authors have correct initials"
 msgstr "У всіх книгах записи авторів містять правильні ініціали"
 
-#: check_metadata.py:534
+#: check_metadata.py:548
 msgid "books with authors having incorrect initials"
 msgstr "книги на вміст неправильних ініціалів у записах авторів"
 
-#: check_metadata.py:547
+#: check_metadata.py:561
 msgid "All searched books do not have titles with series names"
 msgstr "У всіх книгах немає заголовків із назвою циклу"
 
-#: check_metadata.py:549
+#: check_metadata.py:563
 msgid "book titles with possible series names"
 msgstr "назви книг із можливими назвами циклів"
 
-#: check_metadata.py:561
+#: check_metadata.py:575
 msgid "All searched titles have a valid title casing"
 msgstr "Регістр символів в усіх назвах є коректним"
 
-#: check_metadata.py:563
+#: check_metadata.py:577
 msgid "books for invalid title casing"
 msgstr "книги на некоректний регістр символів у назвах"
 
@@ -2032,7 +2028,7 @@ msgstr "Придушити вікна резюме виправлення"
 
 #: config.py:329
 msgid ""
-"Uncheck this option if you do not want interactive dialogs to appear "
+"Check this option if you do not want interactive dialogs to appear "
 "summarising the operation"
 msgstr ""
 "Зніміть позначку з цього пункту, якщо вам не потрібні вікна із резюме дій"

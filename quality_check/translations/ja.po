@@ -9,7 +9,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-22 20:04+1000\n"
+"POT-Creation-Date: 2026-12-02 17:33+1000\n"
 "PO-Revision-Date: 2022-09-19 14:57+0000\n"
 "Last-Translator: akihiko tanae (tanaeakihiko), 2026\n"
 "Language-Team: Japanese (https://app.transifex.com/calibre/teams/19337/ja/)\n"
@@ -103,7 +103,7 @@ msgstr "タイトル画像が見つかりません。本プラグインを使用
 msgid "Create new column"
 msgstr "新しい列を作成"
 
-#: action.py:38 check_base.py:69 check_covers.py:98 check_fix.py:436
+#: action.py:38 check_base.py:69 check_covers.py:106 check_fix.py:446
 msgid "Quality Check"
 msgstr "品質チェック"
 
@@ -181,15 +181,16 @@ msgid "%d matches found%s, see log for details"
 msgstr "%d 件一致%s、詳細はログ参照のこと"
 
 #: check_base.py:74
-msgid "Checked %d books, found %d matches%s"
-msgstr "%d 冊チェック、%d 件一致%s"
+msgid "Checked %d books, found %d matches"
+msgstr "%d 冊チェック、%d 件一致"
 
-#: check_base.py:77
+#: check_base.py:79 check_covers.py:97 check_metadata.py:171
+#: check_metadata.py:206 check_metadata.py:270 check_metadata.py:338
 msgid "No Matches"
 msgstr "一致なし"
 
-#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:233
-#: check_fix.py:508 check_metadata.py:67 check_mobi.py:38
+#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:239
+#: check_fix.py:520 check_metadata.py:67 check_mobi.py:38
 msgid "Quality Check failed"
 msgstr "品質チェックに失敗しました"
 
@@ -198,12 +199,12 @@ msgstr "品質チェックに失敗しました"
 msgid "Unknown menu key for %s of '%s'"
 msgstr "%s の不明なメニューキー: '%s'"
 
-#: check_covers.py:70 check_covers.py:105 check_covers.py:135 dialogs.py:79
+#: check_covers.py:70 check_covers.py:110 check_covers.py:140 dialogs.py:79
 #: dialogs.py:109 dialogs.py:114
 msgid "less than"
 msgstr "未満"
 
-#: check_covers.py:72 check_covers.py:110 check_covers.py:138 dialogs.py:79
+#: check_covers.py:72 check_covers.py:115 check_covers.py:143 dialogs.py:79
 msgid "greater than"
 msgstr "以上"
 
@@ -216,27 +217,22 @@ msgid "books for covers"
 msgstr "表紙チェックの本"
 
 #: check_covers.py:92
-msgid "Checked %d books, found %d cover matches%s"
-msgstr "%d 冊チェック、表紙の一致 %d 件%s"
+msgid "Checked %d books, found %d cover matches"
+msgstr "%d 冊チェック、表紙の一致 %d 件"
 
-#: check_covers.py:95
+#: check_covers.py:100
 msgid "No matches found"
 msgstr "一致しませんでした"
 
-#: check_covers.py:95 check_metadata.py:171 check_metadata.py:204
-#: check_metadata.py:266 check_metadata.py:329
-msgid "No Matches%s"
-msgstr "一致なし%s"
+#: check_covers.py:103
+msgid "Found %d matches, see log for errors"
+msgstr "%d 件発見、エラーはログ参照のこと"
 
-#: check_covers.py:99
-msgid "%d matches found, see log for errors%s"
-msgstr "%d 件発見、エラーはログ参照のこと%s"
-
-#: check_covers.py:115 check_covers.py:141 dialogs.py:81
+#: check_covers.py:120 check_covers.py:146 dialogs.py:81
 msgid "equal to"
 msgstr "等しい"
 
-#: check_covers.py:124 check_covers.py:144 dialogs.py:81 dialogs.py:121
+#: check_covers.py:129 check_covers.py:149 dialogs.py:81 dialogs.py:121
 msgid "not equal to"
 msgstr "等しくない"
 
@@ -742,136 +738,136 @@ msgid "books with incorrect author sort"
 msgstr "著者ソートが不正な本"
 
 #: check_fix.py:175
-msgid "Checked %d books, updated %d author sorts%s"
-msgstr "%d 冊チェック、著者ソートを %d 件更新%s"
+msgid "Checked %d books, updated %d author sorts"
+msgstr "%d 冊チェック、著者ソートを %d 件更新"
 
-#: check_fix.py:179
+#: check_fix.py:181
 msgid "All author sorts are correct"
 msgstr "著者ソートはすべて正当"
 
-#: check_fix.py:199
+#: check_fix.py:201
 msgid "books with incorrect title sort"
 msgstr "タイトルソートが不正な本"
 
-#: check_fix.py:200
-msgid "Checked %d books, updated %d title sorts%s"
-msgstr "%d 冊チェック、タイトルソートを %d 件更新%s"
+#: check_fix.py:202
+msgid "Checked %d books, updated %d title sorts"
+msgstr "%d 冊チェック、タイトルソートを %d 件更新"
 
-#: check_fix.py:204
+#: check_fix.py:208
 msgid "All title sorts are correct"
 msgstr "タイトルソートはすべて正当"
 
-#: check_fix.py:234
+#: check_fix.py:240
 msgid "\"Check and repair book sizes\" requires calibre version 5.9 or higher."
 msgstr "「本のサイズをチェックして修復」には calibre 5.9 以上が必要です。"
 
-#: check_fix.py:239
+#: check_fix.py:245
 msgid "books for invalid file sizes"
 msgstr "ファイルサイズが不正な本"
 
-#: check_fix.py:240
-msgid "Checked %d books, updated %d format sizes in %d books%s"
-msgstr "%d 冊チェック、%d 件の形式のサイズを %d 冊の本で更新%s"
+#: check_fix.py:246
+msgid "Checked %d books, updated %d format sizes in %d books"
+msgstr "%d 冊チェック、%d 件の形式のサイズを %d 冊の本で更新"
 
-#: check_fix.py:244
+#: check_fix.py:252
 msgid "All book format sizes are correct"
 msgstr "本の形式のサイズはすべて正当"
 
-#: check_fix.py:264
+#: check_fix.py:272
 msgid "books with paths missing commas"
 msgstr "パスにカンマがない本"
 
-#: check_fix.py:265
-msgid "Checked %d books, updated %d paths%s"
-msgstr "%d 冊チェック、パスを %d 件更新%s"
+#: check_fix.py:273
+msgid "Checked %d books, updated %d paths"
+msgstr "%d 冊チェック、パスを %d 件更新"
 
-#: check_fix.py:269
+#: check_fix.py:279
 msgid "All books have up to date paths"
 msgstr "すべての本のパスは最新"
 
-#: check_fix.py:281
+#: check_fix.py:291
 msgid "Choose directory to cleanup"
 msgstr "クリーンアップするディレクトリを選択"
 
-#: check_fix.py:286
+#: check_fix.py:296
 msgid "Invalid Folder"
 msgstr "不正なフォルダ"
 
-#: check_fix.py:287
+#: check_fix.py:297
 msgid "You should not run this feature against a Calibre library folder."
 msgstr "この機能を calibre ライブラリのフォルダに対して実行しないでください。"
 
-#: check_fix.py:288
+#: check_fix.py:298
 msgid ""
 "If you do you will remove \"Empty book\" entries and corrupt your database."
 msgstr "実行すると「空の本」のエントリが削除され、データベースが壊れます。"
 
-#: check_fix.py:297
+#: check_fix.py:307
 msgid "No files/folders were found to be deleted"
 msgstr "削除対象のファイル/フォルダは見つかりませんでした"
 
-#: check_fix.py:303 check_fix.py:310
+#: check_fix.py:313 check_fix.py:320
 msgid "Cleanup completed"
 msgstr "クリーンアップ完了"
 
-#: check_fix.py:306
+#: check_fix.py:316
 msgid "Deleted %d files/folders with %d errors. See details for more info."
 msgstr "%d 件のファイル/フォルダを削除、エラー %d 件。詳しくは詳細を参照してください。"
 
-#: check_fix.py:334
+#: check_fix.py:344
 msgid "Removed folder: %s"
 msgstr "フォルダを削除: %s"
 
-#: check_fix.py:338
+#: check_fix.py:348
 msgid "ERROR removing folder: %s"
 msgstr "エラー: フォルダを削除できません: %s"
 
-#: check_fix.py:372
+#: check_fix.py:382
 msgid "Removed file: %s"
 msgstr "ファイルを削除: %s"
 
-#: check_fix.py:376
+#: check_fix.py:386
 msgid "ERROR removing file: %s"
 msgstr "エラー: ファイルを削除できません: %s"
 
-#: check_fix.py:385 check_fix.py:388 check_fix.py:391
+#: check_fix.py:395 check_fix.py:398 check_fix.py:401
 msgid "identifier found"
 msgstr "識別子を検出"
 
-#: check_fix.py:394
+#: check_fix.py:404
 msgid "No ASIN found, using uuid"
 msgstr "ASINが見つからないため uuid を使用"
 
-#: check_fix.py:428
+#: check_fix.py:438
 msgid "Fixing ASIN for %d books"
 msgstr "%d 冊の本のASINを修正中"
 
-#: check_fix.py:434
+#: check_fix.py:444
 msgid "Fix ASIN completed"
 msgstr "ASINの修正が完了"
 
-#: check_fix.py:437
+#: check_fix.py:447
 msgid "%d books updated, see log for details"
 msgstr "%d 冊を更新、詳細はログ参照のこと"
 
-#: check_fix.py:480
+#: check_fix.py:490
 msgid "books for normalize text fields"
 msgstr "テキスト項目の正規化の本"
 
-#: check_fix.py:497
+#: check_fix.py:507
 msgid ""
-"Checked %d books, normalize fields %d in %d books, and %d author sort key%s"
-msgstr "%d 冊チェック、項目 %d 件を %d 冊の本で正規化、著者ソートキー %d 件%s"
+"Checked %d books, normalize fields %d in %d books, and %d author sort keys"
+msgstr "%d 冊チェック、項目 %d 件を %d 冊の本で正規化、著者ソートキー %d 件"
 
-#: check_fix.py:501
+#: check_fix.py:513
 msgid "All text fields are normalize"
 msgstr "テキスト項目はすべて正規化済み"
 
-#: check_fix.py:509
+#: check_fix.py:521
 msgid "\"Normalize the notes\" requires calibre version 7.0 or higher."
 msgstr "「ノートを正規化」には calibre 7.0 以上が必要です。"
 
-#: check_fix.py:546
+#: check_fix.py:558
 msgid "All category notes are normalize"
 msgstr "カテゴリのノートはすべて正規化済み"
 
@@ -911,131 +907,131 @@ msgstr "不正な発行日の本"
 msgid "books for duplicate ISBN"
 msgstr "ISBNが重複した本"
 
-#: check_metadata.py:172
+#: check_metadata.py:174
 msgid "All searched books have unique ISBNs"
 msgstr "検索した本のISBNはすべて重複なし"
 
-#: check_metadata.py:191
+#: check_metadata.py:193
 msgid "books for duplicate series"
 msgstr "重複したシリーズの本"
 
-#: check_metadata.py:205
+#: check_metadata.py:209
 msgid "All searched books have unique series indexes"
 msgstr "検索した本のシリーズインデックスに重複なし"
 
-#: check_metadata.py:263
+#: check_metadata.py:267
 msgid "Checked %d books, found %d gaps in %d series"
 msgstr "%d 冊チェック、%d 件の欠番を %d 件のシリーズで検出"
 
-#: check_metadata.py:267
+#: check_metadata.py:273
 msgid "No series gaps exist in the books searched"
 msgstr "検索した本にシリーズの欠番なし"
 
-#: check_metadata.py:269
-msgid "Series Gaps Found%s"
-msgstr "シリーズの欠番を検出%s"
+#: check_metadata.py:275
+msgid "Series Gaps Found"
+msgstr "シリーズの欠番を検出"
 
-#: check_metadata.py:293
+#: check_metadata.py:302
 msgid "books for series pubdate order"
 msgstr "シリーズの発行日順の本"
 
-#: check_metadata.py:326
+#: check_metadata.py:335
 msgid "Checked %d books, found %d disordered in %d series"
 msgstr "%d 冊チェック、%d 件の順序不正を %d 件のシリーズで検出"
 
-#: check_metadata.py:330
+#: check_metadata.py:341
 msgid "No series pubdate disorders exist in the books searched"
 msgstr "検索した本にシリーズ発行日の順序不正なし"
 
-#: check_metadata.py:332
+#: check_metadata.py:343
 msgid "Series Pubdate Issues Found"
 msgstr "シリーズ発行日の問題を検出"
 
-#: check_metadata.py:350
+#: check_metadata.py:364
 msgid "All searched books have a valid tag count"
 msgstr "検索した本のタグ数はすべて正当"
 
-#: check_metadata.py:352
+#: check_metadata.py:366
 msgid "books for invalid tag count"
 msgstr "タグ数が不正な本"
 
-#: check_metadata.py:385
+#: check_metadata.py:399
 msgid "All searched books have no HTML in comments"
 msgstr "検索した本のコメントにHTMLなし"
 
-#: check_metadata.py:387
+#: check_metadata.py:401
 msgid "books for no HTML in comments"
 msgstr "コメントにHTMLがない本"
 
-#: check_metadata.py:422
+#: check_metadata.py:436
 msgid "All searched books have HTML in comments"
 msgstr "検索した本のコメントはすべてHTMLあり"
 
-#: check_metadata.py:424
+#: check_metadata.py:438
 msgid "books for HTML in comments"
 msgstr "コメントにHTMLがある本"
 
-#: check_metadata.py:439
+#: check_metadata.py:453
 msgid "All searched book authors have no commas"
 msgstr "検索した本の著者にカンマなし"
 
-#: check_metadata.py:441
+#: check_metadata.py:455
 msgid "books with authors having commas"
 msgstr "カンマのある著者の本"
 
-#: check_metadata.py:456
+#: check_metadata.py:470
 msgid "All searched book authors have commas"
 msgstr "検索した本の著者はすべてカンマあり"
 
-#: check_metadata.py:458
+#: check_metadata.py:472
 msgid "books with authors not having commas"
 msgstr "カンマのない著者の本"
 
-#: check_metadata.py:473
+#: check_metadata.py:487
 msgid "All searched authors have a valid casing"
 msgstr "検索した著者の大文字小文字はすべて正当"
 
-#: check_metadata.py:475
+#: check_metadata.py:489
 msgid "books for invalid author casing"
 msgstr "著者の大文字小文字が不正な本"
 
-#: check_metadata.py:493
+#: check_metadata.py:507
 msgid "All searched book authors have alphabetic names"
 msgstr "検索した本の著者名はすべてアルファベット"
 
-#: check_metadata.py:495
+#: check_metadata.py:509
 msgid "books with authors having non-alphabetic names"
 msgstr "アルファベット以外の著者名の本"
 
-#: check_metadata.py:512
+#: check_metadata.py:526
 msgid "All searched book authors have ascii names"
 msgstr "検索した本の著者名はすべてASCII"
 
-#: check_metadata.py:514
+#: check_metadata.py:528
 msgid "books with authors having non-ascii names"
 msgstr "非ASCIIの著者名の本"
 
-#: check_metadata.py:532
+#: check_metadata.py:546
 msgid "All searched book authors have correct initials"
 msgstr "検索した本の著者のイニシャルはすべて正当"
 
-#: check_metadata.py:534
+#: check_metadata.py:548
 msgid "books with authors having incorrect initials"
 msgstr "イニシャルが不正な著者の本"
 
-#: check_metadata.py:547
+#: check_metadata.py:561
 msgid "All searched books do not have titles with series names"
 msgstr "検索した本のタイトルにシリーズ名なし"
 
-#: check_metadata.py:549
+#: check_metadata.py:563
 msgid "book titles with possible series names"
 msgstr "シリーズ名の可能性があるタイトルの本"
 
-#: check_metadata.py:561
+#: check_metadata.py:575
 msgid "All searched titles have a valid title casing"
 msgstr "検索したタイトルの大文字小文字はすべて正当"
 
-#: check_metadata.py:563
+#: check_metadata.py:577
 msgid "books for invalid title casing"
 msgstr "タイトルの大文字小文字が不正な本"
 
@@ -1919,9 +1915,9 @@ msgstr "修正の要約ダイアログを表示しない"
 
 #: config.py:329
 msgid ""
-"Uncheck this option if you do not want interactive dialogs to appear "
+"Check this option if you do not want interactive dialogs to appear "
 "summarising the operation"
-msgstr "操作結果を要約する対話ダイアログを表示したくない場合は、このオプションのチェックを外してください"
+msgstr "操作結果を要約する対話ダイアログを表示したくない場合は、このオプションをチェックしてください"
 
 #: config.py:334
 msgid "Search history count:"

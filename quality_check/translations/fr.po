@@ -16,7 +16,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-22 20:04+1000\n"
+"POT-Creation-Date: 2026-12-02 17:33+1000\n"
 "PO-Revision-Date: 2022-09-19 14:57+0000\n"
 "Last-Translator: Jean Pierre, 2026\n"
 "Language-Team: French (https://app.transifex.com/calibre/teams/19337/fr/)\n"
@@ -121,7 +121,7 @@ msgstr ""
 msgid "Create new column"
 msgstr "Créer une nouvelle colonne"
 
-#: action.py:38 check_base.py:69 check_covers.py:98 check_fix.py:436
+#: action.py:38 check_base.py:69 check_covers.py:106 check_fix.py:446
 msgid "Quality Check"
 msgstr "Quality Check"
 
@@ -205,15 +205,16 @@ msgid "%d matches found%s, see log for details"
 msgstr "%d correspondances trouvées %s, voir le journal pour plus de détails"
 
 #: check_base.py:74
-msgid "Checked %d books, found %d matches%s"
-msgstr "%d livres vérifiés, %dcorrespondances trouvées%s"
+msgid "Checked %d books, found %d matches"
+msgstr ""
 
-#: check_base.py:77
+#: check_base.py:79 check_covers.py:97 check_metadata.py:171
+#: check_metadata.py:206 check_metadata.py:270 check_metadata.py:338
 msgid "No Matches"
 msgstr "Pas de Correspondances"
 
-#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:233
-#: check_fix.py:508 check_metadata.py:67 check_mobi.py:38
+#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:239
+#: check_fix.py:520 check_metadata.py:67 check_mobi.py:38
 msgid "Quality Check failed"
 msgstr "Échec de la vérification de la qualité"
 
@@ -222,12 +223,12 @@ msgstr "Échec de la vérification de la qualité"
 msgid "Unknown menu key for %s of '%s'"
 msgstr "Touche menu inconnue pour %s de '%s'"
 
-#: check_covers.py:70 check_covers.py:105 check_covers.py:135 dialogs.py:79
+#: check_covers.py:70 check_covers.py:110 check_covers.py:140 dialogs.py:79
 #: dialogs.py:109 dialogs.py:114
 msgid "less than"
 msgstr "moins de"
 
-#: check_covers.py:72 check_covers.py:110 check_covers.py:138 dialogs.py:79
+#: check_covers.py:72 check_covers.py:115 check_covers.py:143 dialogs.py:79
 msgid "greater than"
 msgstr "plus de"
 
@@ -240,29 +241,22 @@ msgid "books for covers"
 msgstr "des livres pour leurs couvertures"
 
 #: check_covers.py:92
-msgid "Checked %d books, found %d cover matches%s"
+msgid "Checked %d books, found %d cover matches"
 msgstr ""
-"J'ai vérifié les %d livres, j'ai constaté que les %d couvertures "
-"correspondaient %s"
 
-#: check_covers.py:95
+#: check_covers.py:100
 msgid "No matches found"
 msgstr "Aucun résultat trouvé"
 
-#: check_covers.py:95 check_metadata.py:171 check_metadata.py:204
-#: check_metadata.py:266 check_metadata.py:329
-msgid "No Matches%s"
-msgstr "Aucun résultat %s"
+#: check_covers.py:103
+msgid "Found %d matches, see log for errors"
+msgstr ""
 
-#: check_covers.py:99
-msgid "%d matches found, see log for errors%s"
-msgstr "%d résultats trouvés ; voir le journal pour les erreurs %s"
-
-#: check_covers.py:115 check_covers.py:141 dialogs.py:81
+#: check_covers.py:120 check_covers.py:146 dialogs.py:81
 msgid "equal to"
 msgstr "égal à"
 
-#: check_covers.py:124 check_covers.py:144 dialogs.py:81 dialogs.py:121
+#: check_covers.py:129 check_covers.py:149 dialogs.py:81 dialogs.py:121
 msgid "not equal to"
 msgstr "différent de"
 
@@ -795,150 +789,146 @@ msgid "books with incorrect author sort"
 msgstr "livres dont l'ordre des auteurs est incorrect"
 
 #: check_fix.py:175
-msgid "Checked %d books, updated %d author sorts%s"
-msgstr "Vérifié %d des livres, mise à jour de %ddu classement par auteur %s"
+msgid "Checked %d books, updated %d author sorts"
+msgstr ""
 
-#: check_fix.py:179
+#: check_fix.py:181
 msgid "All author sorts are correct"
 msgstr "Tous les classements par auteur sont corrects"
 
-#: check_fix.py:199
+#: check_fix.py:201
 msgid "books with incorrect title sort"
 msgstr "livres avec tri des titres incorrect"
 
-#: check_fix.py:200
-msgid "Checked %d books, updated %d title sorts%s"
-msgstr "Vérifié %d livres, mise à jour %d du tri par titre %s"
+#: check_fix.py:202
+msgid "Checked %d books, updated %d title sorts"
+msgstr ""
 
-#: check_fix.py:204
+#: check_fix.py:208
 msgid "All title sorts are correct"
 msgstr "Tous les tris de titres sont corrects"
 
-#: check_fix.py:234
+#: check_fix.py:240
 msgid "\"Check and repair book sizes\" requires calibre version 5.9 or higher."
 msgstr ""
 "La fonction « Vérifier et corriger la taille des livres » nécessite la "
 "version 5.9 ou une version ultérieure de Calibre."
 
-#: check_fix.py:239
+#: check_fix.py:245
 msgid "books for invalid file sizes"
 msgstr "livres avec tailles de fichiers non valides"
 
-#: check_fix.py:240
-msgid "Checked %d books, updated %d format sizes in %d books%s"
+#: check_fix.py:246
+msgid "Checked %d books, updated %d format sizes in %d books"
 msgstr ""
-"Vérifié %d des livres, mise à jour de %dde la taille des formats dans %d "
-"livres %s"
 
-#: check_fix.py:244
+#: check_fix.py:252
 msgid "All book format sizes are correct"
 msgstr "Toutes les tailles des livres sont correctes"
 
-#: check_fix.py:264
+#: check_fix.py:272
 msgid "books with paths missing commas"
 msgstr "livres dans lesquels il manque des virgules dans les chemins d'accès"
 
-#: check_fix.py:265
-msgid "Checked %d books, updated %d paths%s"
-msgstr "Vérifié %d des livres, mise à jour de%d des chemins %s"
+#: check_fix.py:273
+msgid "Checked %d books, updated %d paths"
+msgstr ""
 
-#: check_fix.py:269
+#: check_fix.py:279
 msgid "All books have up to date paths"
 msgstr "Tous les livres contiennent des chemins d'accès à jour"
 
-#: check_fix.py:281
+#: check_fix.py:291
 msgid "Choose directory to cleanup"
 msgstr "Choisissez le répertoire à nettoyer"
 
-#: check_fix.py:286
+#: check_fix.py:296
 msgid "Invalid Folder"
 msgstr "Dossier non valide"
 
-#: check_fix.py:287
+#: check_fix.py:297
 msgid "You should not run this feature against a Calibre library folder."
 msgstr ""
 "Vous ne devriez pas exécuter cette fonctionnalité sur un dossier de "
 "bibliothèque Calibre."
 
-#: check_fix.py:288
+#: check_fix.py:298
 msgid ""
 "If you do you will remove \"Empty book\" entries and corrupt your database."
 msgstr ""
 "Si vous le faites, vous supprimerez les entrées « Empty book » et "
 "endommagerez votre base de données."
 
-#: check_fix.py:297
+#: check_fix.py:307
 msgid "No files/folders were found to be deleted"
 msgstr "Aucun fichier/dossier n'a été identifié comme devant être supprimé"
 
-#: check_fix.py:303 check_fix.py:310
+#: check_fix.py:313 check_fix.py:320
 msgid "Cleanup completed"
 msgstr "Nettoyage terminé"
 
-#: check_fix.py:306
+#: check_fix.py:316
 msgid "Deleted %d files/folders with %d errors. See details for more info."
 msgstr ""
 "%d de fichiers/dossiers supprimés avec %d d'erreurs. Consultez les détails "
 "pour plus d'informations."
 
-#: check_fix.py:334
+#: check_fix.py:344
 msgid "Removed folder: %s"
 msgstr "Dossier supprimé : %s"
 
-#: check_fix.py:338
+#: check_fix.py:348
 msgid "ERROR removing folder: %s"
 msgstr "ERREUR lors de la suppression du dossier : %s"
 
-#: check_fix.py:372
+#: check_fix.py:382
 msgid "Removed file: %s"
 msgstr "Fichier supprimé : %s"
 
-#: check_fix.py:376
+#: check_fix.py:386
 msgid "ERROR removing file: %s"
 msgstr "ERREUR lors de la suppression du fichier : %s"
 
-#: check_fix.py:385 check_fix.py:388 check_fix.py:391
+#: check_fix.py:395 check_fix.py:398 check_fix.py:401
 msgid "identifier found"
 msgstr "identifiant trouvé"
 
-#: check_fix.py:394
+#: check_fix.py:404
 msgid "No ASIN found, using uuid"
 msgstr "Aucun ASIN trouvé, l'uuid est utilisée"
 
-#: check_fix.py:428
+#: check_fix.py:438
 msgid "Fixing ASIN for %d books"
 msgstr "Correction des ASIN pour %d livres"
 
-#: check_fix.py:434
+#: check_fix.py:444
 msgid "Fix ASIN completed"
 msgstr "Correction de l'ASIN terminée"
 
-#: check_fix.py:437
+#: check_fix.py:447
 msgid "%d books updated, see log for details"
 msgstr "%d de livres mis à jour de, voir le journal pour plus de détails"
 
-#: check_fix.py:480
+#: check_fix.py:490
 msgid "books for normalize text fields"
 msgstr "Livres avec champs de texte normalisés"
 
-#: check_fix.py:497
+#: check_fix.py:507
 msgid ""
-"Checked %d books, normalize fields %d in %d books, and %d author sort key%s"
+"Checked %d books, normalize fields %d in %d books, and %d author sort keys"
 msgstr ""
-"Vérifié %d des livres, %dchamps normalisé dans %d des livres, et %d clé de "
-"tri par auteur%s"
 
-#: check_fix.py:501
+#: check_fix.py:513
 msgid "All text fields are normalize"
 msgstr "Tous les champs de texte sont normalisés"
 
-#: check_fix.py:509
+#: check_fix.py:521
 msgid "\"Normalize the notes\" requires calibre version 7.0 or higher."
 msgstr ""
 "La fonction « Normaliser les notes » nécessite la version 7.0 ou une version"
 " ultérieure de Calibre."
 
-#: check_fix.py:546
+#: check_fix.py:558
 msgid "All category notes are normalize"
 msgstr "Toutes les notes de catégorie sont normalisées"
 
@@ -978,136 +968,136 @@ msgstr "livres dont la date de publication est invalide"
 msgid "books for duplicate ISBN"
 msgstr "livres dont l'ISBN est en double"
 
-#: check_metadata.py:172
+#: check_metadata.py:174
 msgid "All searched books have unique ISBNs"
 msgstr "Tous les livres recherchés possèdent un ISBN unique."
 
-#: check_metadata.py:191
+#: check_metadata.py:193
 msgid "books for duplicate series"
 msgstr "livres avec séries en double"
 
-#: check_metadata.py:205
+#: check_metadata.py:209
 msgid "All searched books have unique series indexes"
 msgstr "Tous les livres recherchés disposent d'index de séries uniques"
 
-#: check_metadata.py:263
+#: check_metadata.py:267
 msgid "Checked %d books, found %d gaps in %d series"
 msgstr "Vérifié %d de livres, trouvé %d lacunes dans %d séries"
 
-#: check_metadata.py:267
+#: check_metadata.py:273
 msgid "No series gaps exist in the books searched"
 msgstr "Pas de lacunes de série dans les livres recherchés"
 
-#: check_metadata.py:269
-msgid "Series Gaps Found%s"
-msgstr "Lacunes de séries détectées %s"
+#: check_metadata.py:275
+msgid "Series Gaps Found"
+msgstr ""
 
-#: check_metadata.py:293
+#: check_metadata.py:302
 msgid "books for series pubdate order"
 msgstr "livres avec série classés par date de publication"
 
-#: check_metadata.py:326
+#: check_metadata.py:335
 msgid "Checked %d books, found %d disordered in %d series"
 msgstr ""
 "Vérifié %d des livres, constaté que %d n'étaient pas dans l'ordre dans %d de"
 " séries"
 
-#: check_metadata.py:330
+#: check_metadata.py:341
 msgid "No series pubdate disorders exist in the books searched"
 msgstr ""
 "Les ouvrages consultés ne présentent aucun problème lié à la date de "
 "publication"
 
-#: check_metadata.py:332
+#: check_metadata.py:343
 msgid "Series Pubdate Issues Found"
 msgstr "Problèmes de date de publication de séries détectés"
 
-#: check_metadata.py:350
+#: check_metadata.py:364
 msgid "All searched books have a valid tag count"
 msgstr "Tous les livres recherchés ont un nombre de balises valide"
 
-#: check_metadata.py:352
+#: check_metadata.py:366
 msgid "books for invalid tag count"
 msgstr "livres avec un nombre de balises invalides"
 
-#: check_metadata.py:385
+#: check_metadata.py:399
 msgid "All searched books have no HTML in comments"
 msgstr "Aucun des livres recherchés n'a pas d'HTML dans les commentaires"
 
-#: check_metadata.py:387
+#: check_metadata.py:401
 msgid "books for no HTML in comments"
 msgstr "livres avec absence d'HTML dans les commentaires"
 
-#: check_metadata.py:422
+#: check_metadata.py:436
 msgid "All searched books have HTML in comments"
 msgstr ""
 "Tous les livres recherchés contiennent de l'HTML dans les commentaires"
 
-#: check_metadata.py:424
+#: check_metadata.py:438
 msgid "books for HTML in comments"
 msgstr "livres avec HTML dans les commentaires"
 
-#: check_metadata.py:439
+#: check_metadata.py:453
 msgid "All searched book authors have no commas"
 msgstr "Tous les auteurs de livres recherchés n'ont de virgule "
 
-#: check_metadata.py:441
+#: check_metadata.py:455
 msgid "books with authors having commas"
 msgstr "livres dont les auteurs ont des virgules"
 
-#: check_metadata.py:456
+#: check_metadata.py:470
 msgid "All searched book authors have commas"
 msgstr "Tous les auteurs des livres recherchés ont des virgules"
 
-#: check_metadata.py:458
+#: check_metadata.py:472
 msgid "books with authors not having commas"
 msgstr "livres dont les auteurs n'ont pas de virgules"
 
-#: check_metadata.py:473
+#: check_metadata.py:487
 msgid "All searched authors have a valid casing"
 msgstr "Tous les auteurs recherchés ont une casse valide"
 
-#: check_metadata.py:475
+#: check_metadata.py:489
 msgid "books for invalid author casing"
 msgstr "livres dont le nom de l'auteur n'a pas de casse valide"
 
-#: check_metadata.py:493
+#: check_metadata.py:507
 msgid "All searched book authors have alphabetic names"
 msgstr "Tous les auteurs des livres recherchés ont des noms alphabétiques"
 
-#: check_metadata.py:495
+#: check_metadata.py:509
 msgid "books with authors having non-alphabetic names"
 msgstr "livres dont les auteurs ont des noms non alphabétiques"
 
-#: check_metadata.py:512
+#: check_metadata.py:526
 msgid "All searched book authors have ascii names"
 msgstr "Tous les auteurs des livres recherchés ont des noms au format ASCII"
 
-#: check_metadata.py:514
+#: check_metadata.py:528
 msgid "books with authors having non-ascii names"
 msgstr "livres dont les auteurs ont des noms non ASCII"
 
-#: check_metadata.py:532
+#: check_metadata.py:546
 msgid "All searched book authors have correct initials"
 msgstr "Tous les livres recherchés ont des initiales d'auteurs correctes."
 
-#: check_metadata.py:534
+#: check_metadata.py:548
 msgid "books with authors having incorrect initials"
 msgstr "livres dont les auteurs ont des initiales erronées"
 
-#: check_metadata.py:547
+#: check_metadata.py:561
 msgid "All searched books do not have titles with series names"
 msgstr "Tous les livres recherchés n'ont pas de titre avec le nom de la série"
 
-#: check_metadata.py:549
+#: check_metadata.py:563
 msgid "book titles with possible series names"
 msgstr "titres de livres accompagnés avec éventuellement le nom de la série"
 
-#: check_metadata.py:561
+#: check_metadata.py:575
 msgid "All searched titles have a valid title casing"
 msgstr "Tous les titres recherchés ont des règles de titres valides"
 
-#: check_metadata.py:563
+#: check_metadata.py:577
 msgid "books for invalid title casing"
 msgstr "livres dont le titre ne respecte pas les règles de majuscules"
 
@@ -2093,11 +2083,9 @@ msgstr "Supprimer les dialogues récapitulatifs Fix"
 
 #: config.py:329
 msgid ""
-"Uncheck this option if you do not want interactive dialogs to appear "
+"Check this option if you do not want interactive dialogs to appear "
 "summarising the operation"
 msgstr ""
-"Décochez cette option si vous ne voulez pas que s'affichent des dialogues "
-"récapitulatifs résumant l'opération"
 
 #: config.py:334
 msgid "Search history count:"

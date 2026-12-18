@@ -9,7 +9,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-22 20:04+1000\n"
+"POT-Creation-Date: 2026-12-02 17:33+1000\n"
 "PO-Revision-Date: 2022-09-19 14:57+0000\n"
 "Last-Translator: Usama Khalil, 2025\n"
 "Language-Team: Arabic (https://app.transifex.com/calibre/teams/19337/ar/)\n"
@@ -107,7 +107,7 @@ msgstr ""
 msgid "Create new column"
 msgstr "إنشاء عمود جديد"
 
-#: action.py:38 check_base.py:69 check_covers.py:98 check_fix.py:436
+#: action.py:38 check_base.py:69 check_covers.py:106 check_fix.py:446
 msgid "Quality Check"
 msgstr "فحص الجودة"
 
@@ -185,15 +185,16 @@ msgid "%d matches found%s, see log for details"
 msgstr "تم العثور على %d مطابقات%s، راجع السجل للحصول على التفاصيل"
 
 #: check_base.py:74
-msgid "Checked %d books, found %d matches%s"
-msgstr "تم فحص %d كتاب، تم العثور على %d مطابقات%s"
+msgid "Checked %d books, found %d matches"
+msgstr ""
 
-#: check_base.py:77
+#: check_base.py:79 check_covers.py:97 check_metadata.py:171
+#: check_metadata.py:206 check_metadata.py:270 check_metadata.py:338
 msgid "No Matches"
 msgstr "لا توجد مطابقات"
 
-#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:233
-#: check_fix.py:508 check_metadata.py:67 check_mobi.py:38
+#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:239
+#: check_fix.py:520 check_metadata.py:67 check_mobi.py:38
 msgid "Quality Check failed"
 msgstr "فشل فحص الجودة"
 
@@ -202,12 +203,12 @@ msgstr "فشل فحص الجودة"
 msgid "Unknown menu key for %s of '%s'"
 msgstr "مفتاح قائمة غير معروف لـ %s من '%s'"
 
-#: check_covers.py:70 check_covers.py:105 check_covers.py:135 dialogs.py:79
+#: check_covers.py:70 check_covers.py:110 check_covers.py:140 dialogs.py:79
 #: dialogs.py:109 dialogs.py:114
 msgid "less than"
 msgstr "أقل من"
 
-#: check_covers.py:72 check_covers.py:110 check_covers.py:138 dialogs.py:79
+#: check_covers.py:72 check_covers.py:115 check_covers.py:143 dialogs.py:79
 msgid "greater than"
 msgstr "أكبر من"
 
@@ -220,27 +221,22 @@ msgid "books for covers"
 msgstr "كتب للأغلفة"
 
 #: check_covers.py:92
-msgid "Checked %d books, found %d cover matches%s"
-msgstr "تم فحص %d كتاب، تم العثور على %d مطابقات غلاف%s"
+msgid "Checked %d books, found %d cover matches"
+msgstr ""
 
-#: check_covers.py:95
+#: check_covers.py:100
 msgid "No matches found"
 msgstr "لم يتم العثور على مطابقات"
 
-#: check_covers.py:95 check_metadata.py:171 check_metadata.py:204
-#: check_metadata.py:266 check_metadata.py:329
-msgid "No Matches%s"
-msgstr "لا توجد مطابقات%s"
+#: check_covers.py:103
+msgid "Found %d matches, see log for errors"
+msgstr ""
 
-#: check_covers.py:99
-msgid "%d matches found, see log for errors%s"
-msgstr "تم العثور على %d مطابقات، راجع السجل للأخطاء%s"
-
-#: check_covers.py:115 check_covers.py:141 dialogs.py:81
+#: check_covers.py:120 check_covers.py:146 dialogs.py:81
 msgid "equal to"
 msgstr "يساوي"
 
-#: check_covers.py:124 check_covers.py:144 dialogs.py:81 dialogs.py:121
+#: check_covers.py:129 check_covers.py:149 dialogs.py:81 dialogs.py:121
 msgid "not equal to"
 msgstr "لا يساوي"
 
@@ -749,136 +745,136 @@ msgid "books with incorrect author sort"
 msgstr ""
 
 #: check_fix.py:175
-msgid "Checked %d books, updated %d author sorts%s"
+msgid "Checked %d books, updated %d author sorts"
 msgstr ""
 
-#: check_fix.py:179
+#: check_fix.py:181
 msgid "All author sorts are correct"
 msgstr ""
 
-#: check_fix.py:199
+#: check_fix.py:201
 msgid "books with incorrect title sort"
 msgstr "كتب بترتيب عنوان غير صحيح"
 
-#: check_fix.py:200
-msgid "Checked %d books, updated %d title sorts%s"
-msgstr "تم فحص %d كتاب، تم تحديث %d ترتيب عنوان%s"
+#: check_fix.py:202
+msgid "Checked %d books, updated %d title sorts"
+msgstr ""
 
-#: check_fix.py:204
+#: check_fix.py:208
 msgid "All title sorts are correct"
 msgstr "جميع ترتيبات العناوين صحيحة"
 
-#: check_fix.py:234
+#: check_fix.py:240
 msgid "\"Check and repair book sizes\" requires calibre version 5.9 or higher."
 msgstr "\"فحص وإصلاح أحجام الكتب\" يتطلب calibre الإصدار 5.9 أو أعلى."
 
-#: check_fix.py:239
+#: check_fix.py:245
 msgid "books for invalid file sizes"
 msgstr "كتب لأحجام ملفات غير صالحة"
 
-#: check_fix.py:240
-msgid "Checked %d books, updated %d format sizes in %d books%s"
-msgstr "تم فحص %d كتاب، تم تحديث %d حجم تنسيق في %d كتاب%s"
+#: check_fix.py:246
+msgid "Checked %d books, updated %d format sizes in %d books"
+msgstr ""
 
-#: check_fix.py:244
+#: check_fix.py:252
 msgid "All book format sizes are correct"
 msgstr "جميع أحجام تنسيقات الكتب صحيحة"
 
-#: check_fix.py:264
+#: check_fix.py:272
 msgid "books with paths missing commas"
 msgstr "كتب بمسارات مفقودة الفواصل"
 
-#: check_fix.py:265
-msgid "Checked %d books, updated %d paths%s"
-msgstr "تم فحص %d كتاب، تم تحديث %d مسار%s"
+#: check_fix.py:273
+msgid "Checked %d books, updated %d paths"
+msgstr ""
 
-#: check_fix.py:269
+#: check_fix.py:279
 msgid "All books have up to date paths"
 msgstr "جميع الكتب لديها مسارات محدثة"
 
-#: check_fix.py:281
+#: check_fix.py:291
 msgid "Choose directory to cleanup"
 msgstr "اختر الدليل للتنظيف"
 
-#: check_fix.py:286
+#: check_fix.py:296
 msgid "Invalid Folder"
 msgstr "مجلد غير صالح"
 
-#: check_fix.py:287
+#: check_fix.py:297
 msgid "You should not run this feature against a Calibre library folder."
 msgstr "يجب ألا تقوم بتشغيل هذه الميزة على مجلد مكتبة Calibre."
 
-#: check_fix.py:288
+#: check_fix.py:298
 msgid ""
 "If you do you will remove \"Empty book\" entries and corrupt your database."
 msgstr "إذا فعلت ذلك، فستقوم بإزالة إدخالات \"كتاب فارغ\" وإتلاف قاعدة بياناتك."
 
-#: check_fix.py:297
+#: check_fix.py:307
 msgid "No files/folders were found to be deleted"
 msgstr "لم يتم العثور على ملفات/مجلدات للحذف"
 
-#: check_fix.py:303 check_fix.py:310
+#: check_fix.py:313 check_fix.py:320
 msgid "Cleanup completed"
 msgstr "اكتمل التنظيف"
 
-#: check_fix.py:306
+#: check_fix.py:316
 msgid "Deleted %d files/folders with %d errors. See details for more info."
 msgstr "تم حذف %d ملف/مجلد مع %d أخطاء. راجع التفاصيل لمزيد من المعلومات."
 
-#: check_fix.py:334
+#: check_fix.py:344
 msgid "Removed folder: %s"
 msgstr "تمت إزالة المجلد: %s"
 
-#: check_fix.py:338
+#: check_fix.py:348
 msgid "ERROR removing folder: %s"
 msgstr "خطأ في إزالة المجلد: %s"
 
-#: check_fix.py:372
+#: check_fix.py:382
 msgid "Removed file: %s"
 msgstr "تمت إزالة الملف: %s"
 
-#: check_fix.py:376
+#: check_fix.py:386
 msgid "ERROR removing file: %s"
 msgstr "خطأ في إزالة الملف: %s"
 
-#: check_fix.py:385 check_fix.py:388 check_fix.py:391
+#: check_fix.py:395 check_fix.py:398 check_fix.py:401
 msgid "identifier found"
 msgstr "تم العثور على معرف"
 
-#: check_fix.py:394
+#: check_fix.py:404
 msgid "No ASIN found, using uuid"
 msgstr "لم يتم العثور على ASIN، باستخدام uuid"
 
-#: check_fix.py:428
+#: check_fix.py:438
 msgid "Fixing ASIN for %d books"
 msgstr "إصلاح ASIN لـ %d كتاب"
 
-#: check_fix.py:434
+#: check_fix.py:444
 msgid "Fix ASIN completed"
 msgstr "اكتمل إصلاح ASIN"
 
-#: check_fix.py:437
+#: check_fix.py:447
 msgid "%d books updated, see log for details"
 msgstr "تم تحديث %d كتاب، راجع السجل للحصول على التفاصيل"
 
-#: check_fix.py:480
+#: check_fix.py:490
 msgid "books for normalize text fields"
 msgstr ""
 
-#: check_fix.py:497
+#: check_fix.py:507
 msgid ""
-"Checked %d books, normalize fields %d in %d books, and %d author sort key%s"
+"Checked %d books, normalize fields %d in %d books, and %d author sort keys"
 msgstr ""
 
-#: check_fix.py:501
+#: check_fix.py:513
 msgid "All text fields are normalize"
 msgstr ""
 
-#: check_fix.py:509
+#: check_fix.py:521
 msgid "\"Normalize the notes\" requires calibre version 7.0 or higher."
 msgstr ""
 
-#: check_fix.py:546
+#: check_fix.py:558
 msgid "All category notes are normalize"
 msgstr ""
 
@@ -918,131 +914,131 @@ msgstr "كتب لتاريخ نشر غير صالح"
 msgid "books for duplicate ISBN"
 msgstr "كتب لـ ISBN مكرر"
 
-#: check_metadata.py:172
+#: check_metadata.py:174
 msgid "All searched books have unique ISBNs"
 msgstr "جميع الكتب التي تم البحث عنها تحتوي على ISBNs فريدة"
 
-#: check_metadata.py:191
+#: check_metadata.py:193
 msgid "books for duplicate series"
 msgstr "كتب لسلسلة مكررة"
 
-#: check_metadata.py:205
+#: check_metadata.py:209
 msgid "All searched books have unique series indexes"
 msgstr "جميع الكتب التي تم البحث عنها تحتوي على فهارس سلسلة فريدة"
 
-#: check_metadata.py:263
+#: check_metadata.py:267
 msgid "Checked %d books, found %d gaps in %d series"
 msgstr "تم فحص %d كتاب، تم العثور على %d فجوات في %d سلسلة"
 
-#: check_metadata.py:267
+#: check_metadata.py:273
 msgid "No series gaps exist in the books searched"
 msgstr "لا توجد فجوات في السلسلة في الكتب التي تم البحث عنها"
 
-#: check_metadata.py:269
-msgid "Series Gaps Found%s"
-msgstr "تم العثور على فجوات في السلسلة%s"
+#: check_metadata.py:275
+msgid "Series Gaps Found"
+msgstr ""
 
-#: check_metadata.py:293
+#: check_metadata.py:302
 msgid "books for series pubdate order"
 msgstr "كتب لترتيب تاريخ نشر السلسلة"
 
-#: check_metadata.py:326
+#: check_metadata.py:335
 msgid "Checked %d books, found %d disordered in %d series"
 msgstr "تم فحص %d كتاب، تم العثور على %d غير مرتب في %d سلسلة"
 
-#: check_metadata.py:330
+#: check_metadata.py:341
 msgid "No series pubdate disorders exist in the books searched"
 msgstr "لا توجد اضطرابات في تاريخ نشر السلسلة في الكتب التي تم البحث عنها"
 
-#: check_metadata.py:332
+#: check_metadata.py:343
 msgid "Series Pubdate Issues Found"
 msgstr "تم العثور على مشاكل في تاريخ نشر السلسلة"
 
-#: check_metadata.py:350
+#: check_metadata.py:364
 msgid "All searched books have a valid tag count"
 msgstr "جميع الكتب التي تم البحث عنها تحتوي على عدد علامات صالح"
 
-#: check_metadata.py:352
+#: check_metadata.py:366
 msgid "books for invalid tag count"
 msgstr "كتب لعدد علامات غير صالح"
 
-#: check_metadata.py:385
+#: check_metadata.py:399
 msgid "All searched books have no HTML in comments"
 msgstr "جميع الكتب التي تم البحث عنها لا تحتوي على HTML في التعليقات"
 
-#: check_metadata.py:387
+#: check_metadata.py:401
 msgid "books for no HTML in comments"
 msgstr "كتب لا تحتوي على HTML في التعليقات"
 
-#: check_metadata.py:422
+#: check_metadata.py:436
 msgid "All searched books have HTML in comments"
 msgstr "جميع الكتب التي تم البحث عنها تحتوي على HTML في التعليقات"
 
-#: check_metadata.py:424
+#: check_metadata.py:438
 msgid "books for HTML in comments"
 msgstr "كتب تحتوي على HTML في التعليقات"
 
-#: check_metadata.py:439
+#: check_metadata.py:453
 msgid "All searched book authors have no commas"
 msgstr "جميع مؤلفي الكتب التي تم البحث عنها لا تحتوي على فواصل"
 
-#: check_metadata.py:441
+#: check_metadata.py:455
 msgid "books with authors having commas"
 msgstr "كتب بها مؤلفون لديهم فواصل"
 
-#: check_metadata.py:456
+#: check_metadata.py:470
 msgid "All searched book authors have commas"
 msgstr "جميع مؤلفي الكتب التي تم البحث عنها لديهم فواصل"
 
-#: check_metadata.py:458
+#: check_metadata.py:472
 msgid "books with authors not having commas"
 msgstr "كتب بها مؤلفون ليس لديهم فواصل"
 
-#: check_metadata.py:473
+#: check_metadata.py:487
 msgid "All searched authors have a valid casing"
 msgstr "جميع المؤلفين الذين تم البحث عنهم لديهم حالة أحرف صالحة"
 
-#: check_metadata.py:475
+#: check_metadata.py:489
 msgid "books for invalid author casing"
 msgstr "كتب لحالة أحرف مؤلف غير صالحة"
 
-#: check_metadata.py:493
+#: check_metadata.py:507
 msgid "All searched book authors have alphabetic names"
 msgstr "جميع مؤلفي الكتب التي تم البحث عنها لديهم أسماء أبجدية"
 
-#: check_metadata.py:495
+#: check_metadata.py:509
 msgid "books with authors having non-alphabetic names"
 msgstr "كتب بها مؤلفون لديهم أسماء غير أبجدية"
 
-#: check_metadata.py:512
+#: check_metadata.py:526
 msgid "All searched book authors have ascii names"
 msgstr "جميع مؤلفي الكتب التي تم البحث عنها لديهم أسماء أسكي"
 
-#: check_metadata.py:514
+#: check_metadata.py:528
 msgid "books with authors having non-ascii names"
 msgstr "كتب بها مؤلفون لديهم أسماء غير أسكي"
 
-#: check_metadata.py:532
+#: check_metadata.py:546
 msgid "All searched book authors have correct initials"
 msgstr "جميع مؤلفي الكتب التي تم البحث عنها لديهم أحرف أولى صحيحة"
 
-#: check_metadata.py:534
+#: check_metadata.py:548
 msgid "books with authors having incorrect initials"
 msgstr "كتب بها مؤلفون لديهم أحرف أولى غير صحيحة"
 
-#: check_metadata.py:547
+#: check_metadata.py:561
 msgid "All searched books do not have titles with series names"
 msgstr "جميع الكتب التي تم البحث عنها لا تحتوي على عناوين بأسماء سلسلة"
 
-#: check_metadata.py:549
+#: check_metadata.py:563
 msgid "book titles with possible series names"
 msgstr "عناوين الكتب بأسماء سلسلة محتملة"
 
-#: check_metadata.py:561
+#: check_metadata.py:575
 msgid "All searched titles have a valid title casing"
 msgstr "جميع العناوين التي تم البحث عنها لديها حالة أحرف عنوان صالحة"
 
-#: check_metadata.py:563
+#: check_metadata.py:577
 msgid "books for invalid title casing"
 msgstr "كتب لحالة أحرف عنوان غير صالحة"
 
@@ -1984,10 +1980,9 @@ msgstr "قمع مربعات حوار ملخص الإصلاح"
 
 #: config.py:329
 msgid ""
-"Uncheck this option if you do not want interactive dialogs to appear "
+"Check this option if you do not want interactive dialogs to appear "
 "summarising the operation"
 msgstr ""
-"ألغِ تحديد هذا الخيار إذا كنت لا تريد ظهور مربعات حوار تفاعلية تلخص العملية"
 
 #: config.py:334
 msgid "Search history count:"

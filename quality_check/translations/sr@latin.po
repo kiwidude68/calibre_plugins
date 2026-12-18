@@ -9,7 +9,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-22 20:04+1000\n"
+"POT-Creation-Date: 2026-12-02 17:33+1000\n"
 "PO-Revision-Date: 2022-09-19 14:57+0000\n"
 "Last-Translator: Branislav Kapetanovic, 2026\n"
 "Language-Team: Serbian (Latin) (https://app.transifex.com/calibre/teams/19337/sr@latin/)\n"
@@ -111,7 +111,7 @@ msgstr ""
 msgid "Create new column"
 msgstr "Napravi novu kolonu"
 
-#: action.py:38 check_base.py:69 check_covers.py:98 check_fix.py:436
+#: action.py:38 check_base.py:69 check_covers.py:106 check_fix.py:446
 msgid "Quality Check"
 msgstr "Provera kvaliteta"
 
@@ -191,15 +191,16 @@ msgid "%d matches found%s, see log for details"
 msgstr "Pronađeno je %d podudaranja%s; detalje pogledajte u dnevniku"
 
 #: check_base.py:74
-msgid "Checked %d books, found %d matches%s"
-msgstr "Provereno je %d knjiga, pronađeno %d podudaranja%s"
+msgid "Checked %d books, found %d matches"
+msgstr "Provereno je %d knjiga; pronađeno %d podudaranja"
 
-#: check_base.py:77
+#: check_base.py:79 check_covers.py:97 check_metadata.py:171
+#: check_metadata.py:206 check_metadata.py:270 check_metadata.py:338
 msgid "No Matches"
 msgstr "Nema podudaranja"
 
-#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:233
-#: check_fix.py:508 check_metadata.py:67 check_mobi.py:38
+#: check_covers.py:27 check_epub.py:187 check_fix.py:60 check_fix.py:239
+#: check_fix.py:520 check_metadata.py:67 check_mobi.py:38
 msgid "Quality Check failed"
 msgstr "Provera kvaliteta nije uspela"
 
@@ -208,12 +209,12 @@ msgstr "Provera kvaliteta nije uspela"
 msgid "Unknown menu key for %s of '%s'"
 msgstr "Nepoznat ključ menija za %s od „%s“"
 
-#: check_covers.py:70 check_covers.py:105 check_covers.py:135 dialogs.py:79
+#: check_covers.py:70 check_covers.py:110 check_covers.py:140 dialogs.py:79
 #: dialogs.py:109 dialogs.py:114
 msgid "less than"
 msgstr "manje od"
 
-#: check_covers.py:72 check_covers.py:110 check_covers.py:138 dialogs.py:79
+#: check_covers.py:72 check_covers.py:115 check_covers.py:143 dialogs.py:79
 msgid "greater than"
 msgstr "veće od"
 
@@ -226,27 +227,23 @@ msgid "books for covers"
 msgstr "knjige prema koricama"
 
 #: check_covers.py:92
-msgid "Checked %d books, found %d cover matches%s"
-msgstr "Provereno je %d knjiga, pronađeno %d podudaranja korica%s"
+msgid "Checked %d books, found %d cover matches"
+msgstr ""
+"Provereno je %d knjiga; pronađeno %d korica koje odgovaraju kriterijumima"
 
-#: check_covers.py:95
+#: check_covers.py:100
 msgid "No matches found"
 msgstr "Nema podudaranja"
 
-#: check_covers.py:95 check_metadata.py:171 check_metadata.py:204
-#: check_metadata.py:266 check_metadata.py:329
-msgid "No Matches%s"
-msgstr "Nema podudaranja%s"
+#: check_covers.py:103
+msgid "Found %d matches, see log for errors"
+msgstr "Pronađeno je %d podudaranja; greške pogledajte u dnevniku"
 
-#: check_covers.py:99
-msgid "%d matches found, see log for errors%s"
-msgstr "Pronađeno je %d podudaranja; greške pogledajte u dnevniku%s"
-
-#: check_covers.py:115 check_covers.py:141 dialogs.py:81
+#: check_covers.py:120 check_covers.py:146 dialogs.py:81
 msgid "equal to"
 msgstr "jednako"
 
-#: check_covers.py:124 check_covers.py:144 dialogs.py:81 dialogs.py:121
+#: check_covers.py:129 check_covers.py:149 dialogs.py:81 dialogs.py:121
 msgid "not equal to"
 msgstr "nije jednako"
 
@@ -767,144 +764,143 @@ msgid "books with incorrect author sort"
 msgstr "knjige sa neispravnim redosledom autora"
 
 #: check_fix.py:175
-msgid "Checked %d books, updated %d author sorts%s"
-msgstr "Provereno je %d knjiga, ažuriran redosled autora za %d knjiga%s"
+msgid "Checked %d books, updated %d author sorts"
+msgstr "Provereno je %d knjiga; ažurirano %d vrednosti za redosled autora"
 
-#: check_fix.py:179
+#: check_fix.py:181
 msgid "All author sorts are correct"
 msgstr "Redosled autora je ispravan za sve knjige"
 
-#: check_fix.py:199
+#: check_fix.py:201
 msgid "books with incorrect title sort"
 msgstr "knjige sa neispravnim redosledom naslova"
 
-#: check_fix.py:200
-msgid "Checked %d books, updated %d title sorts%s"
-msgstr "Provereno je %d knjiga, ažuriran redosled naslova za %d knjiga%s"
+#: check_fix.py:202
+msgid "Checked %d books, updated %d title sorts"
+msgstr "Provereno je %d knjiga; ažurirano %d vrednosti za redosled naslova"
 
-#: check_fix.py:204
+#: check_fix.py:208
 msgid "All title sorts are correct"
 msgstr "Redosled naslova je ispravan za sve knjige"
 
-#: check_fix.py:234
+#: check_fix.py:240
 msgid "\"Check and repair book sizes\" requires calibre version 5.9 or higher."
 msgstr ""
 "Za „Proveri i popravi veličine knjiga“ potreban je calibre 5.9 ili noviji."
 
-#: check_fix.py:239
+#: check_fix.py:245
 msgid "books for invalid file sizes"
 msgstr "knjige sa neispravnim veličinama datoteka"
 
-#: check_fix.py:240
-msgid "Checked %d books, updated %d format sizes in %d books%s"
-msgstr ""
-"Provereno je %d knjiga, ažurirana je veličina %d formata u %d knjiga%s"
+#: check_fix.py:246
+msgid "Checked %d books, updated %d format sizes in %d books"
+msgstr "Provereno je %d knjiga; ažurirano %d veličina formata u %d knjiga"
 
-#: check_fix.py:244
+#: check_fix.py:252
 msgid "All book format sizes are correct"
 msgstr "Veličine svih formata knjiga su ispravne"
 
-#: check_fix.py:264
+#: check_fix.py:272
 msgid "books with paths missing commas"
 msgstr "knjige sa putanjama u kojima nedostaje zarez"
 
-#: check_fix.py:265
-msgid "Checked %d books, updated %d paths%s"
-msgstr "Provereno je %d knjiga, ažurirano %d putanja%s"
+#: check_fix.py:273
+msgid "Checked %d books, updated %d paths"
+msgstr "Provereno je %d knjiga; ažurirano %d putanja"
 
-#: check_fix.py:269
+#: check_fix.py:279
 msgid "All books have up to date paths"
 msgstr "Sve knjige imaju ažurne putanje"
 
-#: check_fix.py:281
+#: check_fix.py:291
 msgid "Choose directory to cleanup"
 msgstr "Izaberite fasciklu za čišćenje"
 
-#: check_fix.py:286
+#: check_fix.py:296
 msgid "Invalid Folder"
 msgstr "Neispravna fascikla"
 
-#: check_fix.py:287
+#: check_fix.py:297
 msgid "You should not run this feature against a Calibre library folder."
 msgstr ""
 "Ne treba da pokrećete ovu funkciju nad fasciklom biblioteke programa "
 "calibre."
 
-#: check_fix.py:288
+#: check_fix.py:298
 msgid ""
 "If you do you will remove \"Empty book\" entries and corrupt your database."
 msgstr "Time biste uklonili stavke „Prazna knjiga“ i oštetili bazu podataka."
 
-#: check_fix.py:297
+#: check_fix.py:307
 msgid "No files/folders were found to be deleted"
 msgstr "Nisu pronađene datoteke ili fascikle za brisanje"
 
-#: check_fix.py:303 check_fix.py:310
+#: check_fix.py:313 check_fix.py:320
 msgid "Cleanup completed"
 msgstr "Čišćenje je završeno"
 
-#: check_fix.py:306
+#: check_fix.py:316
 msgid "Deleted %d files/folders with %d errors. See details for more info."
 msgstr ""
 "Obrisano je %d datoteka/fascikli uz %d grešaka. Detalje pogledajte u "
 "izveštaju."
 
-#: check_fix.py:334
+#: check_fix.py:344
 msgid "Removed folder: %s"
 msgstr "Uklonjena fascikla: %s"
 
-#: check_fix.py:338
+#: check_fix.py:348
 msgid "ERROR removing folder: %s"
 msgstr "GREŠKA pri uklanjanju fascikle: %s"
 
-#: check_fix.py:372
+#: check_fix.py:382
 msgid "Removed file: %s"
 msgstr "Uklonjena datoteka: %s"
 
-#: check_fix.py:376
+#: check_fix.py:386
 msgid "ERROR removing file: %s"
 msgstr "GREŠKA pri uklanjanju datoteke: %s"
 
-#: check_fix.py:385 check_fix.py:388 check_fix.py:391
+#: check_fix.py:395 check_fix.py:398 check_fix.py:401
 msgid "identifier found"
 msgstr "identifikator je pronađen"
 
-#: check_fix.py:394
+#: check_fix.py:404
 msgid "No ASIN found, using uuid"
 msgstr "ASIN nije pronađen; koristi se UUID"
 
-#: check_fix.py:428
+#: check_fix.py:438
 msgid "Fixing ASIN for %d books"
 msgstr "Ispravljanje ASIN-a za %d knjiga"
 
-#: check_fix.py:434
+#: check_fix.py:444
 msgid "Fix ASIN completed"
 msgstr "Ispravljanje ASIN-a je završeno"
 
-#: check_fix.py:437
+#: check_fix.py:447
 msgid "%d books updated, see log for details"
 msgstr "Ažurirano je %d knjiga; detalje pogledajte u dnevniku"
 
-#: check_fix.py:480
+#: check_fix.py:490
 msgid "books for normalize text fields"
 msgstr "knjige za normalizaciju tekstualnih polja"
 
-#: check_fix.py:497
+#: check_fix.py:507
 msgid ""
-"Checked %d books, normalize fields %d in %d books, and %d author sort key%s"
+"Checked %d books, normalize fields %d in %d books, and %d author sort keys"
 msgstr ""
-"Provereno je %d knjiga, normalizovano %d polja u %d knjiga i %d ključeva za "
-"redosled autora%s"
+"Provereno je %d knjiga; normalizovano %d polja u %d knjiga i %d ključeva za "
+"redosled autora"
 
-#: check_fix.py:501
+#: check_fix.py:513
 msgid "All text fields are normalize"
 msgstr "Sva tekstualna polja su normalizovana"
 
-#: check_fix.py:509
+#: check_fix.py:521
 msgid "\"Normalize the notes\" requires calibre version 7.0 or higher."
 msgstr "Za „Normalizuj beleške“ potreban je calibre 7.0 ili noviji."
 
-#: check_fix.py:546
+#: check_fix.py:558
 msgid "All category notes are normalize"
 msgstr "Sve beleške kategorija su normalizovane"
 
@@ -944,135 +940,135 @@ msgstr "knjige sa neispravnim datumom objavljivanja"
 msgid "books for duplicate ISBN"
 msgstr "knjige sa ponovljenim ISBN-om"
 
-#: check_metadata.py:172
+#: check_metadata.py:174
 msgid "All searched books have unique ISBNs"
 msgstr "Sve pretražene knjige imaju jedinstvene ISBN-ove"
 
-#: check_metadata.py:191
+#: check_metadata.py:193
 msgid "books for duplicate series"
 msgstr "knjige sa ponovljenim serijalima"
 
-#: check_metadata.py:205
+#: check_metadata.py:209
 msgid "All searched books have unique series indexes"
 msgstr "Sve pretražene knjige imaju jedinstvene redne brojeve u serijalima"
 
-#: check_metadata.py:263
+#: check_metadata.py:267
 msgid "Checked %d books, found %d gaps in %d series"
 msgstr "Provereno je %d knjiga; pronađeno %d praznina u %d serijala"
 
-#: check_metadata.py:267
+#: check_metadata.py:273
 msgid "No series gaps exist in the books searched"
 msgstr "U pretraženim knjigama nema praznina u redosledu serijala"
 
-#: check_metadata.py:269
-msgid "Series Gaps Found%s"
-msgstr "Pronađene su praznine u serijalima%s"
+#: check_metadata.py:275
+msgid "Series Gaps Found"
+msgstr "Pronađene praznine u serijalima"
 
-#: check_metadata.py:293
+#: check_metadata.py:302
 msgid "books for series pubdate order"
 msgstr "knjige sa pogrešnim redosledom datuma objavljivanja u serijalu"
 
-#: check_metadata.py:326
+#: check_metadata.py:335
 msgid "Checked %d books, found %d disordered in %d series"
 msgstr ""
 "Provereno je %d knjiga; pronađeno %d knjiga sa pogrešnim redosledom u %d "
 "serijala"
 
-#: check_metadata.py:330
+#: check_metadata.py:341
 msgid "No series pubdate disorders exist in the books searched"
 msgstr ""
 "U pretraženim knjigama nema neslaganja u redosledu datuma objavljivanja "
 "serijala"
 
-#: check_metadata.py:332
+#: check_metadata.py:343
 msgid "Series Pubdate Issues Found"
 msgstr "Pronađeni su problemi sa datumima objavljivanja u serijalu"
 
-#: check_metadata.py:350
+#: check_metadata.py:364
 msgid "All searched books have a valid tag count"
 msgstr "Sve pretražene knjige imaju dozvoljen broj oznaka"
 
-#: check_metadata.py:352
+#: check_metadata.py:366
 msgid "books for invalid tag count"
 msgstr "knjige sa previše oznaka"
 
-#: check_metadata.py:385
+#: check_metadata.py:399
 msgid "All searched books have no HTML in comments"
 msgstr "Nijedna pretražena knjiga nema HTML u komentarima"
 
-#: check_metadata.py:387
+#: check_metadata.py:401
 msgid "books for no HTML in comments"
 msgstr "knjige bez HTML-a u komentarima"
 
-#: check_metadata.py:422
+#: check_metadata.py:436
 msgid "All searched books have HTML in comments"
 msgstr "Sve pretražene knjige imaju HTML u komentarima"
 
-#: check_metadata.py:424
+#: check_metadata.py:438
 msgid "books for HTML in comments"
 msgstr "knjige sa HTML-om u komentarima"
 
-#: check_metadata.py:439
+#: check_metadata.py:453
 msgid "All searched book authors have no commas"
 msgstr "Imena autora svih pretraženih knjiga su bez zareza"
 
-#: check_metadata.py:441
+#: check_metadata.py:455
 msgid "books with authors having commas"
 msgstr "knjige sa zarezima u imenima autora"
 
-#: check_metadata.py:456
+#: check_metadata.py:470
 msgid "All searched book authors have commas"
 msgstr "Imena autora svih pretraženih knjiga sadrže zarez"
 
-#: check_metadata.py:458
+#: check_metadata.py:472
 msgid "books with authors not having commas"
 msgstr "knjige bez zareza u imenima autora"
 
-#: check_metadata.py:473
+#: check_metadata.py:487
 msgid "All searched authors have a valid casing"
 msgstr "Imena svih pretraženih autora imaju ispravna velika i mala slova"
 
-#: check_metadata.py:475
+#: check_metadata.py:489
 msgid "books for invalid author casing"
 msgstr "knjige sa neispravnim velikim i malim slovima u imenima autora"
 
-#: check_metadata.py:493
+#: check_metadata.py:507
 msgid "All searched book authors have alphabetic names"
 msgstr "Imena autora svih pretraženih knjiga sadrže samo slova"
 
-#: check_metadata.py:495
+#: check_metadata.py:509
 msgid "books with authors having non-alphabetic names"
 msgstr "knjige sa imenima autora koja sadrže znakove koji nisu slova"
 
-#: check_metadata.py:512
+#: check_metadata.py:526
 msgid "All searched book authors have ascii names"
 msgstr "Imena autora svih pretraženih knjiga sadrže samo ASCII znakove"
 
-#: check_metadata.py:514
+#: check_metadata.py:528
 msgid "books with authors having non-ascii names"
 msgstr "knjige sa imenima autora koja nisu u ASCII zapisu"
 
-#: check_metadata.py:532
+#: check_metadata.py:546
 msgid "All searched book authors have correct initials"
 msgstr "Imena autora svih pretraženih knjiga imaju ispravne inicijale"
 
-#: check_metadata.py:534
+#: check_metadata.py:548
 msgid "books with authors having incorrect initials"
 msgstr "knjige sa neispravnim inicijalima autora"
 
-#: check_metadata.py:547
+#: check_metadata.py:561
 msgid "All searched books do not have titles with series names"
 msgstr "Naslovi svih pretraženih knjiga ne sadrže nazive serijala"
 
-#: check_metadata.py:549
+#: check_metadata.py:563
 msgid "book titles with possible series names"
 msgstr "naslovi knjiga koji možda sadrže nazive serijala"
 
-#: check_metadata.py:561
+#: check_metadata.py:575
 msgid "All searched titles have a valid title casing"
 msgstr "Naslovi svih pretraženih knjiga pravilno koriste velika i mala slova"
 
-#: check_metadata.py:563
+#: check_metadata.py:577
 msgid "books for invalid title casing"
 msgstr "knjige sa neispravnim velikim i malim slovima u naslovu"
 
@@ -2030,11 +2026,9 @@ msgstr "Ne prikazuj dijaloge sa sažetkom ispravki"
 
 #: config.py:329
 msgid ""
-"Uncheck this option if you do not want interactive dialogs to appear "
+"Check this option if you do not want interactive dialogs to appear "
 "summarising the operation"
 msgstr ""
-"Isključite ovu opciju ako želite da se posle postupka pojavljuju "
-"interaktivni dijalozi sa sažetkom"
 
 #: config.py:334
 msgid "Search history count:"
