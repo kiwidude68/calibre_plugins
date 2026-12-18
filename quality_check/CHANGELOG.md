@@ -1,5 +1,9 @@
 # Quality Check Change Log
 
+## [1.15.3] - 2026-12-18
+### Fixed
+- 'Fix ASIN for Kindle Fire' failed with 'a bytes-like object is required, not list' on calibre 9.21 or later, which returns the existing EXTH records of a book as lists.
+
 ## [1.15.2] - 2026-12-02
 ### Fixed
 - Incorrect tooltip on Suppress Fix summary dialogs said to uncheck to suppress instead of check.

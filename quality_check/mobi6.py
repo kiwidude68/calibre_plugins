@@ -142,7 +142,12 @@ class MinimalMobiUpdater(MetadataUpdater):
 
         # Include remaining original EXTH fields
         for id_ in sorted(self.original_exth_records):
-            recs.append((id_, self.original_exth_records[id_]))
+            content = self.original_exth_records[id_]
+            if isinstance(content, bytes):
+                recs.append((id_, content))
+            else:
+                # calibre 9.21+ keeps a list with one entry per record with this id
+                recs.extend((id_, c) for c in content)
         recs = sorted(recs, key=lambda x:(x[0],x[0]))
 
         exth = BytesIO()
