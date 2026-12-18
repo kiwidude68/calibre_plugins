@@ -22,7 +22,7 @@ msgstr ""
 
 #: ..\common\common_dialogs.py:84
 msgid "Keyboard shortcuts"
-msgstr "キーボードショートカット"
+msgstr "キーボード ショートカット"
 
 #: ..\common\common_dialogs.py:112
 msgid "Restart calibre now"
@@ -34,7 +34,7 @@ msgstr "環境設定:"
 
 #: ..\common\common_dialogs.py:160
 msgid "Clear"
-msgstr "クリア"
+msgstr "消去"
 
 #: ..\common\common_dialogs.py:162
 msgid "Clear all settings for this plugin"
@@ -92,7 +92,7 @@ msgstr "未定義"
 
 #: ..\common\common_widgets.py:160
 msgid "Restart required"
-msgstr "再起動が必要です。"
+msgstr "再起動が必要です"
 
 #: ..\common\common_widgets.py:161
 msgid ""
@@ -144,7 +144,7 @@ msgstr "プラグインのデフォルトマッピングにリセットします
 
 #: config.py:269
 msgid "Other options"
-msgstr "他の設定"
+msgstr "その他のオプション"
 
 #: config.py:274
 msgid "Scan multiple editions for title/author searches (slower)"
@@ -162,7 +162,7 @@ msgstr ""
 
 #: config.py:281
 msgid "Get all contributing authors (e.g. illustrators, series editors etc)"
-msgstr "全ての貢献する著者を取得します（例：イラストレーター、シリーズのエディターなど）"
+msgstr "すべての寄稿者を取得します（例: イラストレーター、シリーズの編集者など）"
 
 #: config.py:282
 msgid ""
@@ -238,7 +238,7 @@ msgstr "同名のジャンルが既にあります"
 
 #: config.py:348 config.py:379
 msgid "Are you sure?"
-msgstr "本当によろしいですか？"
+msgstr "よろしいですか？"
 
 #: config.py:349
 msgid "Are you sure you want to delete the selected genre mappings?"

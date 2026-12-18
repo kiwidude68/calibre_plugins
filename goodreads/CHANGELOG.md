@@ -1,5 +1,9 @@
 # Goodreads Change Log
 
+## [1.10.1] - 2026-12-19
+### Added
+- Backoff / retry for temporarily blocked requests (uqs)
+
 ## [1.10.0] - 2026-10-31
 ### Added
 - Czech translation
