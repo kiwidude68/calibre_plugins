@@ -2,7 +2,7 @@
 
 ## [1.10.1] - 2026-12-19
 ### Added
-- Backoff / retry for temporarily blocked requests (uqs)
+- Backoff / retry for temporarily blocked requests and 503 errors
 
 ## [1.10.0] - 2026-10-31
 ### Added

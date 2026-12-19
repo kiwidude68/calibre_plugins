@@ -757,11 +757,53 @@ if __name__ == '__main__': # tests
         assert plugin._search_title_author(log, abort, 'The Gift', ['Nora Roberts']) == []
         assert calls == []
 
+    def test_transient_details_errors_retry():
+        from calibre_plugins.goodreads.worker import Worker
+        import calibre_plugins.goodreads.worker as worker_module
+
+        class _FakeHTTPError(Exception):
+            def __init__(self, status):
+                self.status = status
+
+            def getcode(self):
+                return self.status
+
+        class _FailingBrowser(object):
+            def __init__(self, status):
+                self.status = status
+                self.calls = 0
+
+            def open_novisit(self, url, timeout=None):
+                self.calls += 1
+                raise _FakeHTTPError(self.status)
+
+        worker = Worker.__new__(Worker)
+        worker.log = _FakeLog()
+        worker.url = 'https://www.goodreads.com/book/show/123.xml'
+        worker.timeout = 20
+        worker.browser = _FailingBrowser(503)
+
+        sleep_calls = []
+        original_sleep = worker_module.time.sleep
+        worker_module.time.sleep = sleep_calls.append
+        try:
+            worker.run()
+        finally:
+            worker_module.time.sleep = original_sleep
+
+        assert worker.browser.calls == 5
+        assert sleep_calls == [1.0, 2.0, 3.0, 4.0]
+
+        worker.browser = _FailingBrowser(404)
+        assert worker.get_details() is False
+        assert worker.browser.calls == 1
+
     test_get_autocomplete_results()
     test_search_title_author()
     test_matches()
     test_identifier_lookup()
     test_aborted_search_returns_no_results()
+    test_transient_details_errors_retry()
     print('Search helper tests passed')
 
     test_identify_plugin(Goodreads.name,
