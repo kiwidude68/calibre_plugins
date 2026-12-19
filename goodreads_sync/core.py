@@ -543,6 +543,9 @@ class HttpHelper(object):
                 # Goodreads use this author to categorise ISBNs in their databases that
                 # are not actually books
                 continue
+            book['goodreads_average_rating'] = work_node.findtext('average_rating')
+            book['goodreads_ratings_count'] = work_node.findtext('ratings_count')
+            book['goodreads_review_count'] = work_node.findtext('text_reviews_count')
             (title, series) = self._convert_goodreads_title_with_series(work_node.findtext('best_book/title').strip())
             book['goodreads_title'] = title
             book['goodreads_series'] = series
@@ -591,6 +594,11 @@ class HttpHelper(object):
         (title, series) = self._convert_goodreads_title_with_series(content_json['title'].strip())
         book['goodreads_title'] = title
         book['goodreads_series'] = series
+        book['goodreads_average_rating'] = content_json.get('average_rating')
+        book['goodreads_ratings_count'] = content_json.get(
+            'work_ratings_count', content_json.get('ratings_count'))
+        book['goodreads_review_count'] = content_json.get(
+            'work_text_reviews_count', content_json.get('text_reviews_count'))
         # Stuff that is not available at JSON level (only at review level)
         book['goodreads_shelves'] = ''
         book['goodreads_shelves_list'] = []
@@ -755,6 +763,11 @@ class HttpHelper(object):
             error_dialog(self.gui, 'Goodreads Failure',
                          'The request contacting Goodreads has failed. Please try again.',
                          det_msg=msg, show=True)
+            return None
+        if not raw:
+            error_dialog(self.gui, 'Goodreads Failure',
+                         'Goodreads returned an empty response while loading editions. Please try again later.',
+                         det_msg='URL: %s' % url, show=True)
             return None
         raw = raw.decode('utf-8', errors='replace')
         root = fromstring(clean_ascii_chars(raw))

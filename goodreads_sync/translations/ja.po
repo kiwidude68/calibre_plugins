@@ -22,7 +22,7 @@ msgstr ""
 
 #: ..\common\common_dialogs.py:84 config.py:1049
 msgid "Keyboard shortcuts"
-msgstr "キーボードショートカット"
+msgstr "キーボード ショートカット"
 
 #: ..\common\common_dialogs.py:112
 msgid "Restart calibre now"
@@ -34,7 +34,7 @@ msgstr "環境設定:"
 
 #: ..\common\common_dialogs.py:160
 msgid "Clear"
-msgstr "クリア"
+msgstr "消去"
 
 #: ..\common\common_dialogs.py:162
 msgid "Clear all settings for this plugin"
@@ -92,7 +92,7 @@ msgstr "未定義"
 
 #: ..\common\common_widgets.py:160
 msgid "Restart required"
-msgstr "再起動が必要です。"
+msgstr "再起動が必要です"
 
 #: ..\common\common_widgets.py:161
 msgid ""
@@ -245,7 +245,7 @@ msgstr "選択を 50 行以内に減らしてください。"
 
 #: action.py:565 config.py:544 config.py:1193 dialogs.py:1782 dialogs.py:2470
 msgid "Are you sure?"
-msgstr "本当によろしいですか？"
+msgstr "よろしいですか？"
 
 #: action.py:566
 msgid ""
@@ -403,7 +403,7 @@ msgstr "なし"
 
 #: config.py:343 config.py:348
 msgid "Today"
-msgstr "本日"
+msgstr "今日"
 
 #: config.py:349
 msgid "Goodreads Date Read"
@@ -705,7 +705,7 @@ msgstr "ヘルプ"
 
 #: config.py:1170
 msgid "Add new user"
-msgstr "新しいユーザーを追加"
+msgstr "新規ユーザの追加"
 
 #: config.py:1171
 msgid ""
@@ -876,7 +876,7 @@ msgstr "コメント"
 
 #: dialogs.py:441
 msgid "Progress"
-msgstr "進捗"
+msgstr "進行状況"
 
 #: dialogs.py:441 dialogs.py:980 dialogs.py:1214 dialogs.py:1417
 msgid "Author"
@@ -1044,7 +1044,7 @@ msgstr "版を切り替え"
 
 #: dialogs.py:1177
 msgid "No book selected"
-msgstr "選択している本なし"
+msgstr "本が選択されていません"
 
 #: dialogs.py:1177
 msgid "You must select a book to switch edition"

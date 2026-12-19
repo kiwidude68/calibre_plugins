@@ -984,7 +984,7 @@ class PickGoodreadsBookTableWidget(QTableWidget):
         self.clear()
         self.setAlternatingRowColors(True)
         self.setRowCount(len(goodreads_search_books))
-        header_labels = [_('Title'), _('Author'), _('In Library'), _('Series')]
+        header_labels = [_('Title'), _('Author'), _('In Library'), _('Series'), _('Rating')]
         self.setColumnCount(len(header_labels))
         self.setHorizontalHeaderLabels(header_labels)
         self.verticalHeader().setDefaultSectionSize(24)
@@ -999,6 +999,7 @@ class PickGoodreadsBookTableWidget(QTableWidget):
         self.setMinimumColumnWidth(1, 150)
         self.setMinimumColumnWidth(2, 60)
         self.setMinimumColumnWidth(3, 70)
+        self.setMinimumColumnWidth(4, 100)
         self.setRangeColumnWidth(0, 150, 300) # Title
         self.setRangeColumnWidth(1, 150, 300) # Author
         self.setSortingEnabled(True)
@@ -1028,6 +1029,23 @@ class PickGoodreadsBookTableWidget(QTableWidget):
         in_library = _('Yes') if existing_calibre_ids else ''
         self.setItem(row, 2, ReadOnlyTableWidgetItem(in_library))
         self.setItem(row, 3, ReadOnlyTableWidgetItem(goodreads_search_book['goodreads_series']))
+        average_rating = goodreads_search_book.get('goodreads_average_rating')
+        ratings_count = goodreads_search_book.get('goodreads_ratings_count')
+        review_count = goodreads_search_book.get('goodreads_review_count')
+        rating_text = ''
+        if average_rating is not None:
+            if ratings_count is not None and review_count is not None:
+                rating_text = _('{0:.1f} ({1} ratings, {2} reviews)').format(
+                    float(average_rating), ratings_count, review_count)
+            elif ratings_count is not None:
+                rating_text = _('{0:.1f} ({1} ratings)').format(
+                    float(average_rating), ratings_count)
+            elif review_count is not None:
+                rating_text = _('{0:.1f} ({1} reviews)').format(
+                    float(average_rating), review_count)
+            else:
+                rating_text = '{0:.1f}'.format(float(average_rating))
+        self.setItem(row, 4, ReadOnlyTableWidgetItem(rating_text))
 
     def item_selection_changed(self):
         has_selected_book = self.selectionModel().hasSelection()
@@ -1077,6 +1095,9 @@ class PickGoodreadsBookTableWidget(QTableWidget):
         goodreads_search_book['goodreads_title'] = url
         goodreads_search_book['goodreads_author'] = ''
         goodreads_search_book['goodreads_series'] = ''
+        goodreads_search_book['goodreads_average_rating'] = None
+        goodreads_search_book['goodreads_ratings_count'] = None
+        goodreads_search_book['goodreads_review_count'] = None
         self.goodreads_search_books.insert(0, goodreads_search_book)
         self.populate_table(self.goodreads_search_books)
         self.selectRow(0)
@@ -1134,6 +1155,7 @@ class PickGoodreadsBookDialog(SizePersistedDialog):
         layout.addWidget(self.button_box)
 
         self.editions_button = self.button_box.addButton(_('Switch Edition'), QDialogButtonBox.ResetRole)
+        self.editions_button.setVisible(False)
         self.editions_button.clicked.connect(self.switch_editions)
 
         search_button = self.button_box.addButton(_('Search Goodreads.com'), QDialogButtonBox.ResetRole)
@@ -1196,6 +1218,8 @@ class PickGoodreadsBookDialog(SizePersistedDialog):
             work_id = work_goodreads_book['goodreads_work_id']
 
         edition_books = self.grhttp.get_edition_books_for_work_id(work_id)
+        if edition_books is None:
+            return
         d = SwitchEditionDialog(self, self.id_caches, self.calibre_book,
                                     edition_books, next_book=None, enable_search=False)
         d.exec_()

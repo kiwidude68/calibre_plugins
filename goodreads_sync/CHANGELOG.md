@@ -1,5 +1,12 @@
 # Goodreads Sync Change Log
 
+## [1.17.7] - 2026-12-19
+### Added
+- Show the Goodreads average rating, ratings count, and written review count in the Link to Goodreads match list.
+### Fixed
+- Handle empty Goodreads responses when loading editions without raising a parser error.
+- Hide the Switch Edition button in the Link to Goodreads match dialog as Goodreads edition pages are unavailable to automated requests.
+
 ## [1.17.6] - 2026-10-24
 ### Fixed
 - The 'Search Goodreads.com' query needed updating, that is accessed from the Link to goodreads / Switch Edition dialogs.
