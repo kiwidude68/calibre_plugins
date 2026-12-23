@@ -1,5 +1,12 @@
 # Modify ePub Change Log
 
+## [1.8.15] - 2026-12-23
+### Added
+- Latvian translation
+### Fixed
+- Preserve an existing metadata jacket's spine position when replacing it.
+- Insert new jackets at the spine start, or after a first-position cover, as EPUB Polish does.
+
 ## [1.8.14] - 2026-11-11
 ### Fixed
 - Remove cover option broken by changes in 1.18.12

@@ -513,7 +513,7 @@ msgstr "目次"
 
 #: dialogs.py:133
 msgid "HTML && Styles"
-msgstr "HTML && Styles"
+msgstr "HTML && スタイル"
 
 #: dialogs.py:134
 msgid "Metadata Jackets"

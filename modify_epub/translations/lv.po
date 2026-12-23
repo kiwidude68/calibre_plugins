@@ -1,0 +1,638 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR ORGANIZATION
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# ciepina <ciepina@balticom.lv>, 2023
+# Rihards Priedītis <rprieditis@gmail.com>, 2026
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2024-03-24 18:02+1000\n"
+"PO-Revision-Date: 2022-09-19 15:00+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2026\n"
+"Language-Team: Latvian (https://app.transifex.com/calibre/teams/19337/lv/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: pygettext.py 1.5\n"
+"Language: lv\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+#: ..\common\common_dialogs.py:84 config.py:63
+msgid "Keyboard shortcuts"
+msgstr "Tastatūras saīsnes"
+
+#: ..\common\common_dialogs.py:112
+msgid "Restart calibre now"
+msgstr "Pārstartēt calibre tūlīt"
+
+#: ..\common\common_dialogs.py:128
+msgid "Preferences for:"
+msgstr "Iestatījumi:"
+
+#: ..\common\common_dialogs.py:160
+msgid "Clear"
+msgstr "Notīrīt"
+
+#: ..\common\common_dialogs.py:162
+msgid "Clear all settings for this plugin"
+msgstr "Notīrīt visus šī spraudņa iestatījumus"
+
+#: ..\common\common_dialogs.py:189
+msgid ""
+"Are you sure you want to change your settings in this library for this "
+"plugin?"
+msgstr "Vai tiešām vēlaties mainīt šī spraudņa iestatījumus šajā bibliotēkā?"
+
+#: ..\common\common_dialogs.py:190 ..\common\common_dialogs.py:210
+msgid ""
+"Any settings in other libraries or stored in a JSON file in your calibre "
+"plugins folder will not be touched."
+msgstr ""
+"Iestatījumi citās bibliotēkās vai JSON datnē jūsu calibre spraudņu mapē "
+"netiks skarti."
+
+#: ..\common\common_dialogs.py:192 ..\common\common_dialogs.py:212
+msgid "You must restart calibre afterwards."
+msgstr "Pēc tam calibre ir jāpārstartē."
+
+#: ..\common\common_dialogs.py:200
+msgid "Settings changed"
+msgstr "Iestatījumi mainīti"
+
+#: ..\common\common_dialogs.py:201
+msgid "Settings for this plugin in this library have been changed."
+msgstr "Šī spraudņa iestatījumi šajā bibliotēkā ir mainīti."
+
+#: ..\common\common_dialogs.py:202 ..\common\common_dialogs.py:223
+msgid "Please restart calibre now."
+msgstr "Lūdzu, pārstartējiet calibre tūlīt."
+
+#: ..\common\common_dialogs.py:209
+msgid ""
+"Are you sure you want to clear your settings in this library for this "
+"plugin?"
+msgstr "Vai tiešām vēlaties notīrīt šī spraudņa iestatījumus šajā bibliotēkā?"
+
+#: ..\common\common_dialogs.py:221
+msgid "Settings deleted"
+msgstr "Iestatījumi izdzēsti"
+
+#: ..\common\common_dialogs.py:222
+msgid "All settings for this plugin in this library have been cleared."
+msgstr "Visi šī spraudņa iestatījumi šajā bibliotēkā ir notīrīti."
+
+#: ..\common\common_dialogs.py:297
+msgid "Copy to clipboard"
+msgstr "Kopēt starpliktuvē"
+
+#: ..\common\common_widgets.py:105
+msgid "Undefined"
+msgstr "Nenoteikts"
+
+#: ..\common\common_widgets.py:160
+msgid "Restart required"
+msgstr "Nepieciešama pārstartēšana"
+
+#: ..\common\common_widgets.py:161
+msgid ""
+"Title image not found - you must restart Calibre before using this plugin!"
+msgstr ""
+"Virsraksta attēls nav atrasts — pirms šī spraudņa izmantošanas calibre "
+"jāpārstartē!"
+
+#: ..\common\common_widgets.py:234
+msgid "Create new column"
+msgstr "Izveidot jaunu kolonnu"
+
+#: action.py:35
+msgid "Modify the contents of an ePub without a conversion"
+msgstr "Mainīt ePub saturu bez pārveidošanas"
+
+#: action.py:35 dialogs.py:100
+msgid "Modify ePub"
+msgstr "Mainīt ePub"
+
+#: action.py:47 action.py:58
+msgid "Cannot modify ePub"
+msgstr "Nevar mainīt ePub"
+
+#: action.py:48
+msgid "You must select one or more books to perform this action."
+msgstr "Lai veiktu šo darbību, jāatlasa viena vai vairākas grāmatas."
+
+#: action.py:59
+msgid "No ePub available. First convert the book to ePub."
+msgstr "Nav pieejams ePub. Vispirms pārveidojiet grāmatu uz ePub."
+
+#: action.py:88
+msgid "Failed to modify ePubs"
+msgstr "Neizdevās mainīt ePub"
+
+#: action.py:91
+msgid "Modify ePub completed"
+msgstr "ePub mainīšana pabeigta"
+
+#: action.py:95
+msgid ""
+"No ePub files were updated. If this isn't what you expected then press the "
+"Show details button to check for errors in the log."
+msgstr ""
+"Neviena ePub datne netika atjaunināta. Ja gaidījāt ko citu, noklikšķiniet uz"
+" „Rādīt sīkāku informāciju”, lai pārbaudītu kļūdas žurnālā."
+
+#: action.py:97
+msgid "Modify ePub changed no files"
+msgstr "„Mainīt ePub” nemainīja nevienu datni"
+
+#: action.py:105
+msgid ""
+"Modify ePub modified <b>%d ePub files(s)</b> into a temporary location. "
+"Proceed with replacing the versions in your library?"
+msgstr ""
+"„Mainīt ePub” pagaidu vietā mainīja ePub datnes: <b>%d</b>. Vai turpināt, "
+"aizstājot versijas bibliotēkā?"
+
+#: action.py:110
+msgid "Modify ePub complete"
+msgstr "ePub mainīšana pabeigta"
+
+#: action.py:110
+msgid "Modify log"
+msgstr "Mainīšanas žurnāls"
+
+#: config.py:52
+msgid "Other options:"
+msgstr "Citas opcijas:"
+
+#: config.py:57
+msgid "Prompt to save epubs"
+msgstr "Vaicāt pirms ePub saglabāšanas"
+
+#: config.py:58
+msgid ""
+"Uncheck this option if you want changes applied without a confirmation "
+"dialog."
+msgstr ""
+"Noņemiet šīs opcijas atzīmi, ja vēlaties, lai izmaiņas tiktu lietotas bez "
+"apstiprinājuma dialoglodziņa."
+
+#: config.py:64
+msgid "Edit the keyboard shortcuts associated with this plugin"
+msgstr "Rediģēt ar šo spraudni saistītās tastatūras saīsnes"
+
+#: config.py:68
+msgid "&Help"
+msgstr "&Palīdzība"
+
+#: dialogs.py:36
+msgid "Remove iTunes files"
+msgstr "Noņemt iTunes datnes"
+
+#: dialogs.py:36
+msgid ""
+"Removes any iTunesMetadata.plist or artwork files\n"
+"added by viewing the ePub in iTunes"
+msgstr ""
+"Noņem visas iTunesMetadata.plist vai artwork datnes,\n"
+"kas pievienotas, skatot ePub programmā iTunes"
+
+#: dialogs.py:37
+msgid "Remove any bookmark files added by the calibre ebook viewer"
+msgstr ""
+"Noņemt visas grāmatzīmju datnes, ko pievienojis calibre e-grāmatu skatītājs"
+
+#: dialogs.py:37
+msgid "Remove calibre bookmark files"
+msgstr "Noņemt calibre grāmatzīmju datnes"
+
+#: dialogs.py:38
+msgid "Remove OS artifact files"
+msgstr "Noņemt OS artefaktu datnes"
+
+#: dialogs.py:38
+msgid ""
+"Removes any OS artifacts like thumbs.db or .DS_Store\n"
+"that are not needed by the ePub"
+msgstr ""
+"Noņem visus OS artefaktus, piemēram, thumbs.db vai .DS_Store,\n"
+"kas ePub nav vajadzīgi"
+
+#: dialogs.py:39
+msgid ""
+"Remove any unused jpg, png or gif image files that are not referenced\n"
+"from the html pages. This can occur as the result of careless ePub editing."
+msgstr ""
+"Noņemt visas neizmantotās jpg, png vai gif attēlu datnes, uz kurām neatsaucas\n"
+"html lappuses. Tā var notikt nevērīgas ePub rediģēšanas rezultātā."
+
+#: dialogs.py:39
+msgid "Remove unused image files"
+msgstr "Noņemt neizmantotās attēlu datnes"
+
+#: dialogs.py:40
+msgid "De-indent (aka unpretty)"
+msgstr "Noņemt atkāpes (t. s. neizdaiļot)"
+
+#: dialogs.py:40
+msgid "Remove indentation from HTML files"
+msgstr "Noņemt atkāpes no HTML datnēm"
+
+#: dialogs.py:41
+msgid "Remove remnants of Kobo DRM"
+msgstr "Noņemt Kobo DRM paliekas"
+
+#: dialogs.py:41
+msgid "Strip Kobo DRM remnants"
+msgstr "Notīrīt Kobo DRM paliekas"
+
+#: dialogs.py:42
+msgid "Remove spans without attributes"
+msgstr "Noņemt span bez atribūtiem"
+
+#: dialogs.py:42
+msgid "Strip spans"
+msgstr "Notīrīt span"
+
+#: dialogs.py:46
+msgid ""
+"Remove entries in the manifest for files listed that do not exist in the "
+"ePub"
+msgstr "Noņemt manifesta ierakstus par datnēm, kuru ePub nav"
+
+#: dialogs.py:46
+msgid "Remove missing file entries from manifest"
+msgstr "Noņemt no manifesta trūkstošo datņu ierakstus"
+
+#: dialogs.py:47
+msgid ""
+"Add files to manifest that are in the ePub but do not exist in the .opf manifest\n"
+"(excluding iTunes/calibre bookmarks)"
+msgstr ""
+"Pievienot manifestam datnes, kas ir ePub, bet nav .opf manifestā\n"
+"(izņemot iTunes/calibre grāmatzīmes)"
+
+#: dialogs.py:47
+msgid "Add unmanifested files to manifest"
+msgstr "Pievienot manifestam nemanifestētās datnes"
+
+#: dialogs.py:48
+msgid ""
+"Remove files from the ePub that do not exist in the .opf manifest\n"
+"(excluding iTunes/calibre bookmarks). Will not be applied if the add option is also checked"
+msgstr ""
+"Noņemt no ePub datnes, kuru nav .opf manifestā\n"
+"(izņemot iTunes/calibre grāmatzīmes). Netiks lietots, ja atzīmēta arī pievienošanas opcija"
+
+#: dialogs.py:48
+msgid "Remove unmanifested files from ePub"
+msgstr "Noņemt no ePub nemanifestētās datnes"
+
+#: dialogs.py:52
+msgid ""
+"Remove any Adobe .xpgt file margins to prevent them\n"
+"interfering with viewing"
+msgstr ""
+"Noņemt visas Adobe .xpgt datņu malas, lai tās\n"
+"netraucētu skatīšanu"
+
+#: dialogs.py:52
+msgid "Remove margins from Adobe .xpgt files"
+msgstr "Noņemt malas no Adobe .xpgt datnēm"
+
+#: dialogs.py:53
+msgid ""
+"Delete the .xpgt file completely from the epub\n"
+"as well as removing any links from the xhtml files"
+msgstr ""
+"Pilnībā dzēst .xpgt datni no epub,\n"
+"kā arī noņemt visas saites no xhtml datnēm"
+
+#: dialogs.py:53
+msgid "Remove Adobe .xpgt files and links"
+msgstr "Noņemt Adobe .xpgt datnes un saites"
+
+#: dialogs.py:54
+msgid "Remove Adobe resource DRM meta tags"
+msgstr "Noņemt Adobe resursu DRM meta birkas"
+
+#: dialogs.py:54
+msgid ""
+"Remove any meta tags from the xhtml files that\n"
+"contain DRM urn identifiers."
+msgstr ""
+"Noņemt no xhtml datnēm visas meta birkas,\n"
+"kurās ir DRM urn identifikatori."
+
+#: dialogs.py:55
+msgid "Remove page maps"
+msgstr "Noņemt lappušu kartes"
+
+#: dialogs.py:55
+msgid "Removes all types of page map files"
+msgstr "Noņem visu veidu lappušu karšu datnes"
+
+#: dialogs.py:56
+msgid "Remove ONLY Google Play page maps"
+msgstr "Noņemt TIKAI Google Play lappušu kartes"
+
+#: dialogs.py:56
+msgid "Removes only Google Play page map files"
+msgstr "Noņem tikai Google Play lappušu karšu datnes"
+
+#: dialogs.py:60
+msgid "Flatten TOC hierarchy in NCX file"
+msgstr "Saplacināt satura rādītāja hierarhiju NCX datnē"
+
+#: dialogs.py:60
+msgid ""
+"Restructure the NCX to contain no nesting of navPoint items.\n"
+"For users whose devices do not support a hierarchical TOC."
+msgstr ""
+"Pārstrukturēt NCX tā, lai navPoint vienumi nebūtu ligzdoti.\n"
+"Lietotājiem, kuru ierīces neatbalsta hierarhisku satura rādītāju."
+
+#: dialogs.py:61
+msgid ""
+"Any NCX entries that point to missing html pages will be removed.\n"
+"Orphaned NCX links can happen as a result of a calibre conversion for covers."
+msgstr ""
+"Visi NCX ieraksti, kas norāda uz trūkstošām html lappusēm, tiks noņemti.\n"
+"Bāreņu NCX saites var rasties calibre pārveidošanas rezultātā vākiem."
+
+#: dialogs.py:61
+msgid "Remove broken TOC entries in NCX file"
+msgstr "Noņemt bojātos satura rādītāja ierakstus NCX datnē"
+
+#: dialogs.py:65
+msgid "Remove all calibre jackets, both legacy and current"
+msgstr "Noņemt visus calibre apvākojumus — gan vecos, gan pašreizējos"
+
+#: dialogs.py:65
+msgid "Remove all metadata jackets"
+msgstr "Noņemt visus metadatu apvākojumus"
+
+#: dialogs.py:66
+msgid "Remove jackets generated using versions of calibre prior to 0.6.50"
+msgstr "Noņemt apvākojumus, kas izveidoti ar calibre versijām pirms 0.6.50"
+
+#: dialogs.py:66
+msgid "Remove legacy metadata jackets"
+msgstr "Noņemt vecos metadatu apvākojumus"
+
+#: dialogs.py:67
+msgid "Add a jacket if not existing, or replace a non-legacy jacket"
+msgstr "Pievienot apvākojumu, ja tā nav, vai aizstāt jauna tipa apvākojumu"
+
+#: dialogs.py:67
+msgid "Add/replace metadata jacket"
+msgstr "Pievienot/aizstāt metadatu apvākojumu"
+
+#: dialogs.py:68
+msgid ""
+"If a jacket is added/replaced, it is placed at the end of the book instead "
+"of the beginning"
+msgstr ""
+"Ja apvākojums tiek pievienots/aizstāts, tas tiek novietots grāmatas beigās, "
+"nevis sākumā"
+
+#: dialogs.py:68
+msgid "Jacket at the end of the book"
+msgstr "Apvākojums grāmatas beigās"
+
+#: dialogs.py:72
+msgid "Remove broken image pages"
+msgstr "Noņemt bojātās attēlu lappuses"
+
+#: dialogs.py:72
+msgid ""
+"Remove html page(s) that contain only an image tag for which\n"
+"the linked image does not exist in the epub"
+msgstr ""
+"Noņemt html lappusi(-es), kurās ir tikai attēla birka, kuras\n"
+"saistītais attēls epub nepastāv"
+
+#: dialogs.py:73
+msgid ""
+"If a cover page is identifiable in the epub then it is completely removed"
+msgstr "Ja epub ir identificējama vāka lappuse, tā tiek pilnībā noņemta"
+
+#: dialogs.py:73
+msgid "Remove existing cover"
+msgstr "Noņemt esošo vāku"
+
+#: dialogs.py:74
+msgid ""
+"If a cover page is identifiable in the epub then it is replaced\n"
+"otherwise a new cover page is inserted"
+msgstr ""
+"Ja epub ir identificējama vāka lappuse, tā tiek aizstāta,\n"
+"citādi tiek ievietota jauna vāka lappuse"
+
+#: dialogs.py:74
+msgid "Insert or replace cover"
+msgstr "Ievietot vai aizstāt vāku"
+
+#: dialogs.py:78
+msgid "Update metadata"
+msgstr "Atjaunināt metadatus"
+
+#: dialogs.py:78
+msgid ""
+"Update the manifest with the latest calibre metadata\n"
+"and replace an existing identifiable cover if possible."
+msgstr ""
+"Atjaunināt manifestu ar jaunākajiem calibre metadatiem\n"
+"un, ja iespējams, aizstāt esošo identificējamo vāku."
+
+#: dialogs.py:79
+msgid ""
+"Remove any metadata from the .opf manifest that is not in the dc: namespace.\n"
+"Such entries are created by editing in Sigil or calibre updating metadata.\n"
+"Use this option if publishing your ePubs externally."
+msgstr ""
+"Noņemt no .opf manifesta visus metadatus, kas nav dc: nosaukumtelpā.\n"
+"Šādi ieraksti rodas, rediģējot Sigil vai calibre atjauninot metadatus.\n"
+"Izmantojiet šo opciju, ja publicējat savus ePub ārēji."
+
+#: dialogs.py:79
+msgid "Remove non dc: metadata elements"
+msgstr "Noņemt ne-dc: metadatu elementus"
+
+#: dialogs.py:83
+msgid "Encode HTML in UTF-8"
+msgstr "Kodēt HTML kā UTF-8"
+
+#: dialogs.py:83
+msgid ""
+"Removes any existing <meta> charset tags on html pages and encodes in UTF-8.\n"
+"For use where ebook does not display quotes in calibre viewer correctly."
+msgstr ""
+"Noņem html lappusēs visas esošās <meta> charset birkas un kodē kā UTF-8.\n"
+"Izmantojiet, ja e-grāmata calibre skatītājā nepareizi attēlo pēdiņas."
+
+#: dialogs.py:84
+msgid "Remove embedded fonts"
+msgstr "Noņemt iegultos fontus"
+
+#: dialogs.py:84
+msgid ""
+"Remove embedded fonts from the manifest and their files to reduce ePub size.\n"
+"Also removes @font-face declarations."
+msgstr ""
+"Noņemt iegultos fontus no manifesta un to datnes, lai samazinātu ePub izmēru.\n"
+"Noņem arī @font-face deklarācijas."
+
+#: dialogs.py:85
+msgid "Modify @page and body margin styles"
+msgstr "Mainīt @page un body malu stilus"
+
+#: dialogs.py:85
+msgid ""
+"Replace margin styles for @page or body with your calibre defaults in a new @page style.\n"
+"If your calibre defaults are negative, removes the margin attributes and if necessary the CSS file."
+msgstr ""
+"Aizstāt @page vai body malu stilus ar jūsu calibre noklusējumiem jaunā @page stilā.\n"
+"Ja calibre noklusējumi ir negatīvi, noņem malu atribūtus un, ja vajadzīgs, CSS datni."
+
+#: dialogs.py:86
+msgid "Append extra CSS"
+msgstr "Pievienot papildu CSS"
+
+#: dialogs.py:86
+msgid ""
+"Appends any Extra CSS you have defined in your calibre defaults to every .CSS file.\n"
+"If you have no extra CSS defined or text already contained then it does nothing."
+msgstr ""
+"Pievieno katrai .CSS datnei visu papildu CSS, kas definēts calibre noklusējumos.\n"
+"Ja papildu CSS nav definēts vai teksts jau ir iekļauts, nekas netiek darīts."
+
+#: dialogs.py:87
+msgid "Convert html to use smart quotes and emdash characters"
+msgstr ""
+"Pārveidot html, lai izmantotu tipogrāfiskās pēdiņas un garās domuzīmes"
+
+#: dialogs.py:87
+msgid "Smarten punctuation"
+msgstr "Uzlabot pieturzīmes"
+
+#: dialogs.py:88
+msgid "Remove any .js files and inline javascript blocks"
+msgstr "Noņemt visas .js datnes un iekļautos javascript blokus"
+
+#: dialogs.py:88
+msgid "Remove inline javascript and files"
+msgstr "Noņemt iekļauto javascript un datnes"
+
+#: dialogs.py:103
+msgid "Modify ePub Options"
+msgstr "„Mainīt ePub” opcijas"
+
+#: dialogs.py:128
+msgid "Known Artifacts"
+msgstr "Zināmie artefakti"
+
+#: dialogs.py:129
+msgid "Manifest"
+msgstr "Manifests"
+
+#: dialogs.py:130
+msgid "Adobe"
+msgstr "Adobe"
+
+#: dialogs.py:131
+msgid "Table of Contents"
+msgstr "Satura rādītājs"
+
+#: dialogs.py:133
+msgid "HTML && Styles"
+msgstr "HTML un stili"
+
+#: dialogs.py:134
+msgid "Metadata Jackets"
+msgstr "Metadatu apvākojumi"
+
+#: dialogs.py:135
+msgid "Covers"
+msgstr "Vāki"
+
+#: dialogs.py:136
+msgid "Metadata"
+msgstr "Metadati"
+
+#: dialogs.py:142
+msgid "Clear all"
+msgstr "Notīrīt visu"
+
+#: dialogs.py:143
+msgid "Clear all selections"
+msgstr "Notīrīt visas atlases"
+
+#: dialogs.py:145
+msgid "Save"
+msgstr "Saglabāt"
+
+#: dialogs.py:146
+msgid ""
+"Save the current selected settings for future recall with the Restore button"
+msgstr ""
+"Saglabāt pašreizējos atlasītos iestatījumus, lai vēlāk tos atjaunotu ar pogu"
+" „Atjaunot”"
+
+#: dialogs.py:148
+msgid "Restore"
+msgstr "Atjaunot"
+
+#: dialogs.py:149
+msgid "Restore your settings set when the Save button was last clicked"
+msgstr ""
+"Atjaunot iestatījumus, kas saglabāti, pēdējo reizi noklikšķinot uz pogas "
+"„Saglabāt”"
+
+#: dialogs.py:179
+msgid "No options selected"
+msgstr "Nav atlasīta neviena opcija"
+
+#: dialogs.py:180
+msgid "You must select at least one option to continue"
+msgstr "Lai turpinātu, jāatlasa vismaz viena opcija"
+
+#: dialogs.py:206 dialogs.py:275
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: dialogs.py:206 dialogs.py:275
+msgid "Working"
+msgstr "Strādā"
+
+#: dialogs.py:207
+msgid "Queueing books for modifying ePubs"
+msgstr "Ievieto grāmatas rindā ePub mainīšanai"
+
+#: dialogs.py:223
+msgid "Queueing"
+msgstr "Ievieto rindā"
+
+#: dialogs.py:255
+msgid "Could not modify ePub for some books"
+msgstr "Dažām grāmatām neizdevās mainīt ePub"
+
+#: dialogs.py:256
+msgid ""
+"Could not modify %d of %d books, because no ePub source format was found."
+msgstr ""
+"Neizdevās mainīt %d no %d grāmatām, jo netika atrasts ePub avota formāts."
+
+#: dialogs.py:276
+msgid "Adding %d modified ePubs"
+msgstr "Pievieno mainītos ePub: %d"
+
+#: dialogs.py:297
+msgid "Adding"
+msgstr "Pievieno"
+
+#: dialogs.py:312
+msgid "ePub files updated"
+msgstr "ePub datnes atjauninātas"

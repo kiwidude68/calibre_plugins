@@ -4,12 +4,21 @@ __license__   = 'GPL v3'
 __copyright__ = '2011, Grant Drake'
 
 import os
+import posixpath
+from calibre.ebooks.oeb.base import OEB_DOCS
 from calibre.ebooks.oeb.transforms.jacket import render_jacket
 
 def add_replace_jacket(container, log, mi, output_profile, jacket_end_book):
     log('\tAdding or updating jacket')
-    remove_non_legacy_jacket(container, log)
     jacket_data = render_jacket(mi, output_profile)
+
+    existing_jacket = find_current_jacket(container)
+    if existing_jacket is not None:
+        log('\t Current jacket replaced: ', existing_jacket)
+        container.set(existing_jacket, jacket_data)
+        return True
+
+    remove_non_legacy_jacket(container, log)
 
     # Make sure the id and href for this jacket do not conflict with any
     # unrelated existing files.
@@ -28,17 +37,13 @@ def add_replace_jacket(container, log, mi, output_profile, jacket_end_book):
     # Now we need to add to the manifest
     container.add_to_manifest(id, href)
 
-    # Next add it to the spine. We want it at the start of the book, but
-    # after the Calibre titlepage and cover image.
-    # TODO: Might want to make this a bit more bulletproof by looking at the guide etc.
-
-    insert_pos = 1
+    # Match EPUB Polish: insert first, or after the cover if it is first.
+    insert_pos = 0
     spine_items = list(container.get_spine_items())
-    while insert_pos < len(spine_items):
-        spine_id = spine_items[insert_pos].get('id').lower()
-        if not is_cover_or_title_id(spine_id):
-            break
-        insert_pos += 1
+    if spine_items:
+        first_spine_name = container.href_to_name(spine_items[0].get('href'))
+        if first_spine_name == find_cover_page(container):
+            insert_pos = 1
 
     if jacket_end_book:
         insert_pos = -1
@@ -46,8 +51,55 @@ def add_replace_jacket(container, log, mi, output_profile, jacket_end_book):
     container.set(container.opf_name, container.opf)
     return True
 
-def is_cover_or_title_id(spine_id):
-    return spine_id.startswith('cvi') or spine_id.startswith('cover') or spine_id.startswith('titlepage') or spine_id.startswith('tp')
+def find_cover_page(container):
+    version = container.opf.get('version', '2.0')
+    if int(version.split('.')[0]) < 3:
+        return find_guide_cover_page(container)
+
+    manifest_items = container.opf_xpath(
+        '//opf:manifest/opf:item[@href and @properties]')
+    for item in manifest_items:
+        if 'calibre:title-page' in item.get('properties').split():
+            return container.href_to_name(item.get('href'))
+
+    for item in manifest_items:
+        if 'nav' not in item.get('properties').split():
+            continue
+        nav_name = container.href_to_name(item.get('href'))
+        nav = container.get_parsed_etree(nav_name)
+        cover_hrefs = nav.xpath(
+            '//x:nav[@epub:type="landmarks"]//x:a[@epub:type="cover"]/@href',
+            namespaces={
+                'x': 'http://www.w3.org/1999/xhtml',
+                'epub': 'http://www.idpf.org/2007/ops',
+            },
+        )
+        for href in cover_hrefs:
+            name = container.href_to_name(
+                href.partition('#')[0], base=posixpath.dirname(nav_name))
+            if container.mime_map.get(name, '').lower() in OEB_DOCS:
+                return name
+
+    return find_guide_cover_page(container)
+
+def find_guide_cover_page(container):
+    for reference in container.opf_xpath(
+            '//opf:guide/opf:reference[@href and @type]'):
+        if reference.get('type').lower() == 'cover':
+            name = container.href_to_name(reference.get('href'))
+            if container.mime_map.get(name, '').lower() in OEB_DOCS:
+                return name
+
+def find_current_jacket(container):
+    for item in container.get_spine_items():
+        if item.get('media-type') not in ('application/xhtml+xml', 'text/html'):
+            continue
+        href = item.get('href')
+        if href:
+            name = container.href_to_name(href)
+            if is_current_jacket(container.get_parsed_etree(name)):
+                return name
+    return None
 
 def remove_non_legacy_jacket(container, log):
     for name in list(container.name_path_map.keys()):
