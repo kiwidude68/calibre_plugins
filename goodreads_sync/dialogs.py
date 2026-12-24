@@ -2195,7 +2195,7 @@ class DoShelfSyncTableWidget(QTableWidget):
             val = item.data(Qt.DisplayRole)
             if val is None or val == 0:
                 return ''
-            return str(val // 2)
+            return format(val / 2, 'g')
         return item.text()
 
     def _copy_rows_to_clipboard(self, rows):
