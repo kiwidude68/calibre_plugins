@@ -20,18 +20,18 @@ try:
                           QIcon, QTableWidget, QPushButton, QCheckBox,
                           QAbstractItemView, QDialogButtonBox, QAction,
                           QGridLayout, pyqtSignal, QUrl, QListWidget, QListWidgetItem,
-                          QTextEdit, QSplitter, QWidget, QColor)
+                          QTextEdit, QSplitter, QWidget, QColor, QStyledItemDelegate)
 except ImportError:
     from PyQt5.Qt import (Qt, QVBoxLayout, QLabel, QLineEdit, QApplication,
                           QGroupBox, QHBoxLayout, QToolButton, QTableWidgetItem,
                           QIcon, QTableWidget, QPushButton, QCheckBox,
                           QAbstractItemView, QDialogButtonBox, QAction,
                           QGridLayout, pyqtSignal, QUrl, QListWidget, QListWidgetItem,
-                          QTextEdit, QSplitter, QWidget, QColor)
+                          QTextEdit, QSplitter, QWidget, QColor, QStyledItemDelegate)
 
 from calibre.ebooks.metadata import MetaInformation
 from calibre.gui2 import error_dialog, question_dialog, gprefs, open_url
-from calibre.gui2.library.delegates import RatingDelegate, TextDelegate
+from calibre.gui2.library.delegates import RatingDelegate
 from calibre.utils.date import qt_to_dt, UNDEFINED_DATE
 from calibre.devices.usbms.driver import debug_print
 
@@ -69,16 +69,13 @@ def get_urls_from_event(event):
         return [u for u in urls if u.startswith(SHOW_BOOK_URL_PREFIX) or u.startswith(SHOW_BOOK_URL_PREFIX2)]
 
 
-class TextWithLengthDelegate(TextDelegate):
-    '''
-    Override the calibre TextDelegate to set a maximum length.
-    '''
+class TextWithLengthDelegate(QStyledItemDelegate):
     def __init__(self, parent, text_length=None):
         super(TextWithLengthDelegate, self).__init__(parent)
         self.text_length = text_length
 
     def createEditor(self, parent, option, index):
-        editor = super(TextWithLengthDelegate, self).createEditor(parent, option, index)
+        editor = QLineEdit(parent)
         if self.text_length:
             editor.setMaxLength(self.text_length)
         return editor
@@ -773,9 +770,8 @@ class UpdateReadingProgressDialog(SizePersistedDialog):
                 goodreads_id = calibre_book['goodreads_id']
                 progress = int(calibre_book['calibre_reading_progress']) if calibre_book['calibre_reading_progress'] else None
                 progress = progress if progress >=0 else None
-                review_text = None
-                calibre_book['status_comment_text'] if len(calibre_book.get('status_comment_text','')) > 0 else None 
-                self.grhttp.update_status(client, goodreads_id, progress, self.progress_is_percent, review_text)
+                comment = calibre_book.get('status_comment_text') or None
+                self.grhttp.update_status(client, goodreads_id, progress, self.progress_is_percent, comment)
                 if (upload_progress and progress):
                     calibre_book['goodreads_reading_progress'] = progress
 
