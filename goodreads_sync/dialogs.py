@@ -753,7 +753,14 @@ class UpdateReadingProgressDialog(SizePersistedDialog):
     def action_button_clicked(self):
         self.save_preferences()
         self.action_button.setEnabled(False)
+        try:
+            self._update_progress()
+        finally:
+            self.plugin_action.progressbar_hide()
+            self.action_button.setEnabled(True)
+        self.accept()
 
+    def _update_progress(self):
         # Grab latest values for rating and date read columns
         self.summary_table.update_books(self.calibre_books)
 
@@ -771,7 +778,8 @@ class UpdateReadingProgressDialog(SizePersistedDialog):
             self.plugin_action.progressbar_increment()
             if calibre_book['status'] == ActionStatus.VALID:
                 goodreads_id = calibre_book['goodreads_id']
-                progress = int(calibre_book['calibre_reading_progress']) if calibre_book['calibre_reading_progress'] else None
+                progress = calibre_book.get('calibre_reading_progress')
+                progress = int(progress) if progress is not None else -1
                 progress = progress if progress >=0 else None
                 review_text = None
                 calibre_book['status_comment_text'] if len(calibre_book.get('status_comment_text','')) > 0 else None 
@@ -811,9 +819,6 @@ class UpdateReadingProgressDialog(SizePersistedDialog):
         if len(read_books) > 0:
             self._apply_add_actions_for_books(read_books, READ_SHELF, upload_progress, upload_rating, upload_date_read, upload_review_text)
 
-        self.accept()
-        self.plugin_action.progressbar_hide()
-    
     def _apply_add_actions_for_books(self, added_books, shelf_name, upload_progress, upload_rating=None, upload_date_read=None, upload_review_text=None):
         add_actions = []
         # Include some actions for setting our rating/date read/review text if appropriate
