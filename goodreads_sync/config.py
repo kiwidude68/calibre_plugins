@@ -389,14 +389,14 @@ class AddShelfDialog(QDialog):
         self.name_ledit = QLineEdit('', self)
         content_layout.addWidget(self.name_ledit, 0, 1, 1, 2)
 
-        for key, row, col, tooltip in [('Exclusive', 1, 0, _('A book can only be on one of your exclusive shelves')),
-                                       ('Sortable',  1, 1, _('Allowing customizing the order of books on this shelf')),
-                                       ('Featured',  1, 2, _('One shelf only can be featured at the top of your profile'))]:
-            checkbox = QCheckBox(key, self)
+        options = [('exclusive', _('Exclusive'), _('A book can only be on one of your exclusive shelves')),
+                   ('sortable', _('Sortable'), _('Allowing customizing the order of books on this shelf')),
+                   ('featured', _('Featured'), _('One shelf only can be featured at the top of your profile'))]
+        for col, (key, label, tooltip) in enumerate(options):
+            checkbox = QCheckBox(label, self)
             checkbox.setToolTip(tooltip)
-            setattr(self, '_option_'+key.lower(), checkbox)
-            content_layout.addWidget(checkbox, row, col, 1, 1)
-
+            setattr(self, '_option_'+key, checkbox)
+            content_layout.addWidget(checkbox, 1, col, 1, 1)
         layout.addSpacing(20)
 
         button_box = QDialogButtonBox(QDialogButtonBox.Ok | QDialogButtonBox.Cancel)

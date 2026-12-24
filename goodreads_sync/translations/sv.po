@@ -449,12 +449,24 @@ msgid "Shelf name:"
 msgstr "Hyllnamn:"
 
 #: config.py:392
+msgid "Exclusive"
+msgstr "Exklusiv"
+
+#: config.py:392
 msgid "A book can only be on one of your exclusive shelves"
 msgstr "En bok kan bara finnas på en av dina exklusiva hyllor"
 
 #: config.py:393
+msgid "Sortable"
+msgstr "Sorterbar"
+
+#: config.py:393
 msgid "Allowing customizing the order of books on this shelf"
 msgstr "Tillåt anpassning av böckernas ordning på den här hyllan"
+
+#: config.py:394
+msgid "Featured"
+msgstr "Utvald"
 
 #: config.py:394
 msgid "One shelf only can be featured at the top of your profile"
