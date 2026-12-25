@@ -424,7 +424,7 @@ class ImportPage(WizardPage):
                 pos = self.preview_table.columns.index(col) + 1
                 headers.insert(pos, col+'_index')
                 
-            with open(fname, 'w') as f:
+            with open(fname, 'w', newline='') as f:
                 csv_writer = csv.writer(f, quoting=csv.QUOTE_MINIMAL)
                 #FIXME: This is inexplicably working in py2 even though fields are in unicode
                 csv_writer.writerow(headers)

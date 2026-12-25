@@ -1,5 +1,9 @@
 # Import List Change Log
 
+## [1.9.11] - 2026-12-25
+### Fixed
+- Exported CSV file had an empty line after every row on Windows
+
 ## [1.9.10] - 2026-09-26
 ### Added
 - Czech translation
