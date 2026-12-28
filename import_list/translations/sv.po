@@ -97,7 +97,7 @@ msgstr "Kopiera till urklipp"
 
 #: ..\common\common_widgets.py:105
 msgid "Undefined"
-msgstr "Odefinerad"
+msgstr "Odefinierad"
 
 #: ..\common\common_widgets.py:160
 msgid "Restart required"
@@ -198,9 +198,7 @@ msgstr "Du måste välja ett bibliotek"
 
 #: config.py:930
 msgid "Edit the keyboard shortcuts associated with this plugin"
-msgstr ""
-"Redigera tangentbordets kortkommandon som hör samman med detta "
-"tilläggsprogram"
+msgstr "Redigera kortkommandona för denna insticksmodul"
 
 #: config.py:934
 msgid "Reset &confirmation dialogs"
@@ -217,7 +215,7 @@ msgstr "&Visa biblioteksinställningar"
 
 #: config.py:940
 msgid "View data stored in the library database for this plugin"
-msgstr "Visa data lagrat i biblioteksdatabasen för detta tilläggsprogram"
+msgstr "Visa data som lagrats i biblioteksdatabasen för denna insticksmodul"
 
 #: config.py:944
 msgid "&Help"
@@ -549,7 +547,7 @@ msgstr "Misslyckades"
 
 #: page_resolve.py:56
 msgid "Update metadata fields"
-msgstr "Uppdatera metadata-fält"
+msgstr "Uppdatera metadatafält"
 
 #: page_resolve.py:70
 msgid "Select all"
@@ -561,13 +559,16 @@ msgstr "Rensa alla"
 
 #: page_resolve.py:78
 msgid "Replace existing values in tags-like fields"
-msgstr ""
+msgstr "Ersätt befintliga värden i taggliknande fält"
 
 #: page_resolve.py:79
 msgid ""
 "When checked, selected tags/custom fields are replaced with imported values."
 " Otherwise, imported values are added to existing values."
 msgstr ""
+"När detta är markerat ersätts befintliga värden i valda taggfält och "
+"anpassade fält med de importerade värdena. Annars läggs de importerade "
+"värdena till de befintliga värdena."
 
 #: page_resolve.py:137 tab_common.py:360
 msgid "No fields selected"
@@ -631,7 +632,7 @@ msgstr "&Sök!"
 
 #: page_resolve.py:337
 msgid "Select this book as the match for this list title"
-msgstr "Välj den här boken som träff för listans titel"
+msgstr "Välj den här boken som träff för den här titeln i listan"
 
 #: page_resolve.py:341
 msgid "Append this book as a new item on the list"
@@ -655,11 +656,13 @@ msgstr "&Återställ metadata"
 
 #: page_resolve.py:462
 msgid "S&wap Author Names"
-msgstr "B&yt plats på författarnamn"
+msgstr "B&yt plats på för- och efternamn"
 
 #: page_resolve.py:463
 msgid "Swap selected author names between FN LN and LN,FN"
-msgstr "Växla de valda författarnamnen mellan FN EN och EN,FN"
+msgstr ""
+"Växla de valda författarnamnen mellan ”Förnamn Efternamn” och ”Efternamn, "
+"Förnamn”"
 
 #: page_resolve.py:467
 msgid "&Search for title/author"
@@ -885,7 +888,7 @@ msgstr "&Annan:"
 
 #: tab_csv.py:162
 msgid "Processing:"
-msgstr "Bearbetar:"
+msgstr "Bearbetning:"
 
 #: tab_csv.py:166
 msgid "S&kip first row"
@@ -1104,7 +1107,7 @@ msgstr "Ange webbsidans kodning om den inte är UTF-8"
 
 #: tab_webpage.py:214
 msgid "Load javascript"
-msgstr "Ladda javascript"
+msgstr "Ladda JavaScript"
 
 #: tab_webpage.py:215
 msgid ""
@@ -1219,7 +1222,7 @@ msgstr "Ingen HTML-källa är tillgänglig att matcha mot"
 #: tab_webpage.py:641 tab_webpage.py:787 tab_webpage.py:789 tab_webpage.py:791
 #: tab_webpage.py:793
 msgid "Invalid xpath"
-msgstr "Ogiltig xpath"
+msgstr "Ogiltigt XPath-uttryck"
 
 #: tab_webpage.py:642
 msgid "Your xpath expression is invalid"

@@ -23,7 +23,7 @@ msgstr ""
 
 #: ..\common\common_dialogs.py:84 config.py:929
 msgid "Keyboard shortcuts"
-msgstr "キーボードショートカット"
+msgstr "キーボード ショートカット"
 
 #: ..\common\common_dialogs.py:112
 msgid "Restart calibre now"
@@ -35,7 +35,7 @@ msgstr "環境設定:"
 
 #: ..\common\common_dialogs.py:160
 msgid "Clear"
-msgstr "クリア"
+msgstr "消去"
 
 #: ..\common\common_dialogs.py:162
 msgid "Clear all settings for this plugin"
@@ -93,7 +93,7 @@ msgstr "未定義"
 
 #: ..\common\common_widgets.py:160
 msgid "Restart required"
-msgstr "再起動が必要です。"
+msgstr "再起動が必要です"
 
 #: ..\common\common_widgets.py:161
 msgid ""
@@ -118,7 +118,7 @@ msgstr "比較対象とするライブラリの場所を選択"
 
 #: cmdline.py:133
 msgid "No existing library found"
-msgstr "既存のライブラリが見つかりません"
+msgstr "ライブラリが見つかりませんでした。"
 
 #: cmdline.py:134
 msgid "There is no existing calibre library at {0}"
@@ -146,7 +146,7 @@ msgstr "ライブラリを選択"
 
 #: cmdline.py:208
 msgid "Choose library"
-msgstr "ライブラリを選択"
+msgstr "ライブラリの選択"
 
 #: cmdline.py:211
 msgid "Options"
@@ -214,7 +214,7 @@ msgstr "完了"
 
 #: config.py:955
 msgid "Confirmation dialogs have all been reset"
-msgstr "全ての確認ダイアログはリセットしました"
+msgstr "確認ダイアログはすべてリセットされました"
 
 #: encodings.py:98
 msgid "Add or Remove"
@@ -538,13 +538,14 @@ msgstr "すべてクリア"
 
 #: page_resolve.py:78
 msgid "Replace existing values in tags-like fields"
-msgstr ""
+msgstr "タグ形式のフィールド内の既存の値を置き換える"
 
 #: page_resolve.py:79
 msgid ""
 "When checked, selected tags/custom fields are replaced with imported values."
 " Otherwise, imported values are added to existing values."
 msgstr ""
+"これがオンになった場合、選択されたタグやカスタムフィールドがインポートされた値に置き換えられます。オフの場合は、インポートされた値が既存の値に追加されます。"
 
 #: page_resolve.py:137 tab_common.py:360
 msgid "No fields selected"
@@ -733,7 +734,7 @@ msgstr "定義済みの名前付きパターンを選択"
 
 #: tab_clipboard.py:97 tab_csv.py:212 tab_webpage.py:306
 msgid "&Clear"
-msgstr "クリア(&C)"
+msgstr "消去(&C)"
 
 #: tab_clipboard.py:98 tab_csv.py:213 tab_webpage.py:307
 msgid "Clear all settings back to the defaults on this tab"
@@ -769,7 +770,7 @@ msgstr "ページの解析に失敗しました:\n"
 
 #: tab_clipboard.py:175
 msgid "Invalid regular expression"
-msgstr "無効な正規表現"
+msgstr "無効な正規表現です"
 
 #: tab_common.py:140
 msgid "Title"
@@ -837,7 +838,7 @@ msgstr "ファイルからインポート(&I):"
 
 #: tab_csv.py:120
 msgid "Choose the file to import"
-msgstr "インポートするファイルを選択します"
+msgstr "インポートするファイルを選択"
 
 #: tab_csv.py:127
 msgid "&Contents:"
@@ -963,11 +964,11 @@ msgstr "削除"
 
 #: tab_settings.py:112
 msgid "Rename"
-msgstr "名前を変更"
+msgstr "名前の変更"
 
 #: tab_settings.py:114
 msgid "Export"
-msgstr "エスクポート"
+msgstr "エクスポート"
 
 #: tab_settings.py:116
 msgid "Import."
@@ -1144,7 +1145,7 @@ msgstr "次のテスト結果"
 
 #: tab_webpage.py:358
 msgid "No matches"
-msgstr "一致なし"
+msgstr "該当なし"
 
 #: tab_webpage.py:358
 msgid "No matches for:"
