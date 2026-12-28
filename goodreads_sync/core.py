@@ -404,11 +404,11 @@ class HttpHelper(object):
     def update_status(self, oauth_client, book_id, reading_progress=None, progress_is_percent=True, comment=None):
         # Return True if status was updated, False if not.
         debug_print('HttpHelper::update_status: reading_progress=%s, comment=%s' % (reading_progress, comment))
-        if not reading_progress and not comment:
+        if reading_progress is None and not comment:
             return True
         url = '%s/user_status.xml' % (cfg.URL_HTTPS)
         body_info = { 'user_status[book_id]': book_id }
-        if reading_progress:
+        if reading_progress is not None:
             if progress_is_percent:
                 body_info['user_status[percent]'] = reading_progress
             else:
@@ -1034,7 +1034,7 @@ class CalibreSearcher(object):
         book['calibre_reading_progress'] = -1
         if reading_progress_column:
             reading_progress = mi.get(reading_progress_column)
-            if reading_progress:
+            if reading_progress is not None:
                 book['calibre_reading_progress'] = reading_progress
 
     def get_fuzzy_search_map_cache(self):
