@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-12-19 14:17+1000\n"
+"POT-Creation-Date: 2026-12-24 06:48+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -408,11 +408,23 @@ msgid "Shelf name:"
 msgstr ""
 
 #: config.py:392
+msgid "Exclusive"
+msgstr ""
+
+#: config.py:392
 msgid "A book can only be on one of your exclusive shelves"
 msgstr ""
 
 #: config.py:393
+msgid "Sortable"
+msgstr ""
+
+#: config.py:393
 msgid "Allowing customizing the order of books on this shelf"
+msgstr ""
+
+#: config.py:394
+msgid "Featured"
 msgstr ""
 
 #: config.py:394
