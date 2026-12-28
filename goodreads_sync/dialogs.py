@@ -437,6 +437,7 @@ class UpdateReadingProgressTableWidget(QTableWidget):
         QTableWidget.__init__(self, parent)
         self.pin_view = None
         self.reading_progress_column = reading_progress_column
+        self.progress_is_percent = parent.progress_is_percent
         self.rating_column = rating_column
         self.allow_half_star_rating = False
         self.date_read_column = date_read_column
@@ -514,7 +515,7 @@ class UpdateReadingProgressTableWidget(QTableWidget):
         progress = calibre_book['calibre_reading_progress'] if calibre_book['calibre_reading_progress'] >= 0 else -1
         self.setItem(row, 4, NumericTableWidgetItem(progress, is_read_only=False))
         self.setItem(row, 5, QTableWidgetItem(''))
-        if progress >= 100:
+        if self.progress_is_percent and progress >= 100:
             self.setItem(row, 6, RatingTableWidgetItem(calibre_book['calibre_rating'], is_read_only=False))
             self.setItem(row, 7, DateTableWidgetItem(calibre_book['calibre_date_read'],
                                                      is_read_only=False, default_to_today=True))
@@ -779,11 +780,13 @@ class UpdateReadingProgressDialog(SizePersistedDialog):
                 if (upload_progress and progress):
                     calibre_book['goodreads_reading_progress'] = progress
 
-                    if self.put_reading_on_currently_reading_shelf_checked and progress < 100:
+                    # A page number alone cannot tell us whether the book is finished.
+                    finished = self.progress_is_percent and progress >= 100
+                    if self.put_reading_on_currently_reading_shelf_checked and not finished:
                         currently_reading_books.append(calibre_book)
                         review_id = self.grhttp.add_remove_book_to_shelf(client, CURRENTLY_READING_SHELF, goodreads_id, 'add')
 
-                    if self.put_finished_on_read_shelf_checked and progress >= 100:
+                    if self.put_finished_on_read_shelf_checked and finished:
                         read_books.append(calibre_book)
                         review_id = self.grhttp.add_remove_book_to_shelf(client, READ_SHELF, goodreads_id, 'add')
                         # If adding books and rating/date read columns update the Goodreads review
