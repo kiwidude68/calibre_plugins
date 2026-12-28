@@ -4,13 +4,14 @@
 # 
 # Translators:
 # ciepina <ciepina@balticom.lv>, 2023
+# Rihards Priedītis <rprieditis@gmail.com>, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2024-03-24 17:59+1000\n"
 "PO-Revision-Date: 2022-09-07 15:49+0000\n"
-"Last-Translator: ciepina <ciepina@balticom.lv>, 2023\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2026\n"
 "Language-Team: Latvian (https://app.transifex.com/calibre/teams/19337/lv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,11 +22,11 @@ msgstr ""
 
 #: ..\common\common_dialogs.py:84
 msgid "Keyboard shortcuts"
-msgstr "Īsinājumtaustiņi"
+msgstr "Tastatūras saīsnes"
 
 #: ..\common\common_dialogs.py:112
 msgid "Restart calibre now"
-msgstr "Restartējiet Calibre"
+msgstr "Pārstartēt calibre tūlīt"
 
 #: ..\common\common_dialogs.py:128
 msgid "Preferences for:"
@@ -43,20 +44,19 @@ msgstr "Notīrīt visus šī spraudņa iestatījumus"
 msgid ""
 "Are you sure you want to change your settings in this library for this "
 "plugin?"
-msgstr ""
-"Vai tiešām vēlaties mainīt iestatījumus šajā bibliotēkā šim spraudnim?"
+msgstr "Vai tiešām vēlaties mainīt šī spraudņa iestatījumus šajā bibliotēkā?"
 
 #: ..\common\common_dialogs.py:190 ..\common\common_dialogs.py:210
 msgid ""
 "Any settings in other libraries or stored in a JSON file in your calibre "
 "plugins folder will not be touched."
 msgstr ""
-"Netiek aizskarti nekādi iestatījumi citās bibliotēkās vai JSON failā jūsu "
-"calibre spraudņu mapē."
+"Iestatījumi citās bibliotēkās vai JSON datnē jūsu calibre spraudņu mapē "
+"netiks skarti."
 
 #: ..\common\common_dialogs.py:192 ..\common\common_dialogs.py:212
 msgid "You must restart calibre afterwards."
-msgstr "Pēc tam jums ir jārestartē calibre."
+msgstr "Pēc tam calibre ir jāpārstartē."
 
 #: ..\common\common_dialogs.py:200
 msgid "Settings changed"
@@ -68,13 +68,13 @@ msgstr "Šī spraudņa iestatījumi šajā bibliotēkā ir mainīti."
 
 #: ..\common\common_dialogs.py:202 ..\common\common_dialogs.py:223
 msgid "Please restart calibre now."
-msgstr "Lūdzu, restartējiet calibre."
+msgstr "Lūdzu, pārstartējiet calibre tūlīt."
 
 #: ..\common\common_dialogs.py:209
 msgid ""
 "Are you sure you want to clear your settings in this library for this "
 "plugin?"
-msgstr "Vai tiešām vēlaties notīrīt iestatījumus šim spraudnim bibliotēkā?"
+msgstr "Vai tiešām vēlaties notīrīt šī spraudņa iestatījumus šajā bibliotēkā?"
 
 #: ..\common\common_dialogs.py:221
 msgid "Settings deleted"
@@ -82,7 +82,7 @@ msgstr "Iestatījumi izdzēsti"
 
 #: ..\common\common_dialogs.py:222
 msgid "All settings for this plugin in this library have been cleared."
-msgstr "Visi šī spraudņa iestatījumi bibliotēkā ir notīrīti."
+msgstr "Visi šī spraudņa iestatījumi šajā bibliotēkā ir notīrīti."
 
 #: ..\common\common_dialogs.py:297
 msgid "Copy to clipboard"
@@ -94,14 +94,14 @@ msgstr "Nenoteikts"
 
 #: ..\common\common_widgets.py:160
 msgid "Restart required"
-msgstr "Nepieciešams restarts"
+msgstr "Nepieciešama pārstartēšana"
 
 #: ..\common\common_widgets.py:161
 msgid ""
 "Title image not found - you must restart Calibre before using this plugin!"
 msgstr ""
-"Vāka attēls nav atrasts - pirms šī spraudņa izmantošanas ir jārestartē "
-"Calibre!"
+"Virsraksta attēls nav atrasts — pirms šī spraudņa izmantošanas calibre "
+"jāpārstartē!"
 
 #: ..\common\common_widgets.py:234
 msgid "Create new column"
@@ -113,21 +113,23 @@ msgstr "Goodreads žanrs"
 
 #: config.py:154
 msgid "Maps to Calibre Tag"
-msgstr "Atbilst Calibre birkai"
+msgstr "Atbilst calibre birkai"
 
 #: config.py:223
 msgid "Goodreads genre to calibre tag mappings"
-msgstr "Goodreads žanrs atbilst calibre birkai"
+msgstr "Goodreads žanru atbilstība calibre birkām"
 
 #: config.py:228
 msgid "Filter and map genres to calibre tags"
-msgstr ""
+msgstr "Filtrēt un kartēt žanrus uz calibre birkām"
 
 #: config.py:229
 msgid ""
 "When checked, only specific calibre tags will be used as per below.\n"
 "When unchecked, all Goodreads genres will be added as tags."
 msgstr ""
+"Ja atzīmēts, tiks izmantotas tikai tālāk norādītās calibre birkas.\n"
+"Ja nav atzīmēts, visi Goodreads žanri tiks pievienoti kā birkas."
 
 #: config.py:242
 msgid "Add genre mapping"
@@ -143,7 +145,7 @@ msgstr "Pārdēvēt Goodreads žanru"
 
 #: config.py:263
 msgid "Reset to plugin default mappings"
-msgstr "Atiestatīt uz spraudņa noklusējumu"
+msgstr "Atiestatīt uz spraudņa noklusējuma atbilstībām"
 
 #: config.py:269
 msgid "Other options"
@@ -151,7 +153,7 @@ msgstr "Citas opcijas"
 
 #: config.py:274
 msgid "Scan multiple editions for title/author searches (slower)"
-msgstr "Skenēt vairākus izdevumus, lai meklētu nosaukumu/autoru (lēnāk)"
+msgstr "Skenēt vairākus izdevumus, meklējot pēc nosaukuma/autora (lēnāk)"
 
 #: config.py:275
 msgid ""
@@ -159,13 +161,14 @@ msgid ""
 "Goodreads editions (if available) to exclude audiobook editions.\n"
 "When unchecked you will get a faster search but the edition is indeterminate."
 msgstr ""
-"Kad tas būs pārbaudīts, tiks veikta papildu meklēšana, lai skenētu visaugstāk novērtēto\n"
-"Goodreads izdevumi (ja tādi ir pieejami), lai izslēgtu audio grāmatu izdevumus.\n"
-"Ja esat noņēmis atzīmi, saņemsiet ātrāku meklēšanu, bet izdevums būs nenoteikts."
+"Ja atzīmēts, tiks veikta papildu meklēšana, lai skenētu augstāk vērtētos\n"
+"Goodreads izdevumus (ja pieejami) un izslēgtu audiogrāmatu izdevumus.\n"
+"Ja nav atzīmēts, meklēšana būs ātrāka, bet izdevums — nenoteikts."
 
 #: config.py:281
 msgid "Get all contributing authors (e.g. illustrators, series editors etc)"
-msgstr "Iegūt visus autorus (piemēram, ilustratorus, sērijas redaktorus utt.)"
+msgstr ""
+"Iegūt visus līdzautorus (piemēram, ilustratorus, sērijas redaktorus u. c.)"
 
 #: config.py:282
 msgid ""
@@ -187,41 +190,45 @@ msgid ""
 "instead of an ISBN, the ASIN is retrieved. This is useful for books that\n"
 "already have the specific Goodreads identifier of a Kindle editon."
 msgstr ""
-"Ja opcija ir atzīmēta, gadījumos, kad Goodreads ir norādīts ASIN\n"
-"ISBN vietā tiek iegūts ASIN. Tas ir noderīgi grāmatām, kad\n"
-"tiem jau ir noteiktais Kindle izdevuma Goodreads identifikators."
+"Ja šī opcija ir atzīmēta, gadījumos, kad Goodreads ISBN vietā ir norādīts ASIN,\n"
+"tiek iegūts ASIN. Tas noder grāmatām, kurām\n"
+"jau ir konkrētā Kindle izdevuma Goodreads identifikators."
 
 #: config.py:294
 msgid "Use first published date"
-msgstr "Izmantot pirmo publicēšanas datumu"
+msgstr "Izmantot pirmās publicēšanas datumu"
 
 #: config.py:295
 msgid ""
 "If checked, the first published date for this book is used rather than\n"
 "that of the actual book edition."
 msgstr ""
-"Ja atzīmēta, tiek izmantots šīs grāmatas pirmais publicēšanas datums, nevis\n"
-"faktiskais grāmatas izdevums."
+"Ja atzīmēts, tiek izmantots šīs grāmatas pirmās publicēšanas datums, nevis\n"
+"konkrētā grāmatas izdevuma datums."
 
 #: config.py:300
 msgid "Get precise rating into 'grrating' identifier"
-msgstr ""
+msgstr "Iegūt precīzu vērtējumu identifikatorā „grrating”"
 
 #: config.py:301
 msgid ""
 "If checked, pulls precise rating (e.g. 3.78) into an identifier\n"
 "you can display as a custom column."
 msgstr ""
+"Ja atzīmēts, precīzs vērtējums (piemēram, 3.78) tiek ierakstīts identifikatorā,\n"
+"ko var rādīt pielāgotā kolonnā."
 
 #: config.py:306
 msgid "Get #votes for rating into 'grvotes' identifier"
-msgstr ""
+msgstr "Iegūt vērtējuma balsu skaitu identifikatorā „grvotes”"
 
 #: config.py:307
 msgid ""
 "If checked, pulls number of votes producing this rating into an identifier\n"
 "you can display as a custom column."
 msgstr ""
+"Ja atzīmēts, balsu skaits, no kurām veidojas šis vērtējums, tiek ierakstīts identifikatorā,\n"
+"ko var rādīt pielāgotā kolonnā."
 
 #: config.py:328 config.py:359
 msgid "Add new mapping"
@@ -229,28 +236,29 @@ msgstr "Pievienot jaunu atbilstību"
 
 #: config.py:329 config.py:360
 msgid "Enter a Goodreads genre name to create a mapping for:"
-msgstr "Ievadīt atbilstošu Goodreads žanra nosaukumu:"
+msgstr "Ievadiet Goodreads žanra nosaukumu, kam izveidot atbilstību:"
 
 #: config.py:340
 msgid "Add Failed"
-msgstr "Pievienot neizdevās"
+msgstr "Pievienošana neizdevās"
 
 #: config.py:340 config.py:372
 msgid "A genre with the same name already exists"
-msgstr "Žanrs jau pastāv"
+msgstr "Žanrs ar tādu pašu nosaukumu jau pastāv"
 
 #: config.py:348 config.py:379
 msgid "Are you sure?"
-msgstr "Esi pārliecināts?"
+msgstr "Vai tiešām?"
 
 #: config.py:349
 msgid "Are you sure you want to delete the selected genre mappings?"
-msgstr "Vēlaties dzēst atlasīto žanru atbilstību?"
+msgstr "Vai tiešām vēlaties dzēst atlasītās žanru atbilstības?"
 
 #: config.py:372
 msgid "Rename Failed"
-msgstr "Pārdēvēt neizdevās"
+msgstr "Pārdēvēšana neizdevās"
 
 #: config.py:380
 msgid "Are you sure you want to reset to the plugin default genre mappings?"
-msgstr "Vēlaties atiestatīt atbilstības pēc noklusējuma?"
+msgstr ""
+"Vai tiešām vēlaties atiestatīt uz spraudņa noklusējuma žanru atbilstībām?"

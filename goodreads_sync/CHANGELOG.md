@@ -1,5 +1,13 @@
 # Goodreads Sync Change Log
 
+## [1.17.8] - 2026-12-28
+### Fixed
+- Make the shelf options translatable (NickWick13)
+- Preserve half stars when copying/exporting shelf ratings (NickWick13)
+- Handle zeror eading progress without a TypeError (NickWick13)
+- Fix editing and sending reading progress comments (NickWick13)
+- Distinguish page numbers from completion percentages (NickWick13)
+
 ## [1.17.7] - 2026-12-19
 ### Added
 - Show the Goodreads average rating, ratings count, and written review count in the Link to Goodreads match list.

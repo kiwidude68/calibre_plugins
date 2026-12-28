@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-12-24 06:48+0200\n"
+"POT-Creation-Date: 2026-12-28 13:35+1000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -95,11 +95,11 @@ msgstr ""
 msgid "Goodreads"
 msgstr ""
 
-#: action.py:94 dialogs.py:1634
+#: action.py:94 dialogs.py:1638
 msgid "Add to shelf"
 msgstr ""
 
-#: action.py:96 dialogs.py:1634
+#: action.py:96 dialogs.py:1638
 msgid "Remove from shelf"
 msgstr ""
 
@@ -135,7 +135,7 @@ msgstr ""
 msgid "Open a web browser page showing the linked Goodreads book"
 msgstr ""
 
-#: action.py:117 dialogs.py:255
+#: action.py:117 dialogs.py:252
 msgid "Switch Goodreads Edition"
 msgstr ""
 
@@ -231,7 +231,7 @@ msgstr ""
 msgid "Reduce your selection to at most 50 rows."
 msgstr ""
 
-#: action.py:570 config.py:572 config.py:1228 dialogs.py:1818 dialogs.py:2667
+#: action.py:570 config.py:572 config.py:1228 dialogs.py:1822 dialogs.py:2671
 msgid "Are you sure?"
 msgstr ""
 
@@ -319,7 +319,7 @@ msgid ""
 "to synchronise with your Goodreads review for a book"
 msgstr ""
 
-#: config.py:149 dialogs.py:447 dialogs.py:1452 dialogs.py:1987
+#: config.py:149 dialogs.py:445 dialogs.py:1456 dialogs.py:1991
 msgid "Date Read"
 msgstr ""
 
@@ -731,8 +731,8 @@ msgstr ""
 msgid "There is already a shelf named:"
 msgstr ""
 
-#: core.py:51 core.py:513 core.py:515 dialogs.py:310 dialogs.py:312
-#: dialogs.py:1180 dialogs.py:1182
+#: core.py:51 core.py:513 core.py:515 dialogs.py:307 dialogs.py:309
+#: dialogs.py:1184 dialogs.py:1186
 msgid "Unknown"
 msgstr ""
 
@@ -760,556 +760,556 @@ msgstr ""
 msgid "Syncing from shelf: {0}"
 msgstr ""
 
-#: dialogs.py:133 dialogs.py:971
+#: dialogs.py:130 dialogs.py:975
 msgid "View &book on Goodreads.com"
 msgstr ""
 
-#: dialogs.py:140 dialogs.py:978
+#: dialogs.py:137 dialogs.py:982
 msgid "Paste Goodreads.com url"
 msgstr ""
 
-#: dialogs.py:141 dialogs.py:979
+#: dialogs.py:138 dialogs.py:983
 msgid "Ctrl+V"
 msgstr ""
 
-#: dialogs.py:149
+#: dialogs.py:146
 msgid "Cover"
 msgstr ""
 
-#: dialogs.py:149
+#: dialogs.py:146
 msgid "Edition"
 msgstr ""
 
-#: dialogs.py:149 dialogs.py:447 dialogs.py:987 dialogs.py:1248
-#: dialogs.py:1452
+#: dialogs.py:146 dialogs.py:445 dialogs.py:991 dialogs.py:1252
+#: dialogs.py:1456
 msgid "Title"
 msgstr ""
 
-#: dialogs.py:149 dialogs.py:987
+#: dialogs.py:146 dialogs.py:991
 msgid "In Library"
 msgstr ""
 
-#: dialogs.py:189 dialogs.py:1029
+#: dialogs.py:186 dialogs.py:1033
 msgid "Yes"
 msgstr ""
 
-#: dialogs.py:258
+#: dialogs.py:255
 msgid "Goodreads.com Editions"
 msgstr ""
 
-#: dialogs.py:262 dialogs.py:1128
+#: dialogs.py:259 dialogs.py:1132
 msgid "Calibre book:"
 msgstr ""
 
-#: dialogs.py:266 dialogs.py:1132 dialogs.py:1322
+#: dialogs.py:263 dialogs.py:1136 dialogs.py:1326
 msgid "Title:"
 msgstr ""
 
-#: dialogs.py:268 dialogs.py:1134 dialogs.py:1324
+#: dialogs.py:265 dialogs.py:1138 dialogs.py:1328
 msgid "Author:"
 msgstr ""
 
-#: dialogs.py:270 dialogs.py:1136 dialogs.py:1326
+#: dialogs.py:267 dialogs.py:1140 dialogs.py:1330
 msgid "Series:"
 msgstr ""
 
-#: dialogs.py:272 dialogs.py:1138 dialogs.py:1328
+#: dialogs.py:269 dialogs.py:1142 dialogs.py:1332
 msgid "ISBN:"
 msgstr ""
 
-#: dialogs.py:276
+#: dialogs.py:273
 msgid "Select the Goodreads edition to link to this calibre book:"
 msgstr ""
 
-#: dialogs.py:283 dialogs.py:1149
+#: dialogs.py:280 dialogs.py:1153
 msgid "You can drag/drop a Goodreads website link to add it to the results."
 msgstr ""
 
-#: dialogs.py:292 dialogs.py:1161
+#: dialogs.py:289 dialogs.py:1165
 msgid "Search Goodreads.com"
 msgstr ""
 
-#: dialogs.py:295 dialogs.py:1164 dialogs.py:1386
+#: dialogs.py:292 dialogs.py:1168 dialogs.py:1390
 msgid "Skip"
 msgstr ""
 
-#: dialogs.py:297 dialogs.py:1166 dialogs.py:1388
+#: dialogs.py:294 dialogs.py:1170 dialogs.py:1392
 msgid ""
 "Skip this book and move to the next:\n"
 "'{0}'"
 msgstr ""
 
-#: dialogs.py:352
+#: dialogs.py:349
 msgid "Select shelves to sync from:"
 msgstr ""
 
-#: dialogs.py:367 dialogs.py:1653
+#: dialogs.py:364 dialogs.py:1657
 msgid "Show Active shelves only"
 msgstr ""
 
-#: dialogs.py:416 dialogs.py:1796
+#: dialogs.py:413 dialogs.py:1800
 msgid "No shelves selected"
 msgstr ""
 
-#: dialogs.py:416 dialogs.py:1796
+#: dialogs.py:413 dialogs.py:1800
 msgid "You must select one or more shelves first."
 msgstr ""
 
-#: dialogs.py:447
+#: dialogs.py:445
 msgid "Progress"
 msgstr ""
 
-#: dialogs.py:447
+#: dialogs.py:445
 msgid "Comment"
 msgstr ""
 
-#: dialogs.py:447 dialogs.py:987 dialogs.py:1248 dialogs.py:1452
+#: dialogs.py:445 dialogs.py:991 dialogs.py:1252 dialogs.py:1456
 msgid "Author"
 msgstr ""
 
-#: dialogs.py:447 dialogs.py:987 dialogs.py:1248 dialogs.py:1452
+#: dialogs.py:445 dialogs.py:991 dialogs.py:1252 dialogs.py:1456
 msgid "Series"
 msgstr ""
 
-#: dialogs.py:447 dialogs.py:987 dialogs.py:1452
+#: dialogs.py:445 dialogs.py:991 dialogs.py:1456
 msgid "Rating"
 msgstr ""
 
-#: dialogs.py:447 dialogs.py:1452
+#: dialogs.py:445 dialogs.py:1456
 msgid "Review"
 msgstr ""
 
-#: dialogs.py:447 dialogs.py:1452 dialogs.py:1987
+#: dialogs.py:445 dialogs.py:1456 dialogs.py:1991
 msgid "Status"
 msgstr ""
 
-#: dialogs.py:456 dialogs.py:1461
+#: dialogs.py:454 dialogs.py:1465
 msgid "Search for book in Goodreads"
 msgstr ""
 
-#: dialogs.py:462 dialogs.py:1467 dialogs.py:1961
+#: dialogs.py:460 dialogs.py:1471 dialogs.py:1965
 msgid "&View book on Goodreads.com"
 msgstr ""
 
-#: dialogs.py:637 dialogs.py:644
+#: dialogs.py:635 dialogs.py:642
 msgid "Update Reading Progress"
 msgstr ""
 
-#: dialogs.py:651 dialogs.py:1641
+#: dialogs.py:649 dialogs.py:1645
 msgid "To fix missing links, double click to search for a matching book in Goodreads"
 msgstr ""
 
-#: dialogs.py:666
+#: dialogs.py:664
 msgid "Put books on currently-reading shelf"
 msgstr ""
 
-#: dialogs.py:667
+#: dialogs.py:665
 msgid "If the reading progress is being updated, but the books are not finished, put the books onto the 'currently-reading' shelf."
 msgstr ""
 
-#: dialogs.py:671
+#: dialogs.py:669
 msgid "Put finished books on read shelf"
 msgstr ""
 
-#: dialogs.py:672
+#: dialogs.py:670
 msgid "If the reading progress is 100%, put the books onto the 'read' shelf."
 msgstr ""
 
-#: dialogs.py:680 dialogs.py:1689
+#: dialogs.py:678 dialogs.py:1693
 msgid "Search Goodreads"
 msgstr ""
 
-#: dialogs.py:683
+#: dialogs.py:681
 msgid "Update Progress"
 msgstr ""
 
-#: dialogs.py:687 dialogs.py:1696 dialogs.py:2351
+#: dialogs.py:685 dialogs.py:1700 dialogs.py:2355
 msgid "Cancel"
 msgstr ""
 
-#: dialogs.py:698 dialogs.py:708 dialogs.py:1753 dialogs.py:1763
+#: dialogs.py:696 dialogs.py:706 dialogs.py:1757 dialogs.py:1767
 msgid "No Goodreads book linked!"
 msgstr ""
 
-#: dialogs.py:711 dialogs.py:1766 dialogs.py:2490
+#: dialogs.py:709 dialogs.py:1770 dialogs.py:2494
 msgid "Ready"
 msgstr ""
 
-#: dialogs.py:733 dialogs.py:1788 dialogs.py:2418
+#: dialogs.py:731 dialogs.py:1792 dialogs.py:2422
 msgid "{0} missing links"
 msgstr ""
 
-#: dialogs.py:735 dialogs.py:1790 dialogs.py:2420
+#: dialogs.py:733 dialogs.py:1794 dialogs.py:2424
 msgid "{0}, {1} warnings"
 msgstr ""
 
-#: dialogs.py:767
+#: dialogs.py:772
 msgid "Updating Goodreads progress"
 msgstr ""
 
-#: dialogs.py:835
+#: dialogs.py:839
 msgid "Updating books in calibre..."
 msgstr ""
 
-#: dialogs.py:903
+#: dialogs.py:907
 msgid "You are already linked to this calibre book"
 msgstr ""
 
-#: dialogs.py:906
+#: dialogs.py:910
 msgid "This calibre book is linked to a different Goodreads book."
 msgstr ""
 
-#: dialogs.py:916
+#: dialogs.py:920
 msgid "You have already linked to this Goodreads book"
 msgstr ""
 
-#: dialogs.py:919
+#: dialogs.py:923
 msgid "This Goodreads book is linked to a different calibre book."
 msgstr ""
 
-#: dialogs.py:927
+#: dialogs.py:931
 msgid "You must link this calibre book to a matching book in Goodreads"
 msgstr ""
 
-#: dialogs.py:928
+#: dialogs.py:932
 msgid "No changes will be made to your shelf in Goodreads for this book"
 msgstr ""
 
-#: dialogs.py:947
+#: dialogs.py:951
 msgid ""
 "You must link this Goodreads book to a matching book in calibre \n"
 "in order for any sync actions to be applied"
 msgstr ""
 
-#: dialogs.py:949
+#: dialogs.py:953
 msgid ""
 "No actions have been set for this shelf.\n"
 "Use 'Customize plugin' to specify the actions"
 msgstr ""
 
-#: dialogs.py:951
+#: dialogs.py:955
 msgid "Actions will be applied when you click Sync Now"
 msgstr ""
 
-#: dialogs.py:952
+#: dialogs.py:956
 msgid ""
 "An empty book will be created in calibre for this book \n"
 "using the Goodreads metadata"
 msgstr ""
 
-#: dialogs.py:1038
+#: dialogs.py:1042
 msgid "{0:.1f} ({1} ratings, {2} reviews)"
 msgstr ""
 
-#: dialogs.py:1041
+#: dialogs.py:1045
 msgid "{0:.1f} ({1} ratings)"
 msgstr ""
 
-#: dialogs.py:1044
+#: dialogs.py:1048
 msgid "{0:.1f} ({1} reviews)"
 msgstr ""
 
-#: dialogs.py:1119
+#: dialogs.py:1123
 msgid "Search for Goodreads book"
 msgstr ""
 
-#: dialogs.py:1122
+#: dialogs.py:1126
 msgid "Goodreads.com matches for Title/Author"
 msgstr ""
 
-#: dialogs.py:1124
+#: dialogs.py:1128
 msgid "Goodreads.com matches for ISBN"
 msgstr ""
 
-#: dialogs.py:1142
+#: dialogs.py:1146
 msgid "Select the Goodreads book to link to this calibre book:"
 msgstr ""
 
-#: dialogs.py:1157
+#: dialogs.py:1161
 msgid "Switch Edition"
 msgstr ""
 
-#: dialogs.py:1209
+#: dialogs.py:1213
 msgid "No book selected"
 msgstr ""
 
-#: dialogs.py:1209
+#: dialogs.py:1213
 msgid "You must select a book to switch edition"
 msgstr ""
 
-#: dialogs.py:1216
+#: dialogs.py:1220
 msgid "Invalid book"
 msgstr ""
 
-#: dialogs.py:1216
+#: dialogs.py:1220
 msgid "No goodreads work id found for this book"
 msgstr ""
 
-#: dialogs.py:1248
+#: dialogs.py:1252
 msgid "ISBN"
 msgstr ""
 
-#: dialogs.py:1312
+#: dialogs.py:1316
 msgid "Search for calibre Book"
 msgstr ""
 
-#: dialogs.py:1315
+#: dialogs.py:1319
 msgid "calibre Search Results"
 msgstr ""
 
-#: dialogs.py:1318
+#: dialogs.py:1322
 msgid "Goodreads book:"
 msgstr ""
 
-#: dialogs.py:1332
+#: dialogs.py:1336
 msgid "Select a calibre book to link to this Goodreads book:"
 msgstr ""
 
-#: dialogs.py:1338
+#: dialogs.py:1342
 msgid "Or, try a different calibre search:"
 msgstr ""
 
-#: dialogs.py:1343
+#: dialogs.py:1347
 msgid "&Title:"
 msgstr ""
 
-#: dialogs.py:1351
+#: dialogs.py:1355
 msgid "&Author:"
 msgstr ""
 
-#: dialogs.py:1360
+#: dialogs.py:1364
 msgid "&Go!"
 msgstr ""
 
-#: dialogs.py:1363
+#: dialogs.py:1367
 msgid "Search again using this title/author"
 msgstr ""
 
-#: dialogs.py:1366
+#: dialogs.py:1370
 msgid "Clear the title field"
 msgstr ""
 
-#: dialogs.py:1370
+#: dialogs.py:1374
 msgid "Clear the author field"
 msgstr ""
 
-#: dialogs.py:1427
+#: dialogs.py:1431
 msgid "Overwrite Goodreads Link"
 msgstr ""
 
-#: dialogs.py:1428
+#: dialogs.py:1432
 msgid "This calibre book is already linked to a different Goodreads book."
 msgstr ""
 
-#: dialogs.py:1429
+#: dialogs.py:1433
 msgid "Only one Goodreads book can be linked to a calibre book at a time."
 msgstr ""
 
-#: dialogs.py:1430
+#: dialogs.py:1434
 msgid "Click Yes to overwrite the link to this book, No to Cancel"
 msgstr ""
 
-#: dialogs.py:1646
+#: dialogs.py:1650
 msgid "Select shelf:"
 msgstr ""
 
-#: dialogs.py:1647
+#: dialogs.py:1651
 msgid "Select one or more shelves to add or remove from"
 msgstr ""
 
-#: dialogs.py:1672
+#: dialogs.py:1676
 msgid "Add calibre Rating to Goodreads"
 msgstr ""
 
-#: dialogs.py:1678
+#: dialogs.py:1682
 msgid "Add calibre Date Read to Goodreads"
 msgstr ""
 
-#: dialogs.py:1684
+#: dialogs.py:1688
 msgid "Add calibre Review Text to Goodreads"
 msgstr ""
 
-#: dialogs.py:1692
+#: dialogs.py:1696
 msgid "Add to Shelf"
 msgstr ""
 
-#: dialogs.py:1692
+#: dialogs.py:1696
 msgid "Remove from Shelf"
 msgstr ""
 
-#: dialogs.py:1806
+#: dialogs.py:1810
 msgid "Too many shelves"
 msgstr ""
 
-#: dialogs.py:1806
+#: dialogs.py:1810
 msgid "You cannot add to more than one exclusive shelf."
 msgstr ""
 
-#: dialogs.py:1810
+#: dialogs.py:1814
 msgid "Exclusive Shelf Warning"
 msgstr ""
 
-#: dialogs.py:1811
+#: dialogs.py:1815
 msgid "You are about to remove from a shelf marked as exclusive."
 msgstr ""
 
-#: dialogs.py:1812
+#: dialogs.py:1816
 msgid "This will result in these books being <b>moved</b> to one of your other shelves rather than being deleted from all shelves."
 msgstr ""
 
-#: dialogs.py:1814 dialogs.py:1820
+#: dialogs.py:1818 dialogs.py:1824
 msgid "Do you want to continue?"
 msgstr ""
 
-#: dialogs.py:1819
+#: dialogs.py:1823
 msgid "There are books in this list not yet linked to calibre which will be ignored."
 msgstr ""
 
-#: dialogs.py:1949 dialogs.py:2353
+#: dialogs.py:1953 dialogs.py:2357
 msgid "Search calibre"
 msgstr ""
 
-#: dialogs.py:1955
+#: dialogs.py:1959
 msgid "Add empty book to calibre"
 msgstr ""
 
-#: dialogs.py:1967
+#: dialogs.py:1971
 msgid "Include selected in Sync"
 msgstr ""
 
-#: dialogs.py:1970
+#: dialogs.py:1974
 msgid "Exclude selected from Sync"
 msgstr ""
 
-#: dialogs.py:1976
+#: dialogs.py:1980
 msgid "Copy Selected"
 msgstr ""
 
-#: dialogs.py:1979
+#: dialogs.py:1983
 msgid "Copy All"
 msgstr ""
 
-#: dialogs.py:1987
+#: dialogs.py:1991
 msgid "Include"
 msgstr ""
 
-#: dialogs.py:1987
+#: dialogs.py:1991
 msgid "GR Date Read"
 msgstr ""
 
-#: dialogs.py:1988
+#: dialogs.py:1992
 msgid "GR Rating"
 msgstr ""
 
-#: dialogs.py:1988
+#: dialogs.py:1992
 msgid "calibre Rating"
 msgstr ""
 
-#: dialogs.py:1988
+#: dialogs.py:1992
 msgid "GR Title"
 msgstr ""
 
-#: dialogs.py:1988
+#: dialogs.py:1992
 msgid "Linked to calibre Title"
 msgstr ""
 
-#: dialogs.py:1989
+#: dialogs.py:1993
 msgid "GR Author"
 msgstr ""
 
-#: dialogs.py:1989
+#: dialogs.py:1993
 msgid "calibre Author"
 msgstr ""
 
-#: dialogs.py:1989
+#: dialogs.py:1993
 msgid "GR Series"
 msgstr ""
 
-#: dialogs.py:1989
+#: dialogs.py:1993
 msgid "calibre Series"
 msgstr ""
 
-#: dialogs.py:1990
+#: dialogs.py:1994
 msgid "GR ISBN"
 msgstr ""
 
-#: dialogs.py:1990
+#: dialogs.py:1994
 msgid "calibre ISBN"
 msgstr ""
 
-#: dialogs.py:1990
+#: dialogs.py:1994
 msgid "Shelves"
 msgstr ""
 
-#: dialogs.py:2271
+#: dialogs.py:2275
 msgid "Sync from Goodreads Shelf"
 msgstr ""
 
-#: dialogs.py:2284
+#: dialogs.py:2288
 msgid "Sync from '{0}' shelf"
 msgstr ""
 
-#: dialogs.py:2286
+#: dialogs.py:2290
 msgid "Sync from {0} shelves"
 msgstr ""
 
-#: dialogs.py:2292
+#: dialogs.py:2296
 msgid "To fix missing links, double click to search for a matching book in calibre."
 msgstr ""
 
-#: dialogs.py:2299
+#: dialogs.py:2303
 msgid "Select All / Select None"
 msgstr ""
 
-#: dialogs.py:2320
+#: dialogs.py:2324
 msgid "The following actions will be performed for books that are synced:"
 msgstr ""
 
-#: dialogs.py:2328
+#: dialogs.py:2332
 msgid "Add Goodreads Rating to calibre"
 msgstr ""
 
-#: dialogs.py:2333
+#: dialogs.py:2337
 msgid "Add Goodreads Date Read to calibre"
 msgstr ""
 
-#: dialogs.py:2338
+#: dialogs.py:2342
 msgid "Add Goodreads Review Text to calibre"
 msgstr ""
 
-#: dialogs.py:2341
+#: dialogs.py:2345
 msgid "When searching calibre, if only one result is found then automatically link to it without prompting"
 msgstr ""
 
-#: dialogs.py:2348
+#: dialogs.py:2352
 msgid "Sync Now"
 msgstr ""
 
-#: dialogs.py:2371
+#: dialogs.py:2375
 msgid "For books on the <b>{0}</b> shelf:<br>"
 msgstr ""
 
-#: dialogs.py:2375
+#: dialogs.py:2379
 msgid "+ Add '{0}' to column '{1}'<br>"
 msgstr ""
 
-#: dialogs.py:2377
+#: dialogs.py:2381
 msgid "- Remove '{0}' from column '{1}'<br>"
 msgstr ""
 
-#: dialogs.py:2422
+#: dialogs.py:2426
 msgid "{0}, {1} books to add"
 msgstr ""
 
-#: dialogs.py:2493
+#: dialogs.py:2497
 msgid "No calibre book linked!"
 msgstr ""
 
-#: dialogs.py:2541
+#: dialogs.py:2545
 msgid "Add to calibre"
 msgstr ""
 
-#: dialogs.py:2668
+#: dialogs.py:2672
 msgid "There are books in this list not yet linked to calibre which will be ignored.<p><p>Are you sure you want to continue?"
 msgstr ""
 
